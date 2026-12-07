@@ -1,0 +1,122 @@
+[
+  {
+    "url": "/blogs/website-migration-checklist",
+    "resourceType": "Document",
+    "statusCode": 200,
+    "transferSize": 4306,
+    "resourceSize": 16255,
+    "startTime": 1,
+    "endTime": 10,
+    "priority": "VeryHigh"
+  },
+  {
+    "url": "/fonts/sora-latin.woff2",
+    "resourceType": "Font",
+    "statusCode": 200,
+    "transferSize": 25539,
+    "resourceSize": 25284,
+    "startTime": 22,
+    "endTime": 48,
+    "priority": "High"
+  },
+  {
+    "url": "/fonts/instrumentsans-latin.woff2",
+    "resourceType": "Font",
+    "statusCode": 200,
+    "transferSize": 30347,
+    "resourceSize": 30092,
+    "startTime": 22,
+    "endTime": 52,
+    "priority": "High"
+  },
+  {
+    "url": "/assets/index-Be_sOal7.js",
+    "resourceType": "Script",
+    "statusCode": 200,
+    "transferSize": 37434,
+    "resourceSize": 121693,
+    "startTime": 23,
+    "endTime": 61,
+    "priority": "High"
+  },
+  {
+    "url": "/assets/react-vendor-DxdQDRP7.js",
+    "resourceType": "Script",
+    "statusCode": 200,
+    "transferSize": 69535,
+    "resourceSize": 223062,
+    "startTime": 23,
+    "endTime": 64,
+    "priority": "High"
+  },
+  {
+    "url": "/assets/router-CccwT-1V.js",
+    "resourceType": "Script",
+    "statusCode": 200,
+    "transferSize": 14547,
+    "resourceSize": 39133,
+    "startTime": 23,
+    "endTime": 55,
+    "priority": "High"
+  },
+  {
+    "url": "/assets/index-Cx7Sz3EX.css",
+    "resourceType": "Stylesheet",
+    "statusCode": 200,
+    "transferSize": 24766,
+    "resourceSize": 112159,
+    "startTime": 23,
+    "endTime": 58,
+    "priority": "VeryHigh"
+  },
+  {
+    "url": "/assets/blog-migration-BtPRDk8Q.webp",
+    "resourceType": "Image",
+    "statusCode": 200,
+    "transferSize": 56993,
+    "resourceSize": 56738,
+    "startTime": 48,
+    "endTime": 63,
+    "priority": "Low"
+  },
+  {
+    "url": "/assets/blog-measurement-B2PK5zIY.webp",
+    "resourceType": "Image",
+    "statusCode": 200,
+    "transferSize": 41663,
+    "resourceSize": 41408,
+    "startTime": 118,
+    "endTime": 131,
+    "priority": "Low"
+  },
+  {
+    "url": "/assets/blog-ads-8FJ-gTY2.webp",
+    "resourceType": "Image",
+    "statusCode": 200,
+    "transferSize": 60109,
+    "resourceSize": 59854,
+    "startTime": 118,
+    "endTime": 134,
+    "priority": "Low"
+  },
+  {
+    "url": "/assets/footer-valley-CO4ythOF.webp",
+    "resourceType": "Image",
+    "statusCode": 200,
+    "transferSize": 51205,
+    "resourceSize": 50950,
+    "startTime": 119,
+    "endTime": 137,
+    "priority": "Low"
+  },
+  {
+    "url": "/favicon.svg",
+    "resourceType": "Other",
+    "statusCode": 200,
+    "transferSize": 500,
+    "resourceSize": 347,
+    "startTime": 187,
+    "endTime": 194,
+    "priority": "High"
+  }
+]

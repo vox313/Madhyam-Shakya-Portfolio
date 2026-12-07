@@ -1,0 +1,239 @@
+.brand-showcase, .skills-showcase { padding-block: clamp(34px, 6vw, 75px); }
+.brand-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  gap: clamp(22px, 3.6vw, 38px);
+}
+.brand-showcase .portfolio-section-intro { justify-items: center; text-align: center; }
+.brand-showcase:focus { outline: none; }
+
+/* Seamless single-row right-to-left company logo marquee (B&W -> Color on hover, never pauses) */
+.company-marquee {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding-block: 6px;
+  mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+}
+.company-marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: company-marquee-scroll 26s linear infinite;
+}
+.company-marquee-list {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 2vw, 22px);
+  padding-inline-end: clamp(14px, 2vw, 22px);
+  list-style: none;
+  margin: 0;
+  padding-block: 0;
+  padding-inline-start: 0;
+}
+.company-marquee-card {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: clamp(190px, 20vw, 248px);
+  height: clamp(86px, 9.5vw, 108px);
+  padding: 16px 26px;
+  border-radius: 12px;
+  background: #eceee9;
+  transition: background-color 240ms ease, transform 240ms cubic-bezier(.2,.65,.3,1);
+}
+.company-marquee-card:hover {
+  background: #f5f7f4;
+  transform: translateY(-2px);
+}
+.company-marquee-card img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  filter: grayscale(100%) contrast(1.18);
+  opacity: 0.78;
+  transition: filter 260ms ease, opacity 260ms ease, transform 260ms ease;
+}
+.company-marquee-card img[data-logo="nv-nightvision"] {
+  max-height: 36px;
+}
+.company-marquee-card img[data-logo="the-film-nepal"] {
+  max-height: 54px;
+}
+.company-marquee-card img[data-logo="techie-it"] {
+  max-height: 46px;
+}
+.company-marquee-card img[data-logo="glide-education"] {
+  max-height: 58px;
+}
+.company-marquee-card img[data-logo="twc-london"] {
+  max-height: 62px;
+}
+.company-marquee-card img[data-logo="the-british-college"] {
+  max-height: 58px;
+}
+.company-marquee-card img[data-logo="koshish"],
+.company-marquee-card img[data-logo="just-futures-pahal"] {
+  max-height: 68px;
+}
+.company-marquee-card:hover img {
+  filter: grayscale(0%) contrast(1);
+  opacity: 1;
+  transform: scale(1.04);
+}
+@keyframes company-marquee-scroll {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-50%, 0, 0); }
+}
+
+.homepage-blog {
+  padding-block: clamp(40px, 6.8vw, 97px);
+  border-block: 1px solid #c7d5d7;
+  background: linear-gradient(150deg, #edf2f2, #e8edef);
+}
+.homepage-blog:focus, .homepage-faq:focus, #contact:focus { outline: none; }
+.homepage-blog-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 10px 20px;
+  margin-bottom: clamp(21px, 3.4vw, 48px);
+}
+.homepage-blog-heading h2 { max-width: 19ch; }
+.homepage-blog-heading .editorial-text-link { flex: none; }
+.homepage-blog-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(15px, 2.2vw, 29px); }
+.homepage-article a {
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+  height: 100%;
+  align-content: start;
+  border-radius: 12px 12px 4px 4px;
+}
+.homepage-article-cover { width: 100%; aspect-ratio: 8 / 5; overflow: clip; border-radius: 12px; background: #c9d9df; }
+.homepage-article-cover img { display: block; width: 100%; height: 100%; object-fit: cover; transition: scale 450ms cubic-bezier(.2,.65,.3,1); }
+.homepage-article h3 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 8px;
+  width: 100%;
+  margin-top: 3px;
+  font: 650 clamp(1.13rem, 1.8vw, 1.48rem)/1.22 var(--editorial-display);
+  letter-spacing: -.037em;
+}
+.homepage-article h3 svg { margin-top: 2px; color: var(--editorial-blue); transition: translate 220ms ease; }
+.homepage-article a > p { color: var(--editorial-muted); font-size: .91rem; line-height: 1.45; }
+.homepage-article .homepage-article-category {
+  width: fit-content;
+  padding: 3px 9px;
+  border-radius: 20px;
+  background: #dbe6ea;
+  color: #2d5369;
+  font-size: .78rem;
+}
+.homepage-article a:is(:hover, :focus-visible) h3 { color: var(--editorial-blue); }
+@media (prefers-reduced-motion: no-preference) {
+  .homepage-article a:is(:hover, :focus-visible) h3 svg { translate: 2px -2px; }
+  .homepage-article a:is(:hover, :focus-visible) img { scale: 1.045; }
+}
+
+.homepage-faq {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  gap: clamp(17px, 6vw, 80px);
+  align-items: start;
+}
+.homepage-faq h2 { max-width: 12ch; }
+.homepage-faq-list { border-top: 1px solid var(--editorial-line); }
+.homepage-faq details { padding-inline: 6px; border-bottom: 1px solid var(--editorial-line); }
+.homepage-faq summary {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  gap: 12px;
+  align-items: center;
+  min-height: 59px;
+  padding-block: 10px;
+  list-style: none;
+  cursor: pointer;
+  font: 650 clamp(.91rem, 1.5vw, 1.08rem)/1.3 var(--editorial-display);
+}
+.homepage-faq summary h3 {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+}
+.homepage-faq summary::-webkit-details-marker { display: none; }
+.homepage-faq summary svg { color: var(--editorial-blue); transition: rotate 220ms ease; }
+.homepage-faq details[open] summary svg { rotate: 45deg; }
+.homepage-faq summary:hover { color: var(--editorial-blue); }
+.homepage-faq details p { max-width: 60ch; padding-block: 0 16px; color: var(--editorial-muted); }
+.editorial-home > .portfolio-contact:last-child {
+  padding-block: clamp(46px, 7.7vw, 110px);
+  border-top: 1px solid #c7d7db;
+  background: radial-gradient(ellipse at 50% 25%, #f2f6f0, transparent 75%), #e3edf0;
+}
+.homepage-contact-card {
+  display: grid;
+  justify-items: center;
+  gap: 15px;
+  text-align: center;
+}
+.homepage-contact-card h2 { max-width: 21ch; }
+.homepage-contact-card p { max-width: 49ch; font-size: clamp(1rem, 1.5vw, 1.13rem); }
+.homepage-contact-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 3px 18px; margin-top: 5px; }
+.homepage-contact-actions .editorial-button { margin-top: 0; padding-inline: 17px; border-radius: 100px; background: var(--editorial-navy); }
+.homepage-contact-actions .editorial-button:hover { background: var(--editorial-blue); }
+
+.skills-showcase { display: grid; gap: 17px; }
+.skill-lines { display: flex; flex-wrap: wrap; column-gap: 21px; row-gap: 8px; padding-block: 9px 18px; }
+.skill-lines li { font: 600 clamp(.9rem, 1.8vw, 1.15rem) / 1.4 var(--editorial-display); }
+.skill-lines li::before { display: inline-block; margin-right: 7px; color: var(--editorial-blue); content: '↗'; }
+.tool-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 11px 23px;
+  border-top: 1px solid var(--editorial-line);
+  padding-block: 17px 3px;
+  color: var(--editorial-muted);
+}
+.tool-line li { display: inline-flex; align-items: center; gap: 7px; min-height: 28px; font-size: .84rem; }
+.tool-line svg { flex: none; }
+
+@media (max-width: 767px) {
+  .homepage-faq { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .homepage-faq h2 { max-width: 18ch; }
+  .homepage-blog { padding-block: 38px 46px; }
+  .company-marquee-card { width: 156px; height: 78px; padding: 14px 18px; }
+}
+@media (max-width: 680px) {
+  .homepage-blog-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .homepage-blog-heading { flex-wrap: wrap; }
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .tool-line {
+      animation: portfolio-scroll-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 24%;
+    }
+    @keyframes portfolio-scroll-in {
+      from { opacity: .65; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .company-marquee-track { animation: none; }
+  .company-marquee-card img { transition: none; }
+  .homepage-faq summary svg { transition: none; }
+  .homepage-article a :is(img, h3 svg) { transition: none; }
+}

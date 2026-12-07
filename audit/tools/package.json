@@ -1,0 +1,12 @@
+{
+  "name": "portfolio-audit-tools",
+  "private": true,
+  "type": "module",
+  "description": "Isolated audit tooling. Not part of the production build.",
+  "dependencies": {
+    "axe-core": "^4.14.1",
+    "chrome-launcher": "^1.2.3",
+    "lighthouse": "^13.7.0",
+    "playwright-core": "^1.65.2"
+  }
+}

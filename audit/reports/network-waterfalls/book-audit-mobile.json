@@ -1,0 +1,102 @@
+[
+  {
+    "url": "/book-audit",
+    "resourceType": "Document",
+    "statusCode": 200,
+    "transferSize": 4975,
+    "resourceSize": 19512,
+    "startTime": 1,
+    "endTime": 12,
+    "priority": "VeryHigh"
+  },
+  {
+    "url": "/fonts/sora-latin.woff2",
+    "resourceType": "Font",
+    "statusCode": 200,
+    "transferSize": 25539,
+    "resourceSize": 25284,
+    "startTime": 91,
+    "endTime": 121,
+    "priority": "High"
+  },
+  {
+    "url": "/fonts/instrumentsans-latin.woff2",
+    "resourceType": "Font",
+    "statusCode": 200,
+    "transferSize": 30347,
+    "resourceSize": 30092,
+    "startTime": 91,
+    "endTime": 121,
+    "priority": "High"
+  },
+  {
+    "url": "/assets/index-Be_sOal7.js",
+    "resourceType": "Script",
+    "statusCode": 200,
+    "transferSize": 37434,
+    "resourceSize": 121693,
+    "startTime": 92,
+    "endTime": 133,
+    "priority": "High"
+  },
+  {
+    "url": "/assets/react-vendor-DxdQDRP7.js",
+    "resourceType": "Script",
+    "statusCode": 200,
+    "transferSize": 69535,
+    "resourceSize": 223062,
+    "startTime": 92,
+    "endTime": 137,
+    "priority": "High"
+  },
+  {
+    "url": "/assets/router-CccwT-1V.js",
+    "resourceType": "Script",
+    "statusCode": 200,
+    "transferSize": 14547,
+    "resourceSize": 39133,
+    "startTime": 92,
+    "endTime": 128,
+    "priority": "High"
+  },
+  {
+    "url": "/assets/index-Cx7Sz3EX.css",
+    "resourceType": "Stylesheet",
+    "statusCode": 200,
+    "transferSize": 24766,
+    "resourceSize": 112159,
+    "startTime": 92,
+    "endTime": 129,
+    "priority": "VeryHigh"
+  },
+  {
+    "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24…",
+    "resourceType": "Image",
+    "statusCode": 200,
+    "transferSize": 0,
+    "resourceSize": 206,
+    "startTime": 158,
+    "endTime": 158,
+    "priority": "Low"
+  },
+  {
+    "url": "/assets/footer-valley-CO4ythOF.webp",
+    "resourceType": "Image",
+    "statusCode": 200,
+    "transferSize": 51205,
+    "resourceSize": 50950,
+    "startTime": 282,
+    "endTime": 290,
+    "priority": "Low"
+  },
+  {
+    "url": "/favicon.svg",
+    "resourceType": "Other",
+    "statusCode": 200,
+    "transferSize": 500,
+    "resourceSize": 347,
+    "startTime": 369,
+    "endTime": 376,
+    "priority": "High"
+  }
+]

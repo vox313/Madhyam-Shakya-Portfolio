@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Concept B — Crisp Monogram Case Cards (Audit Preview)</title>
+  <style>
+    :root { --paper:#f6f5ef; --ink:#172432; --blue:#305978; --muted:#46576a; --line:#c5cdd1; --copper:#a75b30; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: var(--paper); color: var(--ink); padding: 48px 24px; }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    .badge { font: 600 11px/1 ui-monospace, monospace; text-transform: uppercase; letter-spacing: .09em; color: var(--copper); margin-bottom: 10px; }
+    h1 { font-size: clamp(28px, 3.6vw, 48px); letter-spacing: -.04em; margin-bottom: 10px; }
+    h1 em { font-family: Georgia, serif; font-weight: 400; font-style: italic; color: var(--blue); }
+    .lead { color: var(--muted); max-width: 58ch; margin-bottom: 30px; line-height: 1.55; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .card { position: relative; border: 1px solid #c3d0d6; border-radius: 14px; background: #fff; overflow: hidden; transition: transform .25s, border-color .25s; }
+    .card:hover { transform: translateY(-3px); border-color: var(--blue); }
+    .stage { display: grid; place-items: center; height: 156px; background: radial-gradient(ellipse at 50% 100%, #cde0e8, transparent 70%), linear-gradient(120deg, #e2edf1, #f5f7f0); border-bottom: 1px solid #d5e0e5; }
+    .monogram { display: inline-flex; align-items: center; gap: 8px; padding: 14px 24px; border: 1px solid #bacbd4; border-radius: 10px; background: #ffffff; color: #172432; font: 700 22px/1 system-ui, sans-serif; letter-spacing: .06em; box-shadow: 0 10px 24px -18px rgba(18,35,55,.4); }
+    .monogram i { width: 7px; height: 7px; border-radius: 50%; background: var(--copper); display: inline-block; }
+    .body { padding: 22px 24px; display: grid; gap: 6px; }
+    .meta { font: 500 11px/1.4 ui-monospace, monospace; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+    h2 { font-size: 22px; letter-spacing: -.03em; }
+    h2 a { color: inherit; text-decoration: none; }
+    /* Stretched link pattern: full clickable card with ZERO WCAG 2.5.3 label-content-name-mismatch */
+    h2 a::after { content: ''; position: absolute; inset: 0; }
+    .body p { font-size: 14px; color: var(--muted); line-height: 1.5; }
+    @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="badge">Audit Concept B · Solid Editorial Monograms + Stretched Heading Link (WCAG 2.5.3 Compliant)</p>
+    <h1>Strategy in <em>practice.</em></h1>
+    <p class="lead">Replaces dashed wireframe placeholder borders with crisp solid editorial monogram badges and moves the anchor inside the heading with a stretched click surface—eliminating WCAG label-content-name-mismatch violations.</p>
+    <div class="grid">
+      <article class="card">
+        <div class="stage"><span class="monogram" aria-hidden="true"><i ></i>NVI</span></div>
+        <div class="body">
+          <span class="meta">Cross-market marketing · Nepal &amp; Australia</span>
+          <h2><a href="/work/nightvision">Night Vision International ↗</a></h2>
+          <p>Integrated search, content calendars, and paid campaigns aligned across two distinct markets.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="stage"><span class="monogram" aria-hidden="true"><i></i>TBC</span></div>
+        <div class="body">
+          <span class="meta">Education marketing · Admissions</span>
+          <h2><a href="/work/the-british-college">The British College ↗</a></h2>
+          <p>Search-led admissions content and paid creative coordinated for prospective students and parents.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</body>
+</html>

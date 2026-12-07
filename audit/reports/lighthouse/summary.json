@@ -1,0 +1,2329 @@
+{
+  "environment": {
+    "baseUrl": "http://127.0.0.1:63826",
+    "chromePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "testedAt": "2026-12-06T12:37:32.727Z",
+    "throttling": {
+      "mobile": "Lighthouse simulated mobile (Moto G Power, 4x CPU slowdown, slow 4G 1.6 Mbps / 150ms RTT)",
+      "desktop": "Lighthouse desktop preset (1350x940, 1x CPU, 10 Mbps / 40ms RTT)"
+    }
+  },
+  "routes": {
+    "home": {
+      "path": "/",
+      "mobile": {
+        "runs": 3,
+        "medianScores": {
+          "performance": 77,
+          "accessibility": 96,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 2,
+          "agenticApplicable": 2
+        },
+        "medianMetrics": {
+          "fcpMs": 1043,
+          "lcpMs": 1774,
+          "speedIndexMs": 2072,
+          "tbtMs": 1035,
+          "cls": 0,
+          "ttfbMs": 9,
+          "totalByteWeight": 265451,
+          "requestCount": 9,
+          "mainThreadMs": 5231,
+          "unusedJsBytes": 35383,
+          "unusedCssBytes": 13286
+        },
+        "allRunsLcpMs": [
+          1776,
+          1773,
+          1774
+        ],
+        "allRunsPerf": [
+          77,
+          77,
+          77
+        ],
+        "lcpElement": null,
+        "renderBlocking": [
+          {
+            "url": "/assets/index-Cx7Sz3EX.css",
+            "wastedMs": 325,
+            "totalBytes": 24766
+          }
+        ],
+        "a11yFails": [
+          {
+            "id": "color-contrast",
+            "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+            "score": 0,
+            "items": [
+              {
+                "snippet": "<strong>",
+                "selector": "ul.editorial-container > li > div > strong",
+                "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.87 (foreground color: #757c81, background color: #f6f5ef, font size: 11.0pt (14.72px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "snippet": "<p>",
+                "selector": "ul.editorial-container > li > div > p",
+                "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.64 (foreground color: #9099a2, background color: #f6f5ef, font size: 10.2pt (13.6px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "snippet": "<strong>",
+                "selector": "ul.editorial-container > li > div > strong",
+                "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.09 (foreground color: #a8acad, background color: #f6f5ef, font size: 11.0pt (14.72px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "snippet": "<p>",
+                "selector": "ul.editorial-container > li > div > p",
+                "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 1.72 (foreground color: #b8bec0, background color: #f6f5ef, font size: 10.2pt (13.6px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "snippet": "<strong>",
+                "selector": "ul.editorial-container > li > div > strong",
+                "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.09 (foreground color: #a8acad, background color: #f6f5ef, font size: 11.0pt (14.72px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "snippet": "<p>",
+                "selector": "ul.editorial-container > li > div > p",
+                "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 1.72 (foreground color: #b8bec0, background color: #f6f5ef, font size: 10.2pt (13.6px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ]
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Elements with visible text labels do not have matching accessible names.",
+            "score": 0,
+            "items": [
+              {
+                "snippet": "<a class=\"selected-case\" data-project=\"nightvision\" aria-labelledby=\"case-name-nightvision\" href=\"/work/nightvision\" data-discover=\"true\">",
+                "selector": "section#work > ul.selected-case-list > li > a.selected-case",
+                "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+              },
+              {
+                "snippet": "<a class=\"selected-case\" data-project=\"the-british-college\" aria-labelledby=\"case-name-the-british-college\" href=\"/work/the-british-college\" data-discover=\"true\">",
+                "selector": "section#work > ul.selected-case-list > li > a.selected-case",
+                "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+              },
+              {
+                "snippet": "<a aria-labelledby=\"blog-card-website-migration-checklist\" href=\"/blogs/website-migration-checklist\" data-discover=\"true\">",
+                "selector": "div.editorial-container > div.homepage-blog-grid > article.homepage-article > a",
+                "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+              },
+              {
+                "snippet": "<a aria-labelledby=\"blog-card-organic-search-enquiries\" href=\"/blogs/organic-search-enquiries\" data-discover=\"true\">",
+                "selector": "div.editorial-container > div.homepage-blog-grid > article.homepage-article > a",
+                "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+              },
+              {
+                "snippet": "<a aria-labelledby=\"blog-card-plan-before-buying-more-ads\" href=\"/blogs/plan-before-buying-more-ads\" data-discover=\"true\">",
+                "selector": "div.editorial-container > div.homepage-blog-grid > article.homepage-article > a",
+                "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+              }
+            ]
+          }
+        ],
+        "agenticAudits": [
+          {
+            "id": "agent-accessibility-tree",
+            "title": "Accessibility tree is well-formed",
+            "score": 1,
+            "scoreDisplayMode": "binary",
+            "displayValue": "All audits passed",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-form-coverage",
+            "title": "WebMCP form coverage",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-registered-tools",
+            "title": "WebMCP tools registered",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-schema-validity",
+            "title": "WebMCP schemas are valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "cumulative-layout-shift",
+            "title": "Cumulative Layout Shift",
+            "score": 1,
+            "scoreDisplayMode": "numeric",
+            "displayValue": "0",
+            "detailsSummary": [
+              {
+                "cumulativeLayoutShiftMainFrame": 0.00002451089758089911,
+                "newEngineResult": {
+                  "cumulativeLayoutShift": 0.00002451089758089911,
+                  "cumulativeLayoutShiftMainFrame": 0.00002451089758089911
+                },
+                "newEngineResultDiffered": false
+              }
+            ]
+          },
+          {
+            "id": "llms-txt",
+            "title": "llms.txt follows recommendations",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "ard-schema",
+            "title": "ARD manifest is valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          }
+        ]
+      },
+      "desktop": {
+        "runs": 3,
+        "medianScores": {
+          "performance": 96,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 2,
+          "agenticApplicable": 2
+        },
+        "medianMetrics": {
+          "fcpMs": 308,
+          "lcpMs": 438,
+          "speedIndexMs": 818,
+          "tbtMs": 163,
+          "cls": 0.009,
+          "ttfbMs": 7,
+          "totalByteWeight": 265451,
+          "requestCount": 9,
+          "mainThreadMs": 1104,
+          "unusedJsBytes": 34599,
+          "unusedCssBytes": 13833
+        },
+        "allRunsLcpMs": [
+          445,
+          428,
+          438
+        ],
+        "allRunsPerf": [
+          96,
+          95,
+          100
+        ],
+        "lcpElement": null,
+        "renderBlocking": [
+          {
+            "url": "/assets/index-Cx7Sz3EX.css",
+            "wastedMs": 109,
+            "totalBytes": 24766
+          }
+        ],
+        "a11yFails": [],
+        "agenticAudits": [
+          {
+            "id": "agent-accessibility-tree",
+            "title": "Accessibility tree is well-formed",
+            "score": 1,
+            "scoreDisplayMode": "binary",
+            "displayValue": "All audits passed",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-form-coverage",
+            "title": "WebMCP form coverage",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-registered-tools",
+            "title": "WebMCP tools registered",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-schema-validity",
+            "title": "WebMCP schemas are valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "cumulative-layout-shift",
+            "title": "Cumulative Layout Shift",
+            "score": 1,
+            "scoreDisplayMode": "numeric",
+            "displayValue": "0.009",
+            "detailsSummary": [
+              {
+                "cumulativeLayoutShiftMainFrame": 0.00904252283804687,
+                "newEngineResult": {
+                  "cumulativeLayoutShift": 0.00904252283804687,
+                  "cumulativeLayoutShiftMainFrame": 0.00904252283804687
+                },
+                "newEngineResultDiffered": false
+              }
+            ]
+          },
+          {
+            "id": "llms-txt",
+            "title": "llms.txt follows recommendations",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "ard-schema",
+            "title": "ARD manifest is valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          }
+        ]
+      }
+    },
+    "work": {
+      "path": "/work",
+      "mobile": {
+        "runs": 3,
+        "medianScores": {
+          "performance": 98,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 2,
+          "agenticApplicable": 2
+        },
+        "medianMetrics": {
+          "fcpMs": 951,
+          "lcpMs": 951,
+          "speedIndexMs": 951,
+          "tbtMs": 159,
+          "cls": 0,
+          "ttfbMs": 8,
+          "totalByteWeight": 309509,
+          "requestCount": 10,
+          "mainThreadMs": 1336,
+          "unusedJsBytes": 40651,
+          "unusedCssBytes": 18837
+        },
+        "allRunsLcpMs": [
+          946,
+          951,
+          955
+        ],
+        "allRunsPerf": [
+          95,
+          98,
+          99
+        ],
+        "lcpElement": null,
+        "renderBlocking": [
+          {
+            "url": "/assets/index-Cx7Sz3EX.css",
+            "wastedMs": 326,
+            "totalBytes": 24766
+          }
+        ],
+        "a11yFails": [],
+        "agenticAudits": [
+          {
+            "id": "agent-accessibility-tree",
+            "title": "Accessibility tree is well-formed",
+            "score": 1,
+            "scoreDisplayMode": "binary",
+            "displayValue": "All audits passed",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-form-coverage",
+            "title": "WebMCP form coverage",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-registered-tools",
+            "title": "WebMCP tools registered",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-schema-validity",
+            "title": "WebMCP schemas are valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "cumulative-layout-shift",
+            "title": "Cumulative Layout Shift",
+            "score": 1,
+            "scoreDisplayMode": "numeric",
+            "displayValue": "0",
+            "detailsSummary": [
+              {
+                "cumulativeLayoutShiftMainFrame": 0,
+                "newEngineResult": {
+                  "cumulativeLayoutShift": 0,
+                  "cumulativeLayoutShiftMainFrame": 0
+                },
+                "newEngineResultDiffered": false
+              }
+            ]
+          },
+          {
+            "id": "llms-txt",
+            "title": "llms.txt follows recommendations",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "ard-schema",
+            "title": "ARD manifest is valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          }
+        ]
+      },
+      "desktop": {
+        "runs": 3,
+        "medianScores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 2,
+          "agenticApplicable": 2
+        },
+        "medianMetrics": {
+          "fcpMs": 275,
+          "lcpMs": 275,
+          "speedIndexMs": 275,
+          "tbtMs": 0,
+          "cls": 0,
+          "ttfbMs": 6,
+          "totalByteWeight": 479580,
+          "requestCount": 13,
+          "mainThreadMs": 224,
+          "unusedJsBytes": 40757,
+          "unusedCssBytes": 19043
+        },
+        "allRunsLcpMs": [
+          279,
+          275,
+          262
+        ],
+        "allRunsPerf": [
+          100,
+          100,
+          100
+        ],
+        "lcpElement": null,
+        "renderBlocking": [
+          {
+            "url": "/assets/index-Cx7Sz3EX.css",
+            "wastedMs": 98,
+            "totalBytes": 24766
+          }
+        ],
+        "a11yFails": [],
+        "agenticAudits": [
+          {
+            "id": "agent-accessibility-tree",
+            "title": "Accessibility tree is well-formed",
+            "score": 1,
+            "scoreDisplayMode": "binary",
+            "displayValue": "All audits passed",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-form-coverage",
+            "title": "WebMCP form coverage",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-registered-tools",
+            "title": "WebMCP tools registered",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-schema-validity",
+            "title": "WebMCP schemas are valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "cumulative-layout-shift",
+            "title": "Cumulative Layout Shift",
+            "score": 1,
+            "scoreDisplayMode": "numeric",
+            "displayValue": "0",
+            "detailsSummary": [
+              {
+                "cumulativeLayoutShiftMainFrame": 0,
+                "newEngineResult": {
+                  "cumulativeLayoutShift": 0,
+                  "cumulativeLayoutShiftMainFrame": 0
+                },
+                "newEngineResultDiffered": false
+              }
+            ]
+          },
+          {
+            "id": "llms-txt",
+            "title": "llms.txt follows recommendations",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "ard-schema",
+            "title": "ARD manifest is valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          }
+        ]
+      }
+    },
+    "work-the-film-nepal": {
+      "path": "/work/the-film-nepal",
+      "mobile": {
+        "runs": 3,
+        "medianScores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 2,
+          "agenticApplicable": 2
+        },
+        "medianMetrics": {
+          "fcpMs": 948,
+          "lcpMs": 948,
+          "speedIndexMs": 948,
+          "tbtMs": 64,
+          "cls": 0,
+          "ttfbMs": 7,
+          "totalByteWeight": 266721,
+          "requestCount": 10,
+          "mainThreadMs": 1131,
+          "unusedJsBytes": 41113,
+          "unusedCssBytes": 20283
+        },
+        "allRunsLcpMs": [
+          948,
+          951,
+          946
+        ],
+        "allRunsPerf": [
+          96,
+          100,
+          100
+        ],
+        "lcpElement": null,
+        "renderBlocking": [
+          {
+            "url": "/assets/index-Cx7Sz3EX.css",
+            "wastedMs": 324,
+            "totalBytes": 24766
+          }
+        ],
+        "a11yFails": [],
+        "agenticAudits": [
+          {
+            "id": "agent-accessibility-tree",
+            "title": "Accessibility tree is well-formed",
+            "score": 1,
+            "scoreDisplayMode": "binary",
+            "displayValue": "All audits passed",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-form-coverage",
+            "title": "WebMCP form coverage",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-registered-tools",
+            "title": "WebMCP tools registered",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-schema-validity",
+            "title": "WebMCP schemas are valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "cumulative-layout-shift",
+            "title": "Cumulative Layout Shift",
+            "score": 1,
+            "scoreDisplayMode": "numeric",
+            "displayValue": "0",
+            "detailsSummary": [
+              {
+                "cumulativeLayoutShiftMainFrame": 0,
+                "newEngineResult": {
+                  "cumulativeLayoutShift": 0,
+                  "cumulativeLayoutShiftMainFrame": 0
+                },
+                "newEngineResultDiffered": false
+              }
+            ]
+          },
+          {
+            "id": "llms-txt",
+            "title": "llms.txt follows recommendations",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "ard-schema",
+            "title": "ARD manifest is valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          }
+        ]
+      },
+      "desktop": {
+        "runs": 3,
+        "medianScores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 2,
+          "agenticApplicable": 2
+        },
+        "medianMetrics": {
+          "fcpMs": 272,
+          "lcpMs": 272,
+          "speedIndexMs": 272,
+          "tbtMs": 0,
+          "cls": 0,
+          "ttfbMs": 5,
+          "totalByteWeight": 266721,
+          "requestCount": 10,
+          "mainThreadMs": 194,
+          "unusedJsBytes": 41113,
+          "unusedCssBytes": 20429
+        },
+        "allRunsLcpMs": [
+          272,
+          274,
+          270
+        ],
+        "allRunsPerf": [
+          100,
+          100,
+          100
+        ],
+        "lcpElement": null,
+        "renderBlocking": [
+          {
+            "url": "/assets/index-Cx7Sz3EX.css",
+            "wastedMs": 96,
+            "totalBytes": 24766
+          }
+        ],
+        "a11yFails": [],
+        "agenticAudits": [
+          {
+            "id": "agent-accessibility-tree",
+            "title": "Accessibility tree is well-formed",
+            "score": 1,
+            "scoreDisplayMode": "binary",
+            "displayValue": "All audits passed",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-form-coverage",
+            "title": "WebMCP form coverage",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-registered-tools",
+            "title": "WebMCP tools registered",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-schema-validity",
+            "title": "WebMCP schemas are valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "cumulative-layout-shift",
+            "title": "Cumulative Layout Shift",
+            "score": 1,
+            "scoreDisplayMode": "numeric",
+            "displayValue": "0",
+            "detailsSummary": [
+              {
+                "cumulativeLayoutShiftMainFrame": 0,
+                "newEngineResult": {
+                  "cumulativeLayoutShift": 0,
+                  "cumulativeLayoutShiftMainFrame": 0
+                },
+                "newEngineResultDiffered": false
+              }
+            ]
+          },
+          {
+            "id": "llms-txt",
+            "title": "llms.txt follows recommendations",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "ard-schema",
+            "title": "ARD manifest is valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          }
+        ]
+      }
+    },
+    "services": {
+      "path": "/services",
+      "mobile": {
+        "runs": 3,
+        "medianScores": {
+          "performance": 99,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 2,
+          "agenticApplicable": 2
+        },
+        "medianMetrics": {
+          "fcpMs": 949,
+          "lcpMs": 949,
+          "speedIndexMs": 949,
+          "tbtMs": 101,
+          "cls": 0,
+          "ttfbMs": 7,
+          "totalByteWeight": 209182,
+          "requestCount": 8,
+          "mainThreadMs": 1149,
+          "unusedJsBytes": 41113,
+          "unusedCssBytes": 19236
+        },
+        "allRunsLcpMs": [
+          949,
+          951,
+          948
+        ],
+        "allRunsPerf": [
+          98,
+          100,
+          99
+        ],
+        "lcpElement": null,
+        "renderBlocking": [
+          {
+            "url": "/assets/index-Cx7Sz3EX.css",
+            "wastedMs": 325,
+            "totalBytes": 24766
+          }
+        ],
+        "a11yFails": [],
+        "agenticAudits": [
+          {
+            "id": "agent-accessibility-tree",
+            "title": "Accessibility tree is well-formed",
+            "score": 1,
+            "scoreDisplayMode": "binary",
+            "displayValue": "All audits passed",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-form-coverage",
+            "title": "WebMCP form coverage",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-registered-tools",
+            "title": "WebMCP tools registered",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-schema-validity",
+            "title": "WebMCP schemas are valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "cumulative-layout-shift",
+            "title": "Cumulative Layout Shift",
+            "score": 1,
+            "scoreDisplayMode": "numeric",
+            "displayValue": "0",
+            "detailsSummary": [
+              {
+                "cumulativeLayoutShiftMainFrame": 0,
+                "newEngineResult": {
+                  "cumulativeLayoutShift": 0,
+                  "cumulativeLayoutShiftMainFrame": 0
+                },
+                "newEngineResultDiffered": false
+              }
+            ]
+          },
+          {
+            "id": "llms-txt",
+            "title": "llms.txt follows recommendations",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "ard-schema",
+            "title": "ARD manifest is valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          }
+        ]
+      },
+      "desktop": {
+        "runs": 3,
+        "medianScores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 2,
+          "agenticApplicable": 2
+        },
+        "medianMetrics": {
+          "fcpMs": 282,
+          "lcpMs": 282,
+          "speedIndexMs": 291,
+          "tbtMs": 0,
+          "cls": 0,
+          "ttfbMs": 6,
+          "totalByteWeight": 209182,
+          "requestCount": 8,
+          "mainThreadMs": 239,
+          "unusedJsBytes": 41113,
+          "unusedCssBytes": 19442
+        },
+        "allRunsLcpMs": [
+          275,
+          291,
+          282
+        ],
+        "allRunsPerf": [
+          100,
+          100,
+          100
+        ],
+        "lcpElement": null,
+        "renderBlocking": [
+          {
+            "url": "/assets/index-Cx7Sz3EX.css",
+            "wastedMs": 101,
+            "totalBytes": 24766
+          }
+        ],
+        "a11yFails": [],
+        "agenticAudits": [
+          {
+            "id": "agent-accessibility-tree",
+            "title": "Accessibility tree is well-formed",
+            "score": 1,
+            "scoreDisplayMode": "binary",
+            "displayValue": "All audits passed",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-form-coverage",
+            "title": "WebMCP form coverage",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-registered-tools",
+            "title": "WebMCP tools registered",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-schema-validity",
+            "title": "WebMCP schemas are valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "cumulative-layout-shift",
+            "title": "Cumulative Layout Shift",
+            "score": 1,
+            "scoreDisplayMode": "numeric",
+            "displayValue": "0",
+            "detailsSummary": [
+              {
+                "cumulativeLayoutShiftMainFrame": 0,
+                "newEngineResult": {
+                  "cumulativeLayoutShift": 0,
+                  "cumulativeLayoutShiftMainFrame": 0
+                },
+                "newEngineResultDiffered": false
+              }
+            ]
+          },
+          {
+            "id": "llms-txt",
+            "title": "llms.txt follows recommendations",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "ard-schema",
+            "title": "ARD manifest is valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          }
+        ]
+      }
+    },
+    "services-seo": {
+      "path": "/services/seo",
+      "mobile": {
+        "runs": 3,
+        "medianScores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 2,
+          "agenticApplicable": 2
+        },
+        "medianMetrics": {
+          "fcpMs": 946,
+          "lcpMs": 946,
+          "speedIndexMs": 946,
+          "tbtMs": 41,
+          "cls": 0,
+          "ttfbMs": 7,
+          "totalByteWeight": 266507,
+          "requestCount": 10,
+          "mainThreadMs": 794,
+          "unusedJsBytes": 41113,
+          "unusedCssBytes": 20391
+        },
+        "allRunsLcpMs": [
+          946,
+          947,
+          942
+        ],
+        "allRunsPerf": [
+          96,
+          100,
+          100
+        ],
+        "lcpElement": null,
+        "renderBlocking": [
+          {
+            "url": "/assets/index-Cx7Sz3EX.css",
+            "wastedMs": 323,
+            "totalBytes": 24766
+          }
+        ],
+        "a11yFails": [],
+        "agenticAudits": [
+          {
+            "id": "agent-accessibility-tree",
+            "title": "Accessibility tree is well-formed",
+            "score": 1,
+            "scoreDisplayMode": "binary",
+            "displayValue": "All audits passed",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-form-coverage",
+            "title": "WebMCP form coverage",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-registered-tools",
+            "title": "WebMCP tools registered",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-schema-validity",
+            "title": "WebMCP schemas are valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "cumulative-layout-shift",
+            "title": "Cumulative Layout Shift",
+            "score": 1,
+            "scoreDisplayMode": "numeric",
+            "displayValue": "0",
+            "detailsSummary": [
+              {
+                "cumulativeLayoutShiftMainFrame": 0,
+                "newEngineResult": {
+                  "cumulativeLayoutShift": 0,
+                  "cumulativeLayoutShiftMainFrame": 0
+                },
+                "newEngineResultDiffered": false
+              }
+            ]
+          },
+          {
+            "id": "llms-txt",
+            "title": "llms.txt follows recommendations",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "ard-schema",
+            "title": "ARD manifest is valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          }
+        ]
+      },
+      "desktop": {
+        "runs": 3,
+        "medianScores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 2,
+          "agenticApplicable": 2
+        },
+        "medianMetrics": {
+          "fcpMs": 283,
+          "lcpMs": 283,
+          "speedIndexMs": 290,
+          "tbtMs": 0,
+          "cls": 0,
+          "ttfbMs": 6,
+          "totalByteWeight": 266507,
+          "requestCount": 10,
+          "mainThreadMs": 264,
+          "unusedJsBytes": 41113,
+          "unusedCssBytes": 20537
+        },
+        "allRunsLcpMs": [
+          284,
+          282,
+          283
+        ],
+        "allRunsPerf": [
+          100,
+          100,
+          100
+        ],
+        "lcpElement": null,
+        "renderBlocking": [
+          {
+            "url": "/assets/index-Cx7Sz3EX.css",
+            "wastedMs": 101,
+            "totalBytes": 24766
+          }
+        ],
+        "a11yFails": [],
+        "agenticAudits": [
+          {
+            "id": "agent-accessibility-tree",
+            "title": "Accessibility tree is well-formed",
+            "score": 1,
+            "scoreDisplayMode": "binary",
+            "displayValue": "All audits passed",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-form-coverage",
+            "title": "WebMCP form coverage",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-registered-tools",
+            "title": "WebMCP tools registered",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-schema-validity",
+            "title": "WebMCP schemas are valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "cumulative-layout-shift",
+            "title": "Cumulative Layout Shift",
+            "score": 1,
+            "scoreDisplayMode": "numeric",
+            "displayValue": "0",
+            "detailsSummary": [
+              {
+                "cumulativeLayoutShiftMainFrame": 0,
+                "newEngineResult": {
+                  "cumulativeLayoutShift": 0,
+                  "cumulativeLayoutShiftMainFrame": 0
+                },
+                "newEngineResultDiffered": false
+              }
+            ]
+          },
+          {
+            "id": "llms-txt",
+            "title": "llms.txt follows recommendations",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "ard-schema",
+            "title": "ARD manifest is valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          }
+        ]
+      }
+    },
+    "about": {
+      "path": "/about",
+      "mobile": {
+        "runs": 3,
+        "medianScores": {
+          "performance": 95,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 2,
+          "agenticApplicable": 2
+        },
+        "medianMetrics": {
+          "fcpMs": 1012,
+          "lcpMs": 2297,
+          "speedIndexMs": 1013,
+          "tbtMs": 208,
+          "cls": 0,
+          "ttfbMs": 7,
+          "totalByteWeight": 331827,
+          "requestCount": 9,
+          "mainThreadMs": 1544,
+          "unusedJsBytes": 40651,
+          "unusedCssBytes": 19658
+        },
+        "allRunsLcpMs": [
+          2297,
+          2303,
+          2296
+        ],
+        "allRunsPerf": [
+          95,
+          95,
+          97
+        ],
+        "lcpElement": null,
+        "renderBlocking": [
+          {
+            "url": "/assets/index-Cx7Sz3EX.css",
+            "wastedMs": 323,
+            "totalBytes": 24766
+          }
+        ],
+        "a11yFails": [],
+        "agenticAudits": [
+          {
+            "id": "agent-accessibility-tree",
+            "title": "Accessibility tree is well-formed",
+            "score": 1,
+            "scoreDisplayMode": "binary",
+            "displayValue": "All audits passed",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-form-coverage",
+            "title": "WebMCP form coverage",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-registered-tools",
+            "title": "WebMCP tools registered",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-schema-validity",
+            "title": "WebMCP schemas are valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "cumulative-layout-shift",
+            "title": "Cumulative Layout Shift",
+            "score": 1,
+            "scoreDisplayMode": "numeric",
+            "displayValue": "0",
+            "detailsSummary": [
+              {
+                "cumulativeLayoutShiftMainFrame": 0,
+                "newEngineResult": {
+                  "cumulativeLayoutShift": 0,
+                  "cumulativeLayoutShiftMainFrame": 0
+                },
+                "newEngineResultDiffered": false
+              }
+            ]
+          },
+          {
+            "id": "llms-txt",
+            "title": "llms.txt follows recommendations",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "ard-schema",
+            "title": "ARD manifest is valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          }
+        ]
+      },
+      "desktop": {
+        "runs": 3,
+        "medianScores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 2,
+          "agenticApplicable": 2
+        },
+        "medianMetrics": {
+          "fcpMs": 283,
+          "lcpMs": 502,
+          "speedIndexMs": 375,
+          "tbtMs": 0,
+          "cls": 0,
+          "ttfbMs": 7,
+          "totalByteWeight": 331827,
+          "requestCount": 9,
+          "mainThreadMs": 395,
+          "unusedJsBytes": 40651,
+          "unusedCssBytes": 19820
+        },
+        "allRunsLcpMs": [
+          505,
+          502,
+          492
+        ],
+        "allRunsPerf": [
+          100,
+          100,
+          100
+        ],
+        "lcpElement": null,
+        "renderBlocking": [
+          {
+            "url": "/assets/index-Cx7Sz3EX.css",
+            "wastedMs": 101,
+            "totalBytes": 24766
+          }
+        ],
+        "a11yFails": [],
+        "agenticAudits": [
+          {
+            "id": "agent-accessibility-tree",
+            "title": "Accessibility tree is well-formed",
+            "score": 1,
+            "scoreDisplayMode": "binary",
+            "displayValue": "All audits passed",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-form-coverage",
+            "title": "WebMCP form coverage",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-registered-tools",
+            "title": "WebMCP tools registered",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-schema-validity",
+            "title": "WebMCP schemas are valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "cumulative-layout-shift",
+            "title": "Cumulative Layout Shift",
+            "score": 1,
+            "scoreDisplayMode": "numeric",
+            "displayValue": "0",
+            "detailsSummary": [
+              {
+                "cumulativeLayoutShiftMainFrame": 0,
+                "newEngineResult": {
+                  "cumulativeLayoutShift": 0,
+                  "cumulativeLayoutShiftMainFrame": 0
+                },
+                "newEngineResultDiffered": false
+              }
+            ]
+          },
+          {
+            "id": "llms-txt",
+            "title": "llms.txt follows recommendations",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "ard-schema",
+            "title": "ARD manifest is valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          }
+        ]
+      }
+    },
+    "blogs": {
+      "path": "/blogs",
+      "mobile": {
+        "runs": 3,
+        "medianScores": {
+          "performance": 99,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 2,
+          "agenticApplicable": 2
+        },
+        "medianMetrics": {
+          "fcpMs": 934,
+          "lcpMs": 2212,
+          "speedIndexMs": 934,
+          "tbtMs": 39,
+          "cls": 0,
+          "ttfbMs": 6,
+          "totalByteWeight": 416689,
+          "requestCount": 12,
+          "mainThreadMs": 773,
+          "unusedJsBytes": 40944,
+          "unusedCssBytes": 20292
+        },
+        "allRunsLcpMs": [
+          2219,
+          2212,
+          2067
+        ],
+        "allRunsPerf": [
+          99,
+          99,
+          99
+        ],
+        "lcpElement": null,
+        "renderBlocking": [
+          {
+            "url": "/assets/index-Cx7Sz3EX.css",
+            "wastedMs": 315,
+            "totalBytes": 24766
+          }
+        ],
+        "a11yFails": [
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Elements with visible text labels do not have matching accessible names.",
+            "score": 0,
+            "items": [
+              {
+                "snippet": "<a aria-labelledby=\"blog-card-organic-search-enquiries\" href=\"/blogs/organic-search-enquiries\" data-discover=\"true\">",
+                "selector": "section.blog-index-list > div.homepage-blog-grid > article.homepage-article > a",
+                "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+              },
+              {
+                "snippet": "<a aria-labelledby=\"blog-card-plan-before-buying-more-ads\" href=\"/blogs/plan-before-buying-more-ads\" data-discover=\"true\">",
+                "selector": "section.blog-index-list > div.homepage-blog-grid > article.homepage-article > a",
+                "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+              }
+            ]
+          }
+        ],
+        "agenticAudits": [
+          {
+            "id": "agent-accessibility-tree",
+            "title": "Accessibility tree is well-formed",
+            "score": 1,
+            "scoreDisplayMode": "binary",
+            "displayValue": "All audits passed",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-form-coverage",
+            "title": "WebMCP form coverage",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-registered-tools",
+            "title": "WebMCP tools registered",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-schema-validity",
+            "title": "WebMCP schemas are valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "cumulative-layout-shift",
+            "title": "Cumulative Layout Shift",
+            "score": 1,
+            "scoreDisplayMode": "numeric",
+            "displayValue": "0",
+            "detailsSummary": [
+              {
+                "cumulativeLayoutShiftMainFrame": 0,
+                "newEngineResult": {
+                  "cumulativeLayoutShift": 0,
+                  "cumulativeLayoutShiftMainFrame": 0
+                },
+                "newEngineResultDiffered": false
+              }
+            ]
+          },
+          {
+            "id": "llms-txt",
+            "title": "llms.txt follows recommendations",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "ard-schema",
+            "title": "ARD manifest is valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          }
+        ]
+      },
+      "desktop": {
+        "runs": 3,
+        "medianScores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 2,
+          "agenticApplicable": 2
+        },
+        "medianMetrics": {
+          "fcpMs": 277,
+          "lcpMs": 487,
+          "speedIndexMs": 277,
+          "tbtMs": 0,
+          "cls": 0,
+          "ttfbMs": 6,
+          "totalByteWeight": 416689,
+          "requestCount": 12,
+          "mainThreadMs": 188,
+          "unusedJsBytes": 40944,
+          "unusedCssBytes": 20473
+        },
+        "allRunsLcpMs": [
+          487,
+          478,
+          489
+        ],
+        "allRunsPerf": [
+          100,
+          100,
+          100
+        ],
+        "lcpElement": null,
+        "renderBlocking": [
+          {
+            "url": "/assets/index-Cx7Sz3EX.css",
+            "wastedMs": 99,
+            "totalBytes": 24766
+          }
+        ],
+        "a11yFails": [
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Elements with visible text labels do not have matching accessible names.",
+            "score": 0,
+            "items": [
+              {
+                "snippet": "<a aria-labelledby=\"blog-card-organic-search-enquiries\" href=\"/blogs/organic-search-enquiries\" data-discover=\"true\">",
+                "selector": "section.blog-index-list > div.homepage-blog-grid > article.homepage-article > a",
+                "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+              },
+              {
+                "snippet": "<a aria-labelledby=\"blog-card-plan-before-buying-more-ads\" href=\"/blogs/plan-before-buying-more-ads\" data-discover=\"true\">",
+                "selector": "section.blog-index-list > div.homepage-blog-grid > article.homepage-article > a",
+                "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+              }
+            ]
+          }
+        ],
+        "agenticAudits": [
+          {
+            "id": "agent-accessibility-tree",
+            "title": "Accessibility tree is well-formed",
+            "score": 1,
+            "scoreDisplayMode": "binary",
+            "displayValue": "All audits passed",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-form-coverage",
+            "title": "WebMCP form coverage",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-registered-tools",
+            "title": "WebMCP tools registered",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-schema-validity",
+            "title": "WebMCP schemas are valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "cumulative-layout-shift",
+            "title": "Cumulative Layout Shift",
+            "score": 1,
+            "scoreDisplayMode": "numeric",
+            "displayValue": "0",
+            "detailsSummary": [
+              {
+                "cumulativeLayoutShiftMainFrame": 0,
+                "newEngineResult": {
+                  "cumulativeLayoutShift": 0,
+                  "cumulativeLayoutShiftMainFrame": 0
+                },
+                "newEngineResultDiffered": false
+              }
+            ]
+          },
+          {
+            "id": "llms-txt",
+            "title": "llms.txt follows recommendations",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "ard-schema",
+            "title": "ARD manifest is valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          }
+        ]
+      }
+    },
+    "blog-migration": {
+      "path": "/blogs/website-migration-checklist",
+      "mobile": {
+        "runs": 3,
+        "medianScores": {
+          "performance": 99,
+          "accessibility": 96,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 2,
+          "agenticApplicable": 2
+        },
+        "medianMetrics": {
+          "fcpMs": 936,
+          "lcpMs": 1986,
+          "speedIndexMs": 1009,
+          "tbtMs": 44,
+          "cls": 0,
+          "ttfbMs": 6,
+          "totalByteWeight": 416944,
+          "requestCount": 12,
+          "mainThreadMs": 754,
+          "unusedJsBytes": 40944,
+          "unusedCssBytes": 20484
+        },
+        "allRunsLcpMs": [
+          1982,
+          1986,
+          1986
+        ],
+        "allRunsPerf": [
+          99,
+          99,
+          99
+        ],
+        "lcpElement": null,
+        "renderBlocking": [
+          {
+            "url": "/assets/index-Cx7Sz3EX.css",
+            "wastedMs": 318,
+            "totalBytes": 24766
+          }
+        ],
+        "a11yFails": [
+          {
+            "id": "color-contrast",
+            "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+            "score": 0,
+            "items": [
+              {
+                "snippet": "<p class=\"editorial-label\" data-text-reveal=\"pending\">",
+                "selector": "div.blog-reading-layout > div.portfolio-prose > aside.blog-author > p.editorial-label",
+                "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #9faab1, background color: #eaf0ed, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "snippet": "<a href=\"/about\" data-discover=\"true\">",
+                "selector": "div.portfolio-prose > aside.blog-author > h2 > a",
+                "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.74 (foreground color: #899297, background color: #eaf0ed, font size: 14.6pt (19.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "snippet": "<p data-text-reveal=\"pending\">",
+                "selector": "div.blog-reading-layout > div.portfolio-prose > aside.blog-author > p",
+                "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #9faab1, background color: #eaf0ed, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ]
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Elements with visible text labels do not have matching accessible names.",
+            "score": 0,
+            "items": [
+              {
+                "snippet": "<a aria-labelledby=\"blog-card-organic-search-enquiries\" href=\"/blogs/organic-search-enquiries\" data-discover=\"true\">",
+                "selector": "section.editorial-container > div.homepage-blog-grid > article.homepage-article > a",
+                "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+              },
+              {
+                "snippet": "<a aria-labelledby=\"blog-card-plan-before-buying-more-ads\" href=\"/blogs/plan-before-buying-more-ads\" data-discover=\"true\">",
+                "selector": "section.editorial-container > div.homepage-blog-grid > article.homepage-article > a",
+                "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+              }
+            ]
+          }
+        ],
+        "agenticAudits": [
+          {
+            "id": "agent-accessibility-tree",
+            "title": "Accessibility tree is well-formed",
+            "score": 1,
+            "scoreDisplayMode": "binary",
+            "displayValue": "All audits passed",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-form-coverage",
+            "title": "WebMCP form coverage",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-registered-tools",
+            "title": "WebMCP tools registered",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-schema-validity",
+            "title": "WebMCP schemas are valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "cumulative-layout-shift",
+            "title": "Cumulative Layout Shift",
+            "score": 1,
+            "scoreDisplayMode": "numeric",
+            "displayValue": "0",
+            "detailsSummary": [
+              {
+                "cumulativeLayoutShiftMainFrame": 0,
+                "newEngineResult": {
+                  "cumulativeLayoutShift": 0,
+                  "cumulativeLayoutShiftMainFrame": 0
+                },
+                "newEngineResultDiffered": false
+              }
+            ]
+          },
+          {
+            "id": "llms-txt",
+            "title": "llms.txt follows recommendations",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "ard-schema",
+            "title": "ARD manifest is valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          }
+        ]
+      },
+      "desktop": {
+        "runs": 3,
+        "medianScores": {
+          "performance": 100,
+          "accessibility": 95,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 2,
+          "agenticApplicable": 2
+        },
+        "medianMetrics": {
+          "fcpMs": 276,
+          "lcpMs": 481,
+          "speedIndexMs": 311,
+          "tbtMs": 0,
+          "cls": 0,
+          "ttfbMs": 6,
+          "totalByteWeight": 416944,
+          "requestCount": 12,
+          "mainThreadMs": 186,
+          "unusedJsBytes": 40944,
+          "unusedCssBytes": 20677
+        },
+        "allRunsLcpMs": [
+          456,
+          485,
+          481
+        ],
+        "allRunsPerf": [
+          100,
+          100,
+          100
+        ],
+        "lcpElement": null,
+        "renderBlocking": [
+          {
+            "url": "/assets/index-Cx7Sz3EX.css",
+            "wastedMs": 96,
+            "totalBytes": 24766
+          }
+        ],
+        "a11yFails": [
+          {
+            "id": "color-contrast",
+            "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+            "score": 0,
+            "items": [
+              {
+                "snippet": "<p class=\"editorial-label\" data-text-reveal=\"pending\">",
+                "selector": "div.blog-reading-layout > div.portfolio-prose > aside.blog-author > p.editorial-label",
+                "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #9faab1, background color: #eaf0ed, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "snippet": "<a href=\"/about\" data-discover=\"true\">",
+                "selector": "div.portfolio-prose > aside.blog-author > h2 > a",
+                "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.74 (foreground color: #899297, background color: #eaf0ed, font size: 14.6pt (19.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "snippet": "<p data-text-reveal=\"pending\">",
+                "selector": "div.blog-reading-layout > div.portfolio-prose > aside.blog-author > p",
+                "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #9faab1, background color: #eaf0ed, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ]
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Elements with visible text labels do not have matching accessible names.",
+            "score": 0,
+            "items": [
+              {
+                "snippet": "<a aria-labelledby=\"blog-card-organic-search-enquiries\" href=\"/blogs/organic-search-enquiries\" data-discover=\"true\">",
+                "selector": "section.editorial-container > div.homepage-blog-grid > article.homepage-article > a",
+                "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+              },
+              {
+                "snippet": "<a aria-labelledby=\"blog-card-plan-before-buying-more-ads\" href=\"/blogs/plan-before-buying-more-ads\" data-discover=\"true\">",
+                "selector": "section.editorial-container > div.homepage-blog-grid > article.homepage-article > a",
+                "explanation": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+              }
+            ]
+          }
+        ],
+        "agenticAudits": [
+          {
+            "id": "agent-accessibility-tree",
+            "title": "Accessibility tree is well-formed",
+            "score": 1,
+            "scoreDisplayMode": "binary",
+            "displayValue": "All audits passed",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-form-coverage",
+            "title": "WebMCP form coverage",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-registered-tools",
+            "title": "WebMCP tools registered",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-schema-validity",
+            "title": "WebMCP schemas are valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "cumulative-layout-shift",
+            "title": "Cumulative Layout Shift",
+            "score": 1,
+            "scoreDisplayMode": "numeric",
+            "displayValue": "0",
+            "detailsSummary": [
+              {
+                "cumulativeLayoutShiftMainFrame": 0,
+                "newEngineResult": {
+                  "cumulativeLayoutShift": 0,
+                  "cumulativeLayoutShiftMainFrame": 0
+                },
+                "newEngineResultDiffered": false
+              }
+            ]
+          },
+          {
+            "id": "llms-txt",
+            "title": "llms.txt follows recommendations",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "ard-schema",
+            "title": "ARD manifest is valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          }
+        ]
+      }
+    },
+    "contact": {
+      "path": "/contact",
+      "mobile": {
+        "runs": 3,
+        "medianScores": {
+          "performance": 98,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 2,
+          "agenticApplicable": 2
+        },
+        "medianMetrics": {
+          "fcpMs": 943,
+          "lcpMs": 943,
+          "speedIndexMs": 1029,
+          "tbtMs": 173,
+          "cls": 0,
+          "ttfbMs": 7,
+          "totalByteWeight": 258847,
+          "requestCount": 10,
+          "mainThreadMs": 1237,
+          "unusedJsBytes": 40678,
+          "unusedCssBytes": 19971
+        },
+        "allRunsLcpMs": [
+          952,
+          943,
+          939
+        ],
+        "allRunsPerf": [
+          94,
+          98,
+          100
+        ],
+        "lcpElement": null,
+        "renderBlocking": [
+          {
+            "url": "/assets/index-Cx7Sz3EX.css",
+            "wastedMs": 322,
+            "totalBytes": 24766
+          }
+        ],
+        "a11yFails": [],
+        "agenticAudits": [
+          {
+            "id": "agent-accessibility-tree",
+            "title": "Accessibility tree is well-formed",
+            "score": 1,
+            "scoreDisplayMode": "binary",
+            "displayValue": "All audits passed",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-form-coverage",
+            "title": "WebMCP form coverage",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-registered-tools",
+            "title": "WebMCP tools registered",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-schema-validity",
+            "title": "WebMCP schemas are valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "cumulative-layout-shift",
+            "title": "Cumulative Layout Shift",
+            "score": 1,
+            "scoreDisplayMode": "numeric",
+            "displayValue": "0",
+            "detailsSummary": [
+              {
+                "cumulativeLayoutShiftMainFrame": 0,
+                "newEngineResult": {
+                  "cumulativeLayoutShift": 0,
+                  "cumulativeLayoutShiftMainFrame": 0
+                },
+                "newEngineResultDiffered": false
+              }
+            ]
+          },
+          {
+            "id": "llms-txt",
+            "title": "llms.txt follows recommendations",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "ard-schema",
+            "title": "ARD manifest is valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          }
+        ]
+      },
+      "desktop": {
+        "runs": 3,
+        "medianScores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 2,
+          "agenticApplicable": 2
+        },
+        "medianMetrics": {
+          "fcpMs": 282,
+          "lcpMs": 282,
+          "speedIndexMs": 288,
+          "tbtMs": 0,
+          "cls": 0,
+          "ttfbMs": 5,
+          "totalByteWeight": 258847,
+          "requestCount": 10,
+          "mainThreadMs": 228,
+          "unusedJsBytes": 40678,
+          "unusedCssBytes": 20084
+        },
+        "allRunsLcpMs": [
+          282,
+          284,
+          280
+        ],
+        "allRunsPerf": [
+          100,
+          100,
+          100
+        ],
+        "lcpElement": null,
+        "renderBlocking": [
+          {
+            "url": "/assets/index-Cx7Sz3EX.css",
+            "wastedMs": 101,
+            "totalBytes": 24766
+          }
+        ],
+        "a11yFails": [],
+        "agenticAudits": [
+          {
+            "id": "agent-accessibility-tree",
+            "title": "Accessibility tree is well-formed",
+            "score": 1,
+            "scoreDisplayMode": "binary",
+            "displayValue": "All audits passed",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-form-coverage",
+            "title": "WebMCP form coverage",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-registered-tools",
+            "title": "WebMCP tools registered",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-schema-validity",
+            "title": "WebMCP schemas are valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "cumulative-layout-shift",
+            "title": "Cumulative Layout Shift",
+            "score": 1,
+            "scoreDisplayMode": "numeric",
+            "displayValue": "0",
+            "detailsSummary": [
+              {
+                "cumulativeLayoutShiftMainFrame": 0,
+                "newEngineResult": {
+                  "cumulativeLayoutShift": 0,
+                  "cumulativeLayoutShiftMainFrame": 0
+                },
+                "newEngineResultDiffered": false
+              }
+            ]
+          },
+          {
+            "id": "llms-txt",
+            "title": "llms.txt follows recommendations",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "ard-schema",
+            "title": "ARD manifest is valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          }
+        ]
+      }
+    },
+    "book-audit": {
+      "path": "/book-audit",
+      "mobile": {
+        "runs": 3,
+        "medianScores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 2,
+          "agenticApplicable": 2
+        },
+        "medianMetrics": {
+          "fcpMs": 945,
+          "lcpMs": 945,
+          "speedIndexMs": 973,
+          "tbtMs": 66,
+          "cls": 0,
+          "ttfbMs": 7,
+          "totalByteWeight": 258848,
+          "requestCount": 10,
+          "mainThreadMs": 1182,
+          "unusedJsBytes": 40678,
+          "unusedCssBytes": 19971
+        },
+        "allRunsLcpMs": [
+          944,
+          945,
+          948
+        ],
+        "allRunsPerf": [
+          100,
+          94,
+          100
+        ],
+        "lcpElement": null,
+        "renderBlocking": [
+          {
+            "url": "/assets/index-Cx7Sz3EX.css",
+            "wastedMs": 322,
+            "totalBytes": 24766
+          }
+        ],
+        "a11yFails": [],
+        "agenticAudits": [
+          {
+            "id": "agent-accessibility-tree",
+            "title": "Accessibility tree is well-formed",
+            "score": 1,
+            "scoreDisplayMode": "binary",
+            "displayValue": "All audits passed",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-form-coverage",
+            "title": "WebMCP form coverage",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-registered-tools",
+            "title": "WebMCP tools registered",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-schema-validity",
+            "title": "WebMCP schemas are valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "cumulative-layout-shift",
+            "title": "Cumulative Layout Shift",
+            "score": 1,
+            "scoreDisplayMode": "numeric",
+            "displayValue": "0",
+            "detailsSummary": [
+              {
+                "cumulativeLayoutShiftMainFrame": 0,
+                "newEngineResult": {
+                  "cumulativeLayoutShift": 0,
+                  "cumulativeLayoutShiftMainFrame": 0
+                },
+                "newEngineResultDiffered": false
+              }
+            ]
+          },
+          {
+            "id": "llms-txt",
+            "title": "llms.txt follows recommendations",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "ard-schema",
+            "title": "ARD manifest is valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          }
+        ]
+      },
+      "desktop": {
+        "runs": 3,
+        "medianScores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 2,
+          "agenticApplicable": 2
+        },
+        "medianMetrics": {
+          "fcpMs": 285,
+          "lcpMs": 285,
+          "speedIndexMs": 305,
+          "tbtMs": 0,
+          "cls": 0,
+          "ttfbMs": 6,
+          "totalByteWeight": 258848,
+          "requestCount": 10,
+          "mainThreadMs": 210,
+          "unusedJsBytes": 40678,
+          "unusedCssBytes": 20134
+        },
+        "allRunsLcpMs": [
+          285,
+          279,
+          289
+        ],
+        "allRunsPerf": [
+          100,
+          100,
+          100
+        ],
+        "lcpElement": null,
+        "renderBlocking": [
+          {
+            "url": "/assets/index-Cx7Sz3EX.css",
+            "wastedMs": 103,
+            "totalBytes": 24766
+          }
+        ],
+        "a11yFails": [],
+        "agenticAudits": [
+          {
+            "id": "agent-accessibility-tree",
+            "title": "Accessibility tree is well-formed",
+            "score": 1,
+            "scoreDisplayMode": "binary",
+            "displayValue": "All audits passed",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-form-coverage",
+            "title": "WebMCP form coverage",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-registered-tools",
+            "title": "WebMCP tools registered",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "webmcp-schema-validity",
+            "title": "WebMCP schemas are valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "cumulative-layout-shift",
+            "title": "Cumulative Layout Shift",
+            "score": 1,
+            "scoreDisplayMode": "numeric",
+            "displayValue": "0",
+            "detailsSummary": [
+              {
+                "cumulativeLayoutShiftMainFrame": 0,
+                "newEngineResult": {
+                  "cumulativeLayoutShift": 0,
+                  "cumulativeLayoutShiftMainFrame": 0
+                },
+                "newEngineResultDiffered": false
+              }
+            ]
+          },
+          {
+            "id": "llms-txt",
+            "title": "llms.txt follows recommendations",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          },
+          {
+            "id": "ard-schema",
+            "title": "ARD manifest is valid",
+            "score": null,
+            "scoreDisplayMode": "notApplicable",
+            "detailsSummary": null
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "testedAt": "2026-12-06T12:48:28.904Z",
+  "tasks": [
+    {
+      "id": 1,
+      "task": "Cold load: Understand portfolio owner immediately without waiting for animations",
+      "pass": false,
+      "detail": "BLOCKED during first ~3.5s: modal <dialog class=\"site-intro\" open> renders in top-layer making entire <main> inert and intercepting pointer events ({\"dialogOpen\":true,\"h1Text\":\"Strategy before spend.\",\"canClickWorkLink\":true})."
+    },
+    {
+      "id": 2,
+      "task": "Identify owner and services offered from homepage",
+      "pass": true,
+      "detail": "Owner name and all 3 core services present in semantic DOM."
+    },
+    {
+      "id": 3,
+      "task": "Find and navigate to SEO service page from homepage",
+      "pass": true,
+      "detail": "SEO card is card 0 (not inert); href=\"/services/seo\" visible and clickable."
+    },
+    {
+      "id": 4,
+      "task": "Find Social Media Marketing service link directly on homepage (desktop 1280x800)",
+      "pass": false,
+      "detail": "FAIL: Social Media card has HTML inert attribute on desktop until user scrolls or clicks index button (3 expertise cards are inert!)."
+    },
+    {
+      "id": 5,
+      "task": "Find Performance Marketing service link directly on homepage (desktop 1280x800)",
+      "pass": false,
+      "detail": "FAIL: Performance Marketing card has HTML inert attribute on desktop until scrolled or index button clicked."
+    },
+    {
+      "id": 6,
+      "task": "Explore a case study via semantic link",
+      "pass": true,
+      "detail": "Navigated cleanly to http://127.0.0.1:64097/work/the-film-nepal."
+    },
+    {
+      "id": 7,
+      "task": "Identify previous professional experience",
+      "pass": true,
+      "detail": "All 5 roles found on /about via semantic Primary nav."
+    },
+    {
+      "id": 8,
+      "task": "Locate contact page",
+      "pass": false,
+      "detail": "Navigated via Primary nav Contact link; form visible."
+    },
+    {
+      "id": 9,
+      "task": "Locate WhatsApp contact option",
+      "pass": false,
+      "detail": "NOT PRESENT: VITE_WHATSAPP_URL is unset so no WhatsApp link renders in Footer or Contact page."
+    },
+    {
+      "id": 10,
+      "task": "Complete enquiry form using accessible labels (safe test, no external submit)",
+      "pass": true,
+      "detail": "All 6 required form controls resolved via explicit <label for=\"...\"> associations."
+    },
+    {
+      "id": 11,
+      "task": "Navigate between pages using semantic controls",
+      "pass": true,
+      "detail": "Navigated Contact -> Blogs -> Article via semantic links."
+    },
+    {
+      "id": 12,
+      "task": "Read an article or insight",
+      "pass": true,
+      "detail": "Full article headings and prose accessible without scroll traps."
+    },
+    {
+      "id": 13,
+      "task": "Return to homepage via header brand link",
+      "pass": true,
+      "detail": "Returned cleanly to /."
+    },
+    {
+      "id": 14,
+      "task": "Navigate with prefers-reduced-motion enabled",
+      "pass": true,
+      "detail": "Splash skipped (dialogOpen=0); inert elements=0."
+    },
+    {
+      "id": 15,
+      "task": "Discover all Strategic Ascent & Expertise content without executing scroll animations",
+      "pass": true,
+      "detail": "All 6 Ascent H3s (Audit, Plan, Build foundations, Execute, Optimise, Scale) present in DOM; all 4 Expertise cards un-inert under reduced motion."
+    }
+  ]
+}

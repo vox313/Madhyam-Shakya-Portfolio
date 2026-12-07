@@ -1,0 +1,102 @@
+[
+  {
+    "url": "/work",
+    "resourceType": "Document",
+    "statusCode": 200,
+    "transferSize": 6248,
+    "resourceSize": 27302,
+    "startTime": 1,
+    "endTime": 13,
+    "priority": "VeryHigh"
+  },
+  {
+    "url": "/fonts/sora-latin.woff2",
+    "resourceType": "Font",
+    "statusCode": 200,
+    "transferSize": 25539,
+    "resourceSize": 25284,
+    "startTime": 68,
+    "endTime": 100,
+    "priority": "High"
+  },
+  {
+    "url": "/fonts/instrumentsans-latin.woff2",
+    "resourceType": "Font",
+    "statusCode": 200,
+    "transferSize": 30347,
+    "resourceSize": 30092,
+    "startTime": 68,
+    "endTime": 100,
+    "priority": "High"
+  },
+  {
+    "url": "/assets/index-Be_sOal7.js",
+    "resourceType": "Script",
+    "statusCode": 200,
+    "transferSize": 37434,
+    "resourceSize": 121693,
+    "startTime": 69,
+    "endTime": 113,
+    "priority": "High"
+  },
+  {
+    "url": "/assets/react-vendor-DxdQDRP7.js",
+    "resourceType": "Script",
+    "statusCode": 200,
+    "transferSize": 69535,
+    "resourceSize": 223062,
+    "startTime": 69,
+    "endTime": 121,
+    "priority": "High"
+  },
+  {
+    "url": "/assets/router-CccwT-1V.js",
+    "resourceType": "Script",
+    "statusCode": 200,
+    "transferSize": 14547,
+    "resourceSize": 39133,
+    "startTime": 69,
+    "endTime": 108,
+    "priority": "High"
+  },
+  {
+    "url": "/assets/index-Cx7Sz3EX.css",
+    "resourceType": "Stylesheet",
+    "statusCode": 200,
+    "transferSize": 24766,
+    "resourceSize": 112159,
+    "startTime": 70,
+    "endTime": 109,
+    "priority": "VeryHigh"
+  },
+  {
+    "url": "/assets/the-film-nepal-I4F3bFP8.png",
+    "resourceType": "Image",
+    "statusCode": 200,
+    "transferSize": 8537,
+    "resourceSize": 8283,
+    "startTime": 270,
+    "endTime": 281,
+    "priority": "Low"
+  },
+  {
+    "url": "/assets/nightvision-DPNAcLsQ.png",
+    "resourceType": "Image",
+    "statusCode": 200,
+    "transferSize": 92056,
+    "resourceSize": 91793,
+    "startTime": 270,
+    "endTime": 282,
+    "priority": "Low"
+  },
+  {
+    "url": "/favicon.svg",
+    "resourceType": "Other",
+    "statusCode": 200,
+    "transferSize": 500,
+    "resourceSize": 347,
+    "startTime": 362,
+    "endTime": 369,
+    "priority": "High"
+  }
+]

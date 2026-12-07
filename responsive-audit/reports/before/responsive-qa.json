@@ -1,0 +1,8716 @@
+{
+  "phase": "before",
+  "testedAt": "2026-12-06T14:47:27.109Z",
+  "viewportsTested": [
+    "320x568",
+    "360x800",
+    "375x812",
+    "390x844",
+    "393x852",
+    "414x896",
+    "430x932",
+    "844x390-landscape",
+    "768x1024",
+    "820x1180",
+    "1024x1366",
+    "1280x800",
+    "1440x900",
+    "1920x1080"
+  ],
+  "routesTested": [
+    "/",
+    "/work",
+    "/work/the-film-nepal",
+    "/services",
+    "/services/seo",
+    "/about",
+    "/blogs",
+    "/blogs/website-migration-checklist",
+    "/contact",
+    "/book-audit",
+    "/does-not-exist"
+  ],
+  "matrix": [
+    {
+      "viewport": "320x568",
+      "group": "mobile",
+      "route": "/",
+      "slug": "home",
+      "innerW": 320,
+      "innerH": 568,
+      "scrollW": 320,
+      "scrollH": 8772,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 13,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "SEO",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Ads",
+          "w": 33,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "hero-orbit-playback",
+          "text": "Pause capability rotation",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "summit-arrow-btn",
+          "text": "Previous stage",
+          "w": 36,
+          "h": 36
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "summit-arrow-btn",
+          "text": "Next stage",
+          "w": 36,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "320x568",
+      "group": "mobile",
+      "route": "/work",
+      "slug": "work",
+      "innerW": 320,
+      "innerH": 568,
+      "scrollW": 320,
+      "scrollH": 5800,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "320x568",
+      "group": "mobile",
+      "route": "/work/the-film-nepal",
+      "slug": "work-detail",
+      "innerW": 320,
+      "innerH": 568,
+      "scrollW": 320,
+      "scrollH": 3106,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "320x568",
+      "group": "mobile",
+      "route": "/services",
+      "slug": "services",
+      "innerW": 320,
+      "innerH": 568,
+      "scrollW": 320,
+      "scrollH": 8675,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 10,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Be easier to find",
+          "w": 238,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Give campaigns a clear job",
+          "w": 238,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "320x568",
+      "group": "mobile",
+      "route": "/services/seo",
+      "slug": "service-detail",
+      "innerW": 320,
+      "innerH": 568,
+      "scrollW": 320,
+      "scrollH": 2748,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "320x568",
+      "group": "mobile",
+      "route": "/about",
+      "slug": "about",
+      "innerW": 320,
+      "innerH": 568,
+      "scrollW": 320,
+      "scrollH": 6917,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 11,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "madhyam.growth@gmail.com",
+          "w": 227,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396 / 9847214863",
+          "w": 200,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "LinkedIn",
+          "w": 80,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "320x568",
+      "group": "mobile",
+      "route": "/blogs",
+      "slug": "blogs",
+      "innerW": 320,
+      "innerH": 568,
+      "scrollW": 320,
+      "scrollH": 2901,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "320x568",
+      "group": "mobile",
+      "route": "/blogs/website-migration-checklist",
+      "slug": "blog-post",
+      "innerW": 320,
+      "innerH": 568,
+      "scrollW": 320,
+      "scrollH": 3249,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 13,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Madhyam Shakya",
+          "w": 117,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Inventory the pages that matter",
+          "w": 204,
+          "h": 31
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Map old URLs to useful destinations",
+          "w": 229,
+          "h": 31
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Compare after launch",
+          "w": 141,
+          "h": 31
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Madhyam Shakya",
+          "w": 162,
+          "h": 25
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "320x568",
+      "group": "mobile",
+      "route": "/contact",
+      "slug": "contact",
+      "innerW": 320,
+      "innerH": 568,
+      "scrollW": 320,
+      "scrollH": 3576,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "contact-copy-btn",
+          "text": "Copy",
+          "w": 69,
+          "h": 30
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 90,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 90,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Message on LinkedIn",
+          "w": 164,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [
+        {
+          "name": "name",
+          "fontSize": 15.2
+        },
+        {
+          "name": "email",
+          "fontSize": 15.2
+        },
+        {
+          "name": "company",
+          "fontSize": 15.2
+        },
+        {
+          "name": "phone",
+          "fontSize": 15.2
+        },
+        {
+          "name": "service",
+          "fontSize": 15.2
+        },
+        {
+          "name": "website",
+          "fontSize": 15.2
+        },
+        {
+          "name": "message",
+          "fontSize": 15.2
+        }
+      ],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "320x568",
+      "group": "mobile",
+      "route": "/book-audit",
+      "slug": "book-audit",
+      "innerW": 320,
+      "innerH": 568,
+      "scrollW": 320,
+      "scrollH": 3542,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "contact-copy-btn",
+          "text": "Copy",
+          "w": 69,
+          "h": 30
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 90,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 90,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Message on LinkedIn",
+          "w": 164,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [
+        {
+          "name": "name",
+          "fontSize": 15.2
+        },
+        {
+          "name": "email",
+          "fontSize": 15.2
+        },
+        {
+          "name": "company",
+          "fontSize": 15.2
+        },
+        {
+          "name": "phone",
+          "fontSize": 15.2
+        },
+        {
+          "name": "service",
+          "fontSize": 15.2
+        },
+        {
+          "name": "website",
+          "fontSize": 15.2
+        },
+        {
+          "name": "message",
+          "fontSize": 15.2
+        }
+      ],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "320x568",
+      "group": "mobile",
+      "route": "/does-not-exist",
+      "slug": "not-found",
+      "innerW": 320,
+      "innerH": 568,
+      "scrollW": 320,
+      "scrollH": 1101,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 161,
+          "h": 25
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    {
+      "viewport": "360x800",
+      "group": "mobile",
+      "route": "/",
+      "slug": "home",
+      "innerW": 360,
+      "innerH": 800,
+      "scrollW": 360,
+      "scrollH": 8650,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 13,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "SEO",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Ads",
+          "w": 33,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "hero-orbit-playback",
+          "text": "Pause capability rotation",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "summit-arrow-btn",
+          "text": "Previous stage",
+          "w": 36,
+          "h": 36
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "summit-arrow-btn",
+          "text": "Next stage",
+          "w": 36,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "360x800",
+      "group": "mobile",
+      "route": "/work",
+      "slug": "work",
+      "innerW": 360,
+      "innerH": 800,
+      "scrollW": 360,
+      "scrollH": 5438,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "360x800",
+      "group": "mobile",
+      "route": "/work/the-film-nepal",
+      "slug": "work-detail",
+      "innerW": 360,
+      "innerH": 800,
+      "scrollW": 360,
+      "scrollH": 2917,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "360x800",
+      "group": "mobile",
+      "route": "/services",
+      "slug": "services",
+      "innerW": 360,
+      "innerH": 800,
+      "scrollW": 360,
+      "scrollH": 8112,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 11,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Be easier to find",
+          "w": 278,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Give campaigns a clear job",
+          "w": 278,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Know what leads to enquiries",
+          "w": 278,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "360x800",
+      "group": "mobile",
+      "route": "/services/seo",
+      "slug": "service-detail",
+      "innerW": 360,
+      "innerH": 800,
+      "scrollW": 360,
+      "scrollH": 2485,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "360x800",
+      "group": "mobile",
+      "route": "/about",
+      "slug": "about",
+      "innerW": 360,
+      "innerH": 800,
+      "scrollW": 360,
+      "scrollH": 6211,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 11,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "madhyam.growth@gmail.com",
+          "w": 227,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396 / 9847214863",
+          "w": 200,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "LinkedIn",
+          "w": 80,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "360x800",
+      "group": "mobile",
+      "route": "/blogs",
+      "slug": "blogs",
+      "innerW": 360,
+      "innerH": 800,
+      "scrollW": 360,
+      "scrollH": 2802,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "360x800",
+      "group": "mobile",
+      "route": "/blogs/website-migration-checklist",
+      "slug": "blog-post",
+      "innerW": 360,
+      "innerH": 800,
+      "scrollW": 360,
+      "scrollH": 3199,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 13,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Madhyam Shakya",
+          "w": 117,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Inventory the pages that matter",
+          "w": 204,
+          "h": 31
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Map old URLs to useful destinations",
+          "w": 229,
+          "h": 31
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Compare after launch",
+          "w": 141,
+          "h": 31
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Madhyam Shakya",
+          "w": 162,
+          "h": 25
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "360x800",
+      "group": "mobile",
+      "route": "/contact",
+      "slug": "contact",
+      "innerW": 360,
+      "innerH": 800,
+      "scrollW": 360,
+      "scrollH": 3286,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "contact-copy-btn",
+          "text": "Copy",
+          "w": 69,
+          "h": 30
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 90,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 90,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Message on LinkedIn",
+          "w": 164,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [
+        {
+          "name": "name",
+          "fontSize": 15.2
+        },
+        {
+          "name": "email",
+          "fontSize": 15.2
+        },
+        {
+          "name": "company",
+          "fontSize": 15.2
+        },
+        {
+          "name": "phone",
+          "fontSize": 15.2
+        },
+        {
+          "name": "service",
+          "fontSize": 15.2
+        },
+        {
+          "name": "website",
+          "fontSize": 15.2
+        },
+        {
+          "name": "message",
+          "fontSize": 15.2
+        }
+      ],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "360x800",
+      "group": "mobile",
+      "route": "/book-audit",
+      "slug": "book-audit",
+      "innerW": 360,
+      "innerH": 800,
+      "scrollW": 360,
+      "scrollH": 3284,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "contact-copy-btn",
+          "text": "Copy",
+          "w": 69,
+          "h": 30
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 90,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 90,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Message on LinkedIn",
+          "w": 164,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [
+        {
+          "name": "name",
+          "fontSize": 15.2
+        },
+        {
+          "name": "email",
+          "fontSize": 15.2
+        },
+        {
+          "name": "company",
+          "fontSize": 15.2
+        },
+        {
+          "name": "phone",
+          "fontSize": 15.2
+        },
+        {
+          "name": "service",
+          "fontSize": 15.2
+        },
+        {
+          "name": "website",
+          "fontSize": 15.2
+        },
+        {
+          "name": "message",
+          "fontSize": 15.2
+        }
+      ],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "360x800",
+      "group": "mobile",
+      "route": "/does-not-exist",
+      "slug": "not-found",
+      "innerW": 360,
+      "innerH": 800,
+      "scrollW": 360,
+      "scrollH": 1237,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    {
+      "viewport": "375x812",
+      "group": "mobile",
+      "route": "/",
+      "slug": "home",
+      "innerW": 375,
+      "innerH": 812,
+      "scrollW": 375,
+      "scrollH": 8595,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 13,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "SEO",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Ads",
+          "w": 33,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "hero-orbit-playback",
+          "text": "Pause capability rotation",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "summit-arrow-btn",
+          "text": "Previous stage",
+          "w": 36,
+          "h": 36
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "summit-arrow-btn",
+          "text": "Next stage",
+          "w": 36,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "375x812",
+      "group": "mobile",
+      "route": "/work",
+      "slug": "work",
+      "innerW": 375,
+      "innerH": 812,
+      "scrollW": 375,
+      "scrollH": 5347,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "375x812",
+      "group": "mobile",
+      "route": "/work/the-film-nepal",
+      "slug": "work-detail",
+      "innerW": 375,
+      "innerH": 812,
+      "scrollW": 375,
+      "scrollH": 2917,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "375x812",
+      "group": "mobile",
+      "route": "/services",
+      "slug": "services",
+      "innerW": 375,
+      "innerH": 812,
+      "scrollW": 375,
+      "scrollH": 7922,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 11,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Be easier to find",
+          "w": 292,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Give campaigns a clear job",
+          "w": 292,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Know what leads to enquiries",
+          "w": 292,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "375x812",
+      "group": "mobile",
+      "route": "/services/seo",
+      "slug": "service-detail",
+      "innerW": 375,
+      "innerH": 812,
+      "scrollW": 375,
+      "scrollH": 2413,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "375x812",
+      "group": "mobile",
+      "route": "/about",
+      "slug": "about",
+      "innerW": 375,
+      "innerH": 812,
+      "scrollW": 375,
+      "scrollH": 6174,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 11,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "madhyam.growth@gmail.com",
+          "w": 227,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396 / 9847214863",
+          "w": 200,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "LinkedIn",
+          "w": 80,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "390x844",
+      "group": "mobile",
+      "route": "/",
+      "slug": "home",
+      "innerW": 390,
+      "innerH": 844,
+      "scrollW": 390,
+      "scrollH": 8566,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 13,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "SEO",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Ads",
+          "w": 33,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "hero-orbit-playback",
+          "text": "Pause capability rotation",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "summit-arrow-btn",
+          "text": "Previous stage",
+          "w": 36,
+          "h": 36
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "summit-arrow-btn",
+          "text": "Next stage",
+          "w": 36,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "390x844",
+      "group": "mobile",
+      "route": "/work",
+      "slug": "work",
+      "innerW": 390,
+      "innerH": 844,
+      "scrollW": 390,
+      "scrollH": 5205,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "390x844",
+      "group": "mobile",
+      "route": "/work/the-film-nepal",
+      "slug": "work-detail",
+      "innerW": 390,
+      "innerH": 844,
+      "scrollW": 390,
+      "scrollH": 2860,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "390x844",
+      "group": "mobile",
+      "route": "/services",
+      "slug": "services",
+      "innerW": 390,
+      "innerH": 844,
+      "scrollW": 390,
+      "scrollH": 7785,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 11,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Be easier to find",
+          "w": 305,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Give campaigns a clear job",
+          "w": 305,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Know what leads to enquiries",
+          "w": 305,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "390x844",
+      "group": "mobile",
+      "route": "/services/seo",
+      "slug": "service-detail",
+      "innerW": 390,
+      "innerH": 844,
+      "scrollW": 390,
+      "scrollH": 2365,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "390x844",
+      "group": "mobile",
+      "route": "/about",
+      "slug": "about",
+      "innerW": 390,
+      "innerH": 844,
+      "scrollW": 390,
+      "scrollH": 6111,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 11,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "madhyam.growth@gmail.com",
+          "w": 227,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396 / 9847214863",
+          "w": 200,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "LinkedIn",
+          "w": 80,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "390x844",
+      "group": "mobile",
+      "route": "/blogs",
+      "slug": "blogs",
+      "innerW": 390,
+      "innerH": 844,
+      "scrollW": 390,
+      "scrollH": 2831,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "390x844",
+      "group": "mobile",
+      "route": "/blogs/website-migration-checklist",
+      "slug": "blog-post",
+      "innerW": 390,
+      "innerH": 844,
+      "scrollW": 390,
+      "scrollH": 3191,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 13,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Madhyam Shakya",
+          "w": 117,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Inventory the pages that matter",
+          "w": 204,
+          "h": 31
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Map old URLs to useful destinations",
+          "w": 229,
+          "h": 31
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Compare after launch",
+          "w": 141,
+          "h": 31
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Madhyam Shakya",
+          "w": 162,
+          "h": 25
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "390x844",
+      "group": "mobile",
+      "route": "/contact",
+      "slug": "contact",
+      "innerW": 390,
+      "innerH": 844,
+      "scrollW": 390,
+      "scrollH": 3263,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "contact-copy-btn",
+          "text": "Copy",
+          "w": 69,
+          "h": 30
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 90,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 90,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Message on LinkedIn",
+          "w": 164,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [
+        {
+          "name": "name",
+          "fontSize": 15.2
+        },
+        {
+          "name": "email",
+          "fontSize": 15.2
+        },
+        {
+          "name": "company",
+          "fontSize": 15.2
+        },
+        {
+          "name": "phone",
+          "fontSize": 15.2
+        },
+        {
+          "name": "service",
+          "fontSize": 15.2
+        },
+        {
+          "name": "website",
+          "fontSize": 15.2
+        },
+        {
+          "name": "message",
+          "fontSize": 15.2
+        }
+      ],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "390x844",
+      "group": "mobile",
+      "route": "/book-audit",
+      "slug": "book-audit",
+      "innerW": 390,
+      "innerH": 844,
+      "scrollW": 390,
+      "scrollH": 3235,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "contact-copy-btn",
+          "text": "Copy",
+          "w": 69,
+          "h": 30
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 90,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 90,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Message on LinkedIn",
+          "w": 164,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [
+        {
+          "name": "name",
+          "fontSize": 15.2
+        },
+        {
+          "name": "email",
+          "fontSize": 15.2
+        },
+        {
+          "name": "company",
+          "fontSize": 15.2
+        },
+        {
+          "name": "phone",
+          "fontSize": 15.2
+        },
+        {
+          "name": "service",
+          "fontSize": 15.2
+        },
+        {
+          "name": "website",
+          "fontSize": 15.2
+        },
+        {
+          "name": "message",
+          "fontSize": 15.2
+        }
+      ],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "390x844",
+      "group": "mobile",
+      "route": "/does-not-exist",
+      "slug": "not-found",
+      "innerW": 390,
+      "innerH": 844,
+      "scrollW": 390,
+      "scrollH": 1267,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    {
+      "viewport": "393x852",
+      "group": "mobile",
+      "route": "/",
+      "slug": "home",
+      "innerW": 393,
+      "innerH": 852,
+      "scrollW": 393,
+      "scrollH": 8583,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 13,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "SEO",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Ads",
+          "w": 33,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "hero-orbit-playback",
+          "text": "Pause capability rotation",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "summit-arrow-btn",
+          "text": "Previous stage",
+          "w": 36,
+          "h": 36
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "summit-arrow-btn",
+          "text": "Next stage",
+          "w": 36,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "393x852",
+      "group": "mobile",
+      "route": "/work",
+      "slug": "work",
+      "innerW": 393,
+      "innerH": 852,
+      "scrollW": 393,
+      "scrollH": 5205,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "393x852",
+      "group": "mobile",
+      "route": "/work/the-film-nepal",
+      "slug": "work-detail",
+      "innerW": 393,
+      "innerH": 852,
+      "scrollW": 393,
+      "scrollH": 2860,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "393x852",
+      "group": "mobile",
+      "route": "/services",
+      "slug": "services",
+      "innerW": 393,
+      "innerH": 852,
+      "scrollW": 393,
+      "scrollH": 7785,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 11,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Be easier to find",
+          "w": 308,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Give campaigns a clear job",
+          "w": 308,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Know what leads to enquiries",
+          "w": 308,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "393x852",
+      "group": "mobile",
+      "route": "/services/seo",
+      "slug": "service-detail",
+      "innerW": 393,
+      "innerH": 852,
+      "scrollW": 393,
+      "scrollH": 2338,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "393x852",
+      "group": "mobile",
+      "route": "/about",
+      "slug": "about",
+      "innerW": 393,
+      "innerH": 852,
+      "scrollW": 393,
+      "scrollH": 6111,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 11,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "madhyam.growth@gmail.com",
+          "w": 227,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396 / 9847214863",
+          "w": 200,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "LinkedIn",
+          "w": 80,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "414x896",
+      "group": "mobile",
+      "route": "/",
+      "slug": "home",
+      "innerW": 414,
+      "innerH": 896,
+      "scrollW": 414,
+      "scrollH": 8593,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 13,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "SEO",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Ads",
+          "w": 33,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "hero-orbit-playback",
+          "text": "Pause capability rotation",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "summit-arrow-btn",
+          "text": "Previous stage",
+          "w": 36,
+          "h": 36
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "summit-arrow-btn",
+          "text": "Next stage",
+          "w": 36,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "414x896",
+      "group": "mobile",
+      "route": "/work",
+      "slug": "work",
+      "innerW": 414,
+      "innerH": 896,
+      "scrollW": 414,
+      "scrollH": 5142,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "414x896",
+      "group": "mobile",
+      "route": "/work/the-film-nepal",
+      "slug": "work-detail",
+      "innerW": 414,
+      "innerH": 896,
+      "scrollW": 414,
+      "scrollH": 2860,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "414x896",
+      "group": "mobile",
+      "route": "/services",
+      "slug": "services",
+      "innerW": 414,
+      "innerH": 896,
+      "scrollW": 414,
+      "scrollH": 7559,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 11,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Be easier to find",
+          "w": 326,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Give campaigns a clear job",
+          "w": 326,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Know what leads to enquiries",
+          "w": 326,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "414x896",
+      "group": "mobile",
+      "route": "/services/seo",
+      "slug": "service-detail",
+      "innerW": 414,
+      "innerH": 896,
+      "scrollW": 414,
+      "scrollH": 2298,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "414x896",
+      "group": "mobile",
+      "route": "/about",
+      "slug": "about",
+      "innerW": 414,
+      "innerH": 896,
+      "scrollW": 414,
+      "scrollH": 5983,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 11,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "madhyam.growth@gmail.com",
+          "w": 227,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396 / 9847214863",
+          "w": 200,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "LinkedIn",
+          "w": 80,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "430x932",
+      "group": "mobile",
+      "route": "/",
+      "slug": "home",
+      "innerW": 430,
+      "innerH": 932,
+      "scrollW": 430,
+      "scrollH": 8610,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 13,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "SEO",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Ads",
+          "w": 33,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "hero-orbit-playback",
+          "text": "Pause capability rotation",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "summit-arrow-btn",
+          "text": "Previous stage",
+          "w": 36,
+          "h": 36
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "summit-arrow-btn",
+          "text": "Next stage",
+          "w": 36,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "430x932",
+      "group": "mobile",
+      "route": "/work",
+      "slug": "work",
+      "innerW": 430,
+      "innerH": 932,
+      "scrollW": 430,
+      "scrollH": 5142,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "430x932",
+      "group": "mobile",
+      "route": "/work/the-film-nepal",
+      "slug": "work-detail",
+      "innerW": 430,
+      "innerH": 932,
+      "scrollW": 430,
+      "scrollH": 2835,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "430x932",
+      "group": "mobile",
+      "route": "/services",
+      "slug": "services",
+      "innerW": 430,
+      "innerH": 932,
+      "scrollW": 430,
+      "scrollH": 7400,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 11,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Be easier to find",
+          "w": 341,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Give campaigns a clear job",
+          "w": 341,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Know what leads to enquiries",
+          "w": 341,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "430x932",
+      "group": "mobile",
+      "route": "/services/seo",
+      "slug": "service-detail",
+      "innerW": 430,
+      "innerH": 932,
+      "scrollW": 430,
+      "scrollH": 2274,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 8,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 34,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 35,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "430x932",
+      "group": "mobile",
+      "route": "/about",
+      "slug": "about",
+      "innerW": 430,
+      "innerH": 932,
+      "scrollW": 430,
+      "scrollH": 5932,
+      "overflow": false,
+      "headerHeight": 66,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 11,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "madhyam.growth@gmail.com",
+          "w": 227,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396 / 9847214863",
+          "w": 200,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "LinkedIn",
+          "w": 80,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9847214863",
+          "w": 84,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "844x390-landscape",
+      "group": "landscape",
+      "route": "/",
+      "slug": "home",
+      "innerW": 844,
+      "innerH": 390,
+      "scrollW": 844,
+      "scrollH": 6849,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 17,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "SEO",
+          "w": 40,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Ads",
+          "w": 37,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "hero-orbit-playback",
+          "text": "Pause capability rotation",
+          "w": 39,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "844x390-landscape",
+      "group": "landscape",
+      "route": "/work",
+      "slug": "work",
+      "innerW": 844,
+      "innerH": 390,
+      "scrollW": 844,
+      "scrollH": 4132,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "844x390-landscape",
+      "group": "landscape",
+      "route": "/work/the-film-nepal",
+      "slug": "work-detail",
+      "innerW": 844,
+      "innerH": 390,
+      "scrollW": 844,
+      "scrollH": 2632,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "844x390-landscape",
+      "group": "landscape",
+      "route": "/services",
+      "slug": "services",
+      "innerW": 844,
+      "innerH": 390,
+      "scrollW": 844,
+      "scrollH": 6074,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 15,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Be easier to find",
+          "w": 709,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Give campaigns a clear job",
+          "w": 709,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Know what leads to enquiries",
+          "w": 709,
+          "h": 22
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "844x390-landscape",
+      "group": "landscape",
+      "route": "/services/seo",
+      "slug": "service-detail",
+      "innerW": 844,
+      "innerH": 390,
+      "scrollW": 844,
+      "scrollH": 2159,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "844x390-landscape",
+      "group": "landscape",
+      "route": "/about",
+      "slug": "about",
+      "innerW": 844,
+      "innerH": 390,
+      "scrollW": 844,
+      "scrollH": 5427,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 15,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "madhyam.growth@gmail.com",
+          "w": 227,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396 / 9847214863",
+          "w": 200,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "LinkedIn",
+          "w": 80,
+          "h": 22
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "768x1024",
+      "group": "tablet",
+      "route": "/",
+      "slug": "home",
+      "innerW": 768,
+      "innerH": 1024,
+      "scrollW": 768,
+      "scrollH": 6707,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 17,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "SEO",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Ads",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "hero-orbit-playback",
+          "text": "Pause capability rotation",
+          "w": 39,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "768x1024",
+      "group": "tablet",
+      "route": "/work",
+      "slug": "work",
+      "innerW": 768,
+      "innerH": 1024,
+      "scrollW": 768,
+      "scrollH": 4060,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "768x1024",
+      "group": "tablet",
+      "route": "/work/the-film-nepal",
+      "slug": "work-detail",
+      "innerW": 768,
+      "innerH": 1024,
+      "scrollW": 768,
+      "scrollH": 2537,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "768x1024",
+      "group": "tablet",
+      "route": "/services",
+      "slug": "services",
+      "innerW": 768,
+      "innerH": 1024,
+      "scrollW": 768,
+      "scrollH": 6057,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 15,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Be easier to find",
+          "w": 642,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Give campaigns a clear job",
+          "w": 642,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Know what leads to enquiries",
+          "w": 642,
+          "h": 22
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "768x1024",
+      "group": "tablet",
+      "route": "/services/seo",
+      "slug": "service-detail",
+      "innerW": 768,
+      "innerH": 1024,
+      "scrollW": 768,
+      "scrollH": 2073,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "768x1024",
+      "group": "tablet",
+      "route": "/about",
+      "slug": "about",
+      "innerW": 768,
+      "innerH": 1024,
+      "scrollW": 768,
+      "scrollH": 5286,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 15,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "madhyam.growth@gmail.com",
+          "w": 227,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396 / 9847214863",
+          "w": 200,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "LinkedIn",
+          "w": 80,
+          "h": 22
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "768x1024",
+      "group": "tablet",
+      "route": "/blogs",
+      "slug": "blogs",
+      "innerW": 768,
+      "innerH": 1024,
+      "scrollW": 768,
+      "scrollH": 2135,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "768x1024",
+      "group": "tablet",
+      "route": "/blogs/website-migration-checklist",
+      "slug": "blog-post",
+      "innerW": 768,
+      "innerH": 1024,
+      "scrollW": 768,
+      "scrollH": 2648,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 15,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Madhyam Shakya",
+          "w": 117,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Compare after launch",
+          "w": 141,
+          "h": 31
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Madhyam Shakya",
+          "w": 162,
+          "h": 25
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "768x1024",
+      "group": "tablet",
+      "route": "/contact",
+      "slug": "contact",
+      "innerW": 768,
+      "innerH": 1024,
+      "scrollW": 768,
+      "scrollH": 2798,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 17,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "madhyam.growth@gmail.com",
+          "w": 481,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "contact-copy-btn",
+          "text": "Copy",
+          "w": 69,
+          "h": 30
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 90,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [
+        {
+          "name": "name",
+          "fontSize": 15.2
+        },
+        {
+          "name": "email",
+          "fontSize": 15.2
+        },
+        {
+          "name": "company",
+          "fontSize": 15.2
+        },
+        {
+          "name": "phone",
+          "fontSize": 15.2
+        },
+        {
+          "name": "service",
+          "fontSize": 15.2
+        },
+        {
+          "name": "website",
+          "fontSize": 15.2
+        },
+        {
+          "name": "message",
+          "fontSize": 15.2
+        }
+      ],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "768x1024",
+      "group": "tablet",
+      "route": "/book-audit",
+      "slug": "book-audit",
+      "innerW": 768,
+      "innerH": 1024,
+      "scrollW": 768,
+      "scrollH": 2798,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 17,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "madhyam.growth@gmail.com",
+          "w": 481,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "contact-copy-btn",
+          "text": "Copy",
+          "w": 69,
+          "h": 30
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 90,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [
+        {
+          "name": "name",
+          "fontSize": 15.2
+        },
+        {
+          "name": "email",
+          "fontSize": 15.2
+        },
+        {
+          "name": "company",
+          "fontSize": 15.2
+        },
+        {
+          "name": "phone",
+          "fontSize": 15.2
+        },
+        {
+          "name": "service",
+          "fontSize": 15.2
+        },
+        {
+          "name": "website",
+          "fontSize": 15.2
+        },
+        {
+          "name": "message",
+          "fontSize": 15.2
+        }
+      ],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "768x1024",
+      "group": "tablet",
+      "route": "/does-not-exist",
+      "slug": "not-found",
+      "innerW": 768,
+      "innerH": 1024,
+      "scrollW": 768,
+      "scrollH": 1358,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    {
+      "viewport": "820x1180",
+      "group": "tablet",
+      "route": "/",
+      "slug": "home",
+      "innerW": 820,
+      "innerH": 1180,
+      "scrollW": 820,
+      "scrollH": 6797,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 17,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "SEO",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Ads",
+          "w": 37,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "hero-orbit-playback",
+          "text": "Pause capability rotation",
+          "w": 39,
+          "h": 44
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "820x1180",
+      "group": "tablet",
+      "route": "/work",
+      "slug": "work",
+      "innerW": 820,
+      "innerH": 1180,
+      "scrollW": 820,
+      "scrollH": 4134,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "820x1180",
+      "group": "tablet",
+      "route": "/work/the-film-nepal",
+      "slug": "work-detail",
+      "innerW": 820,
+      "innerH": 1180,
+      "scrollW": 820,
+      "scrollH": 2602,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "820x1180",
+      "group": "tablet",
+      "route": "/services",
+      "slug": "services",
+      "innerW": 820,
+      "innerH": 1180,
+      "scrollW": 820,
+      "scrollH": 6101,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 15,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Be easier to find",
+          "w": 688,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Give campaigns a clear job",
+          "w": 688,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Know what leads to enquiries",
+          "w": 688,
+          "h": 22
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "820x1180",
+      "group": "tablet",
+      "route": "/services/seo",
+      "slug": "service-detail",
+      "innerW": 820,
+      "innerH": 1180,
+      "scrollW": 820,
+      "scrollH": 2132,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "820x1180",
+      "group": "tablet",
+      "route": "/about",
+      "slug": "about",
+      "innerW": 820,
+      "innerH": 1180,
+      "scrollW": 820,
+      "scrollH": 5391,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 15,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "madhyam.growth@gmail.com",
+          "w": 227,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396 / 9847214863",
+          "w": 200,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "LinkedIn",
+          "w": 80,
+          "h": 22
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1024x1366",
+      "group": "tablet",
+      "route": "/",
+      "slug": "home",
+      "innerW": 1024,
+      "innerH": 1366,
+      "scrollW": 1024,
+      "scrollH": 7309,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 16,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Ads",
+          "w": 40,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "hero-orbit-playback",
+          "text": "Pause capability rotation",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "summit-arrow-btn",
+          "text": "Previous stage",
+          "w": 36,
+          "h": 36
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1024x1366",
+      "group": "tablet",
+      "route": "/work",
+      "slug": "work",
+      "innerW": 1024,
+      "innerH": 1366,
+      "scrollW": 1024,
+      "scrollH": 4050,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1024x1366",
+      "group": "tablet",
+      "route": "/work/the-film-nepal",
+      "slug": "work-detail",
+      "innerW": 1024,
+      "innerH": 1366,
+      "scrollW": 1024,
+      "scrollH": 2424,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1024x1366",
+      "group": "tablet",
+      "route": "/services",
+      "slug": "services",
+      "innerW": 1024,
+      "innerH": 1366,
+      "scrollW": 1024,
+      "scrollH": 5268,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 15,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Be easier to find",
+          "w": 350,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Give campaigns a clear job",
+          "w": 350,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Know what leads to enquiries",
+          "w": 350,
+          "h": 22
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1024x1366",
+      "group": "tablet",
+      "route": "/services/seo",
+      "slug": "service-detail",
+      "innerW": 1024,
+      "innerH": 1366,
+      "scrollW": 1024,
+      "scrollH": 2163,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1024x1366",
+      "group": "tablet",
+      "route": "/about",
+      "slug": "about",
+      "innerW": 1024,
+      "innerH": 1366,
+      "scrollW": 1024,
+      "scrollH": 4108,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 15,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "madhyam.growth@gmail.com",
+          "w": 227,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396 / 9847214863",
+          "w": 200,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "LinkedIn",
+          "w": 80,
+          "h": 22
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1280x800",
+      "group": "desktop",
+      "route": "/",
+      "slug": "home",
+      "innerW": 1280,
+      "innerH": 800,
+      "scrollW": 1280,
+      "scrollH": 7655,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 15,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "hero-orbit-playback",
+          "text": "Pause capability rotation",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "summit-arrow-btn",
+          "text": "Previous stage",
+          "w": 36,
+          "h": 36
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "summit-arrow-btn",
+          "text": "Next stage",
+          "w": 36,
+          "h": 36
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1280x800",
+      "group": "desktop",
+      "route": "/work",
+      "slug": "work",
+      "innerW": 1280,
+      "innerH": 800,
+      "scrollW": 1280,
+      "scrollH": 4551,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1280x800",
+      "group": "desktop",
+      "route": "/work/the-film-nepal",
+      "slug": "work-detail",
+      "innerW": 1280,
+      "innerH": 800,
+      "scrollW": 1280,
+      "scrollH": 2690,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1280x800",
+      "group": "desktop",
+      "route": "/services",
+      "slug": "services",
+      "innerW": 1280,
+      "innerH": 800,
+      "scrollW": 1280,
+      "scrollH": 5500,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 15,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Be easier to find",
+          "w": 451,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Give campaigns a clear job",
+          "w": 451,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Know what leads to enquiries",
+          "w": 451,
+          "h": 22
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1280x800",
+      "group": "desktop",
+      "route": "/services/seo",
+      "slug": "service-detail",
+      "innerW": 1280,
+      "innerH": 800,
+      "scrollW": 1280,
+      "scrollH": 2386,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1280x800",
+      "group": "desktop",
+      "route": "/about",
+      "slug": "about",
+      "innerW": 1280,
+      "innerH": 800,
+      "scrollW": 1280,
+      "scrollH": 4367,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 15,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "madhyam.growth@gmail.com",
+          "w": 227,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396 / 9847214863",
+          "w": 200,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "LinkedIn",
+          "w": 80,
+          "h": 22
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1440x900",
+      "group": "desktop",
+      "route": "/",
+      "slug": "home",
+      "innerW": 1440,
+      "innerH": 900,
+      "scrollW": 1440,
+      "scrollH": 8026,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 15,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "hero-orbit-playback",
+          "text": "Pause capability rotation",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "summit-arrow-btn",
+          "text": "Previous stage",
+          "w": 36,
+          "h": 36
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "summit-arrow-btn",
+          "text": "Next stage",
+          "w": 36,
+          "h": 36
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1440x900",
+      "group": "desktop",
+      "route": "/work",
+      "slug": "work",
+      "innerW": 1440,
+      "innerH": 900,
+      "scrollW": 1440,
+      "scrollH": 4676,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1440x900",
+      "group": "desktop",
+      "route": "/work/the-film-nepal",
+      "slug": "work-detail",
+      "innerW": 1440,
+      "innerH": 900,
+      "scrollW": 1440,
+      "scrollH": 2793,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1440x900",
+      "group": "desktop",
+      "route": "/services",
+      "slug": "services",
+      "innerW": 1440,
+      "innerH": 900,
+      "scrollW": 1440,
+      "scrollH": 5588,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 15,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Be easier to find",
+          "w": 496,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Give campaigns a clear job",
+          "w": 496,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Know what leads to enquiries",
+          "w": 496,
+          "h": 22
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1440x900",
+      "group": "desktop",
+      "route": "/services/seo",
+      "slug": "service-detail",
+      "innerW": 1440,
+      "innerH": 900,
+      "scrollW": 1440,
+      "scrollH": 2459,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1440x900",
+      "group": "desktop",
+      "route": "/about",
+      "slug": "about",
+      "innerW": 1440,
+      "innerH": 900,
+      "scrollW": 1440,
+      "scrollH": 4509,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 15,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "madhyam.growth@gmail.com",
+          "w": 227,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396 / 9847214863",
+          "w": 200,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "LinkedIn",
+          "w": 80,
+          "h": 22
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1440x900",
+      "group": "desktop",
+      "route": "/blogs",
+      "slug": "blogs",
+      "innerW": 1440,
+      "innerH": 900,
+      "scrollW": 1440,
+      "scrollH": 3129,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1440x900",
+      "group": "desktop",
+      "route": "/blogs/website-migration-checklist",
+      "slug": "blog-post",
+      "innerW": 1440,
+      "innerH": 900,
+      "scrollW": 1440,
+      "scrollH": 3467,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 15,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Madhyam Shakya",
+          "w": 117,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Compare after launch",
+          "w": 141,
+          "h": 31
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Madhyam Shakya",
+          "w": 162,
+          "h": 25
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1440x900",
+      "group": "desktop",
+      "route": "/contact",
+      "slug": "contact",
+      "innerW": 1440,
+      "innerH": 900,
+      "scrollW": 1440,
+      "scrollH": 2813,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 17,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "madhyam.growth@gmail.com",
+          "w": 243,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "contact-copy-btn",
+          "text": "Copy",
+          "w": 69,
+          "h": 30
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 90,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [
+        {
+          "name": "name",
+          "fontSize": 15.2
+        },
+        {
+          "name": "email",
+          "fontSize": 15.2
+        },
+        {
+          "name": "company",
+          "fontSize": 15.2
+        },
+        {
+          "name": "phone",
+          "fontSize": 15.2
+        },
+        {
+          "name": "service",
+          "fontSize": 15.2
+        },
+        {
+          "name": "website",
+          "fontSize": 15.2
+        },
+        {
+          "name": "message",
+          "fontSize": 15.2
+        }
+      ],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1440x900",
+      "group": "desktop",
+      "route": "/book-audit",
+      "slug": "book-audit",
+      "innerW": 1440,
+      "innerH": 900,
+      "scrollW": 1440,
+      "scrollH": 2813,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 17,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "madhyam.growth@gmail.com",
+          "w": 243,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "contact-copy-btn",
+          "text": "Copy",
+          "w": 69,
+          "h": 30
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 90,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [
+        {
+          "name": "name",
+          "fontSize": 15.2
+        },
+        {
+          "name": "email",
+          "fontSize": 15.2
+        },
+        {
+          "name": "company",
+          "fontSize": 15.2
+        },
+        {
+          "name": "phone",
+          "fontSize": 15.2
+        },
+        {
+          "name": "service",
+          "fontSize": 15.2
+        },
+        {
+          "name": "website",
+          "fontSize": 15.2
+        },
+        {
+          "name": "message",
+          "fontSize": 15.2
+        }
+      ],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1440x900",
+      "group": "desktop",
+      "route": "/does-not-exist",
+      "slug": "not-found",
+      "innerW": 1440,
+      "innerH": 900,
+      "scrollW": 1440,
+      "scrollH": 1578,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    {
+      "viewport": "1920x1080",
+      "group": "desktop",
+      "route": "/",
+      "slug": "home",
+      "innerW": 1920,
+      "innerH": 1080,
+      "scrollW": 1920,
+      "scrollH": 8222,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 15,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "hero-orbit-playback",
+          "text": "Pause capability rotation",
+          "w": 39,
+          "h": 44
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "summit-arrow-btn",
+          "text": "Previous stage",
+          "w": 36,
+          "h": 36
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "summit-arrow-btn",
+          "text": "Next stage",
+          "w": 36,
+          "h": 36
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1920x1080",
+      "group": "desktop",
+      "route": "/work",
+      "slug": "work",
+      "innerW": 1920,
+      "innerH": 1080,
+      "scrollW": 1920,
+      "scrollH": 4786,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1920x1080",
+      "group": "desktop",
+      "route": "/work/the-film-nepal",
+      "slug": "work-detail",
+      "innerW": 1920,
+      "innerH": 1080,
+      "scrollW": 1920,
+      "scrollH": 2903,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1920x1080",
+      "group": "desktop",
+      "route": "/services",
+      "slug": "services",
+      "innerW": 1920,
+      "innerH": 1080,
+      "scrollW": 1920,
+      "scrollH": 5699,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 15,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Be easier to find",
+          "w": 496,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Give campaigns a clear job",
+          "w": 496,
+          "h": 22
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "capability-tab-trigger",
+          "text": "Know what leads to enquiries",
+          "w": 496,
+          "h": 22
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1920x1080",
+      "group": "desktop",
+      "route": "/services/seo",
+      "slug": "service-detail",
+      "innerW": 1920,
+      "innerH": 1080,
+      "scrollW": 1920,
+      "scrollH": 2570,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 12,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "editorial-footer-direct-link",
+          "text": "madhyam.growth@gmail.com",
+          "w": 230,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396",
+          "w": 85,
+          "h": 18
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1920x1080",
+      "group": "desktop",
+      "route": "/about",
+      "slug": "about",
+      "innerW": 1920,
+      "innerH": 1080,
+      "scrollW": 1920,
+      "scrollH": 4620,
+      "overflow": false,
+      "headerHeight": 77,
+      "skipPeeking": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "smallTouchCount": 15,
+      "smallTouchSample": [
+        {
+          "tag": "A",
+          "cls": "editorial-wordmark",
+          "text": "Madhyam Shakya",
+          "w": 191,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Work",
+          "w": 36,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Services",
+          "w": 56,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "active",
+          "text": "About",
+          "w": 41,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "Blogs",
+          "w": 37,
+          "h": 21
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "madhyam.growth@gmail.com",
+          "w": 227,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "9815353396 / 9847214863",
+          "w": 200,
+          "h": 22
+        },
+        {
+          "tag": "A",
+          "cls": "",
+          "text": "LinkedIn",
+          "w": 80,
+          "h": 22
+        }
+      ],
+      "iosZoomRisk": [],
+      "consoleErrors": []
+    }
+  ],
+  "interactions": {
+    "mobileNav": {
+      "navOpen": "true",
+      "bodyOverflow": "visible",
+      "htmlOverflow": "visible",
+      "hasBackdrop": false,
+      "navClosedAfterEsc": "false"
+    },
+    "summitMobile390": {
+      "docTop": 4334,
+      "height": 2068,
+      "enhanced": "true",
+      "midStage": "04Execute"
+    },
+    "contactServicePrefill": {
+      "expected": "Search Engine Optimisation (SEO)",
+      "actual": "",
+      "passed": false
+    }
+  },
+  "axeMobile": {
+    "home": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": 34,
+        "samples": [
+          "li:nth-child(1) > div > p",
+          "li:nth-child(2) > div > strong",
+          "li:nth-child(2) > div > p"
+        ]
+      }
+    ],
+    "work": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": 14,
+        "samples": [
+          ".work-card:nth-child(1) > .work-card-body > .editorial-label",
+          ".work-card:nth-child(1) > .work-card-body > h3",
+          ".work-card:nth-child(1) > .work-card-body > p:nth-child(3)"
+        ]
+      }
+    ],
+    "services": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": 10,
+        "samples": [
+          ".service-pillar-card:nth-child(2) > .editorial-label",
+          ".service-pillar-card:nth-child(2) > h2",
+          ".service-pillar-card:nth-child(2) > p:nth-child(4)"
+        ]
+      }
+    ],
+    "about": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": 14,
+        "samples": [
+          "article[data-current=\"true\"] > p:nth-child(3)",
+          ".route-timeline-item[data-passed=\"false\"]:nth-child(4) > p:nth-child(3)",
+          ".route-timeline-item[data-passed=\"false\"]:nth-child(5) > p:nth-child(3)"
+        ]
+      }
+    ],
+    "blogs": [],
+    "contact": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": 20,
+        "samples": [
+          ".contact-info-card:nth-child(1) > h2",
+          ".contact-channel-item:nth-child(1) > .contact-channel-text > span",
+          ".contact-channel-text > a"
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "totalChecks": 109,
+    "overflowCount": 0,
+    "clippedCount": 0,
+    "iosZoomInputsCount": 70,
+    "smallTouchTargetTotal": 975,
+    "consoleErrorCount": 5,
+    "axeViolationsTotal": 5
+  }
+}

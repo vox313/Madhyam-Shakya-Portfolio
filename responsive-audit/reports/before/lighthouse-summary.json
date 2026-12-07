@@ -1,0 +1,425 @@
+{
+  "phase": "before",
+  "testedAt": "2026-12-06T17:12:48.827Z",
+  "routes": {
+    "home": {
+      "path": "/",
+      "mobile": {
+        "runs": 3,
+        "medianScores": {
+          "performance": 95,
+          "accessibility": 96,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 3,
+          "agenticApplicable": 3
+        },
+        "medianMetrics": {
+          "fcpMs": 916,
+          "lcpMs": 1741,
+          "speedIndexMs": 1827,
+          "tbtMs": 230,
+          "cls": 0.0015,
+          "totalByteWeight": 275281,
+          "unusedJsBytes": 33922,
+          "unusedCssBytes": 13332
+        },
+        "lcpElement": {
+          "snippet": "<img src=\"/assets/madhyam-projection-560-BxXN6hLU.webp\" srcset=\"/assets/madhyam-projection-560-BxXN6hLU.webp 560w, /assets/madhyam-project…\" sizes=\"(max-width: 690px) 72vw, (max-width: 950px) 40vw, 455px\" width=\"560\" height=\"700\" alt=\"Portrait of Madhyam Shakya, Digital Marketing Strategist, reviewing market…\" fetchpriority=\"high\">",
+          "selector": "section.hero-orbit > div.hero-scene > div.hero-portrait > img"
+        },
+        "renderBlocking": [
+          {
+            "url": "/assets/index-BNdMvtd2.css",
+            "wastedMs": 308,
+            "totalBytes": 25751
+          }
+        ],
+        "a11yFails": [
+          {
+            "id": "color-contrast",
+            "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+            "count": 35
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Elements with visible text labels do not have matching accessible names.",
+            "count": 5
+          }
+        ]
+      }
+    },
+    "work": {
+      "path": "/work",
+      "mobile": {
+        "runs": 2,
+        "medianScores": {
+          "performance": 100,
+          "accessibility": 96,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 3,
+          "agenticApplicable": 3
+        },
+        "medianMetrics": {
+          "fcpMs": 914,
+          "lcpMs": 914,
+          "speedIndexMs": 1206,
+          "tbtMs": 48,
+          "cls": 0,
+          "totalByteWeight": 422675,
+          "unusedJsBytes": 40555,
+          "unusedCssBytes": 19196
+        },
+        "lcpElement": {
+          "snippet": "<p class=\"unified-page-subtext\">",
+          "selector": "div.interior-page > div.editorial-container > header.unified-page-hero > p.unified-page-subtext"
+        },
+        "renderBlocking": [
+          {
+            "url": "/assets/index-BNdMvtd2.css",
+            "wastedMs": 308,
+            "totalBytes": 25751
+          }
+        ],
+        "a11yFails": [
+          {
+            "id": "color-contrast",
+            "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+            "count": 14
+          }
+        ]
+      }
+    },
+    "services": {
+      "path": "/services",
+      "mobile": {
+        "runs": 2,
+        "medianScores": {
+          "performance": 99,
+          "accessibility": 96,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 3,
+          "agenticApplicable": 3
+        },
+        "medianMetrics": {
+          "fcpMs": 920,
+          "lcpMs": 920,
+          "speedIndexMs": 1132,
+          "tbtMs": 96,
+          "cls": 0,
+          "totalByteWeight": 211475,
+          "unusedJsBytes": 40555,
+          "unusedCssBytes": 19434
+        },
+        "lcpElement": {
+          "snippet": "<p class=\"unified-page-subtext\">",
+          "selector": "div.interior-page > div.editorial-container > header.unified-page-hero > p.unified-page-subtext"
+        },
+        "renderBlocking": [
+          {
+            "url": "/assets/index-BNdMvtd2.css",
+            "wastedMs": 310,
+            "totalBytes": 25751
+          }
+        ],
+        "a11yFails": [
+          {
+            "id": "color-contrast",
+            "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+            "count": 10
+          }
+        ]
+      }
+    },
+    "about": {
+      "path": "/about",
+      "mobile": {
+        "runs": 2,
+        "medianScores": {
+          "performance": 99,
+          "accessibility": 96,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 3,
+          "agenticApplicable": 3
+        },
+        "medianMetrics": {
+          "fcpMs": 914,
+          "lcpMs": 2264,
+          "speedIndexMs": 1214,
+          "tbtMs": 70,
+          "cls": 0,
+          "totalByteWeight": 333056,
+          "unusedJsBytes": 40555,
+          "unusedCssBytes": 20037
+        },
+        "lcpElement": {
+          "snippet": "<img src=\"/assets/madhyam-hero-960-C_rwye0L.webp\" width=\"960\" height=\"1104\" alt=\"Portrait of Madhyam Shakya, Digital Marketing Strategist based in Lalitpur…\" loading=\"eager\" decoding=\"async\">",
+          "selector": "div.editorial-container > section.about-profile-grid > figure.about-portrait-card > img"
+        },
+        "renderBlocking": [
+          {
+            "url": "/assets/index-BNdMvtd2.css",
+            "wastedMs": 307,
+            "totalBytes": 25751
+          }
+        ],
+        "a11yFails": [
+          {
+            "id": "color-contrast",
+            "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+            "count": 13
+          }
+        ]
+      }
+    },
+    "blogs": {
+      "path": "/blogs",
+      "mobile": {
+        "runs": 2,
+        "medianScores": {
+          "performance": 99,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 3,
+          "agenticApplicable": 3
+        },
+        "medianMetrics": {
+          "fcpMs": 911,
+          "lcpMs": 2074,
+          "speedIndexMs": 911,
+          "tbtMs": 24,
+          "cls": 0,
+          "totalByteWeight": 417934,
+          "unusedJsBytes": 40555,
+          "unusedCssBytes": 20871
+        },
+        "lcpElement": {
+          "snippet": "<img src=\"/assets/blog-migration-BtPRDk8Q.webp\" width=\"800\" height=\"500\" alt=\"Technical SEO website migration checklist illustration showing URL mapping…\" decoding=\"async\">",
+          "selector": "div.editorial-container > section.blog-featured-section > article.blog-feature > img"
+        },
+        "renderBlocking": [
+          {
+            "url": "/assets/index-BNdMvtd2.css",
+            "wastedMs": 305,
+            "totalBytes": 25751
+          }
+        ],
+        "a11yFails": [
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Elements with visible text labels do not have matching accessible names.",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "contact": {
+      "path": "/contact",
+      "mobile": {
+        "runs": 2,
+        "medianScores": {
+          "performance": 99,
+          "accessibility": 96,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 3,
+          "agenticApplicable": 3
+        },
+        "medianMetrics": {
+          "fcpMs": 1361,
+          "lcpMs": 1361,
+          "speedIndexMs": 1361,
+          "tbtMs": 55,
+          "cls": 0,
+          "totalByteWeight": 260034,
+          "unusedJsBytes": 40119,
+          "unusedCssBytes": 20527
+        },
+        "lcpElement": {
+          "snippet": "<p class=\"unified-page-subtext\">",
+          "selector": "div.interior-page > div.editorial-container > header.unified-page-hero > p.unified-page-subtext"
+        },
+        "renderBlocking": [
+          {
+            "url": "/assets/index-BNdMvtd2.css",
+            "wastedMs": 308,
+            "totalBytes": 25751
+          }
+        ],
+        "a11yFails": [
+          {
+            "id": "color-contrast",
+            "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+            "count": 20
+          }
+        ]
+      }
+    },
+    "service-detail": {
+      "path": "/services/seo",
+      "mobile": {
+        "runs": 2,
+        "medianScores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 3,
+          "agenticApplicable": 3
+        },
+        "medianMetrics": {
+          "fcpMs": 912,
+          "lcpMs": 912,
+          "speedIndexMs": 1460,
+          "tbtMs": 45,
+          "cls": 0,
+          "totalByteWeight": 379613,
+          "unusedJsBytes": 40555,
+          "unusedCssBytes": 20950
+        },
+        "lcpElement": {
+          "snippet": "<span>",
+          "selector": "section.case-detail-block > ul > li > span"
+        },
+        "renderBlocking": [
+          {
+            "url": "/assets/index-BNdMvtd2.css",
+            "wastedMs": 307,
+            "totalBytes": 25751
+          }
+        ],
+        "a11yFails": []
+      }
+    },
+    "case-study": {
+      "path": "/work/the-film-nepal",
+      "mobile": {
+        "runs": 2,
+        "medianScores": {
+          "performance": 100,
+          "accessibility": 96,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 3,
+          "agenticApplicable": 3
+        },
+        "medianMetrics": {
+          "fcpMs": 914,
+          "lcpMs": 914,
+          "speedIndexMs": 1439,
+          "tbtMs": 48,
+          "cls": 0,
+          "totalByteWeight": 267926,
+          "unusedJsBytes": 40555,
+          "unusedCssBytes": 20842
+        },
+        "lcpElement": {
+          "snippet": "<h1>",
+          "selector": "div.interior-page > div.editorial-container > header.unified-page-hero > h1"
+        },
+        "renderBlocking": [
+          {
+            "url": "/assets/index-BNdMvtd2.css",
+            "wastedMs": 309,
+            "totalBytes": 25751
+          }
+        ],
+        "a11yFails": [
+          {
+            "id": "color-contrast",
+            "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "article": {
+      "path": "/blogs/website-migration-checklist",
+      "mobile": {
+        "runs": 2,
+        "medianScores": {
+          "performance": 99,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 3,
+          "agenticApplicable": 3
+        },
+        "medianMetrics": {
+          "fcpMs": 910,
+          "lcpMs": 2074,
+          "speedIndexMs": 910,
+          "tbtMs": 19,
+          "cls": 0,
+          "totalByteWeight": 418152,
+          "unusedJsBytes": 41113,
+          "unusedCssBytes": 21225
+        },
+        "lcpElement": {
+          "snippet": "<img class=\"blog-post-cover\" src=\"/assets/blog-migration-BtPRDk8Q.webp\" width=\"800\" height=\"500\" alt=\"Technical SEO website migration checklist illustration showing URL mapping…\" decoding=\"async\">",
+          "selector": "main#main-content > div.portfolio-page > article.editorial-container > img.blog-post-cover"
+        },
+        "renderBlocking": [
+          {
+            "url": "/assets/index-BNdMvtd2.css",
+            "wastedMs": 306,
+            "totalBytes": 25751
+          }
+        ],
+        "a11yFails": [
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Elements with visible text labels do not have matching accessible names.",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "audit": {
+      "path": "/book-audit",
+      "mobile": {
+        "runs": 2,
+        "medianScores": {
+          "performance": 98,
+          "accessibility": 96,
+          "bestPractices": 100,
+          "seo": 100,
+          "agenticPassed": 3,
+          "agenticApplicable": 3
+        },
+        "medianMetrics": {
+          "fcpMs": 1832,
+          "lcpMs": 1832,
+          "speedIndexMs": 1832,
+          "tbtMs": 81,
+          "cls": 0,
+          "totalByteWeight": 260035,
+          "unusedJsBytes": 40119,
+          "unusedCssBytes": 20527
+        },
+        "lcpElement": {
+          "snippet": "<p class=\"unified-page-subtext\">",
+          "selector": "div.interior-page > div.editorial-container > header.unified-page-hero > p.unified-page-subtext"
+        },
+        "renderBlocking": [
+          {
+            "url": "/assets/index-BNdMvtd2.css",
+            "wastedMs": 307,
+            "totalBytes": 25751
+          }
+        ],
+        "a11yFails": [
+          {
+            "id": "color-contrast",
+            "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+            "count": 20
+          }
+        ]
+      }
+    }
+  }
+}

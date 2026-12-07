@@ -1,0 +1,104 @@
+# Madhyam Shakya — Digital Marketing Strategist
+
+> Madhyam Bimal Shakya (publicly Madhyam Shakya) is a Digital Marketing Strategist based in Lalitpur, Nepal. He combines a computing background (BSc Hons Computing, MBA in progress) with 3+ years of hands-on experience in technical SEO, organic search strategy, content, social media, and performance marketing (Meta & Google Ads) for organisations across Nepal, Australia, the UK, and Dubai.
+
+This site is the official portfolio, service overview, case study archive, and practical marketing blog of Madhyam Shakya. Every case study outcome, role, and credential listed below reflects verified experience; unverified quantitative metrics are intentionally omitted.
+
+## Core Pages
+
+- [Home](/): Overview of positioning, core expertise, selected client work, the 6-stage Strategic Ascent process, latest guides, and FAQs.
+- [Work & Case Studies](/work): Selected digital marketing case studies across organic search, cross-market campaigns, and higher education admissions.
+- [Services](/services): SEO, Social Media Marketing, and Performance Marketing services, engagement models, and 90-day delivery horizon.
+- [About & Experience](/about): Professional background, career timeline, skills, tools stack, and academic credentials.
+- [Blogs & Guides](/blogs): Practical guides on technical SEO, marketing measurement, and campaign strategy.
+- [Contact](/contact): Project enquiry brief form and direct contact details.
+- [Book a Free Audit](/book-audit): Request a focused marketing and technical SEO audit.
+
+## Services
+
+- [Search Engine Optimisation](/services/seo): Help the right customers find your business when they’re searching for what you offer. Focus areas: Technical SEO, Search intent, Content strategy.
+- [Social Media Marketing](/services/social-media-marketing): Build a recognisable brand and give each piece of content a clear purpose for the people it needs to reach. Focus areas: Content strategy, Brand positioning, Social campaigns.
+- [Performance Marketing](/services/performance-marketing): Turn ad spend into measurable opportunities with structured campaigns, creative tests, and conversion tracking. Focus areas: Meta Ads, Google Ads, Lead generation, Conversion tracking.
+
+## Case Studies
+
+- [The Film Nepal — How people found The Film Nepal through search](/work/the-film-nepal): An organic visibility project that led to inbound enquiries without paid advertising for the reported outcome. (Organic search and content; SEO and content strategy through Urban Tech.)
+- [Night Vision International — Coordinating marketing across Nepal and Australia](/work/nightvision): Integrated search, content, and paid activity across two markets with different audiences and priorities. (Cross-market marketing; Digital Marketing Specialist.)
+- [The British College — Connecting search and campaign content for admissions](/work/the-british-college): SEO and content support for higher education acquisition through E-Works. (Education marketing; SEO and Content Executive through E-Works.)
+
+## Articles & Guides
+
+- [What to check before a website migration](/blogs/website-migration-checklist): A practical checklist for preserving search visibility and measurement when a website moves. Category: Technical SEO.
+- [How to tell if organic search brings enquiries](/blogs/organic-search-enquiries): Connect search discovery, website actions, and lead quality to understand organic acquisition. Category: Measurement.
+- [What to fix before buying more ads](/blogs/plan-before-buying-more-ads): A short guide to diagnosing problems with the offer, landing page, and measurement before raising the budget. Category: Strategy.
+
+### Blog Categories
+
+- [Technical SEO](/blogs/category/technical-seo): Practical guidance on helping search engines find, understand, and keep track of the pages that matter.
+- [Measurement](/blogs/category/measurement): Connect search visibility, website actions, and the enquiries that matter to your business.
+- [Strategy](/blogs/category/strategy): Decide where to focus your marketing, what to improve, and what to test before you invest more.
+
+## How Projects Run (The Strategic Ascent)
+
+1. **Audit** — Find where customers discover the business and where opportunities are lost.
+2. **Plan** — Choose the audience, proposition, and market priorities.
+3. **Build foundations** — Prepare the website, search architecture, and measurement.
+4. **Execute** — Launch coordinated content and campaigns.
+5. **Optimise** — Use lead quality and channel evidence to improve the work.
+6. **Scale** — Invest in improvements the business can sustain.
+
+## Experience & Credentials
+
+- **Digital Marketing Specialist**, Night Vision International · Apr 2026 — Present: Coordinate search, content, and paid marketing across Nepal and Australia, working across design, content, and sales.
+- **SEO & Content Executive**, E-works (Kathmandu) · Jan 2025 — Apr 2026: Developed search-led content and campaign copy for education and service brands, including work on admissions campaigns.
+- **Digital Dignity Officer**, Just Futures Pahal · 2025: Coordinated website updates, CMS and Moodle administration, and digital communications.
+- **SEO trainee to Content Strategist**, Urban Tech (Kathmandu) · Sep 2022 — Jun 2024: Progressed from SEO training to content strategy, contributing to research, on-page improvements, and internal linking for media and software companies.
+- **.NET Developer Intern**, Channakya Software · Jul 2022 — Sep 2022: Where the computing degree met the real world — ASP.NET MVC, Entity Framework & SQL. The technical foundation that still sharpens my marketing today.
+
+- **Education**: MBA in progress (Master of Business Administration); BSc (Hons) Computing (Bachelor's with Honours).
+- **Core Tools**: GA4, Search Console, Ahrefs, Meta Ads, Google Ads, Canva, WordPress, Meta Suite.
+
+## Frequently Asked Questions
+
+### What kinds of businesses do you work with?
+I work with B2B and D2C brands, e-commerce businesses, and organisations that want a clearer plan for search, content, or paid campaigns.
+
+### Can we start with one service?
+Yes. We can focus on SEO, social media, or performance marketing and agree on what that channel needs to achieve.
+
+### What happens after I send a brief?
+I review your goal, current marketing, and any constraints you’ve shared. We can then discuss where the work should start and what it would involve.
+
+### How do you measure progress?
+That depends on the goal. I look at signals such as search visibility, qualified enquiries, or conversion rates and use them to decide what to improve next.
+
+### Can we work together remotely?
+Yes. I’m based in Lalitpur, Nepal, and can coordinate projects remotely across markets.
+
+### How long does SEO take to produce measurable results?
+Technical fixes and on-page improvements can improve crawlability and impressions within weeks, while compounding organic rankings and steady enquiries typically build over 3 to 6 months depending on competition and site history.
+
+### Should we invest in SEO, social media, or paid ads first?
+It depends on your timeline and offer clarity. Paid ads on Meta or Google can test demand and generate enquiries quickly, while SEO builds durable, lower-cost discovery over time. Often the best approach starts with fixing tracking and landing pages, then pairing targeted ads with search foundations.
+
+### How do I choose between a Growth Sprint, a Retainer, or Advisory?
+Choose a Focused Growth Sprint if you need a technical audit, landing page overhaul, or initial campaign setup in 4 to 6 weeks. Choose a Monthly Growth Retainer for ongoing SEO, content, and ad optimisation, or Strategic Advisory if your in-house team handles production and needs senior direction.
+
+### Can you collaborate with our existing designers, writers, or developers?
+Yes. Because of my computing and software background, I write clear technical specifications for developers alongside practical briefs for designers and content writers so everyone works toward the same conversion goal.
+
+### What kind of reporting and measurement is included?
+Every engagement sets up clean GA4, Google Search Console, and conversion tracking first. Monthly reporting focuses on commercial signals—qualified leads, enquiry sources, search intent growth, and clear next-month priorities—rather than vanity impressions.
+
+## Contact & Verified Profiles
+
+- Email: madhyam.growth@gmail.com
+- Phone (Nepal): 9815353396 / 9847214863
+- Location: Lalitpur, Nepal (available remotely across markets)
+- LinkedIn: https://www.linkedin.com/in/madhyamshakya/
+- Direct Brief Form: /contact
+
+## Optional
+
+- [Privacy Policy](/privacy): How visitor enquiries and site data are handled.
+- [Terms of Use](/terms): Terms governing use of this website.

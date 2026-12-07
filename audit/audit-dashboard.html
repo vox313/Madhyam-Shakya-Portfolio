@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Audit Dashboard — Madhyam Shakya Portfolio (UI/UX, Perf, SEO, A11y, Agentic)</title>
+  <style>
+    :root {
+      --bg: #f6f5ef; --surface: #ffffff; --ink: #172432; --navy: #122337; --blue: #254d70;
+      --muted: #4b5c6e; --line: #cfd7dc; --copper: #a75b30; --ok: #1b6e49; --ok-bg: #e4f4ec;
+      --warn: #8c4d14; --warn-bg: #fcf0e2; --err: #9f2323; --err-bg: #fdeaea;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; background: var(--bg); color: var(--ink); line-height: 1.55; }
+    header { background: var(--navy); color: #f4f7fa; padding: 36px 24px; border-bottom: 3px solid var(--copper); }
+    .container { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+    .eyebrow { font: 600 11px/1.4 ui-monospace, monospace; letter-spacing: .09em; text-transform: uppercase; color: #f0b98a; }
+    header h1 { font-size: clamp(26px, 3.6vw, 42px); letter-spacing: -.04em; margin: 8px 0 8px; }
+    header p { color: #c7d6e3; max-width: 72ch; font-size: 15px; }
+    .meta-strip { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 16px; font: 500 12px/1.4 ui-monospace, monospace; color: #9ec0d8; }
+    main { padding: 36px 0 72px; display: grid; gap: 40px; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; }
+    .kpi { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
+    .kpi span { display: block; font: 600 11px/1.3 ui-monospace, monospace; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+    .kpi strong { display: block; font-size: 32px; letter-spacing: -.04em; margin: 4px 0; color: var(--navy); }
+    .kpi small { font-size: 12px; color: var(--muted); }
+    .kpi.warn strong { color: var(--warn); }
+    .kpi.ok strong { color: var(--ok); }
+    .kpi.err strong { color: var(--err); }
+    section { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 26px; }
+    section h2 { font-size: 22px; letter-spacing: -.03em; margin-bottom: 6px; color: var(--navy); }
+    section > p.sub { color: var(--muted); font-size: 14px; margin-bottom: 18px; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e5ebef; vertical-align: top; }
+    th { font: 600 11px/1.3 ui-monospace, monospace; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); background: #f8fafb; }
+    .pill { display: inline-block; padding: 2px 9px; border-radius: 999px; font: 700 11px/1.5 ui-monospace, monospace; }
+    .p-ok { background: var(--ok-bg); color: var(--ok); }
+    .p-warn { background: var(--warn-bg); color: var(--warn); }
+    .p-err { background: var(--err-bg); color: var(--err); }
+    .p-p0 { background: var(--err); color: #fff; }
+    .p-p1 { background: #c45e21; color: #fff; }
+    .p-p2 { background: var(--blue); color: #fff; }
+    .p-p3 { background: #64788a; color: #fff; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
+    figure { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #fbfcf9; }
+    figure img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: top; background: #e8eef1; }
+    figcaption { padding: 10px 12px; font-size: 12.5px; color: var(--muted); border-top: 1px solid #e4ebee; }
+    figcaption strong { display: block; color: var(--ink); font-size: 13px; margin-bottom: 2px; }
+    .two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .card-box { border: 1px solid #dce4e9; border-radius: 12px; padding: 16px 18px; background: #fafcfa; }
+    .card-box h3 { font-size: 16px; margin-bottom: 6px; color: var(--navy); }
+    .card-box ul { padding-left: 18px; font-size: 13.5px; color: var(--muted); display: grid; gap: 6px; }
+    .doc-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .doc-links a { padding: 6px 12px; border-radius: 8px; border: 1px solid var(--line); background: #f6f9fa; color: var(--blue); text-decoration: none; font: 600 12.5px/1.3 ui-monospace, monospace; }
+    .doc-links a:hover { background: var(--navy); color: #fff; border-color: var(--navy); }
+    @media (max-width: 820px) { .two-col { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <p class="eyebrow">Audit Artifact · Not Part of Production Build</p>
+      <h1>Madhyam Shakya Portfolio — Complete Audit Dashboard</h1>
+      <p>Empirical UI/UX, Visual Design, Performance (Lighthouse 13.7.0), WCAG 2.2 AA Accessibility (axe-core 4.14.1), Technical SEO, Responsive QA, and Agentic Browsing audit against the production <code>dist/</code> build.</p>
+      <div class="meta-strip">
+        <span>Date: 2026-12-06</span>
+        <span>Chrome: 158.0.8127.108</span>
+        <span>Lighthouse: 13.7.0 (3 median runs/route)</span>
+        <span>Playwright: 1.65.2</span>
+        <span>axe-core: 4.14.1</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="kpi-grid">
+      <div class="kpi warn"><span>Homepage Mobile Perf</span><strong>77</strong><small>TBT 1,035ms · SI 2,072ms · LCP 1,774ms</small></div>
+      <div class="kpi ok"><span>Interior Mobile Perf</span><strong>95–100</strong><small>9 of 10 routes score 95–100 mobile</small></div>
+      <div class="kpi ok"><span>Desktop Perf (All)</span><strong>96–100</strong><small>Home 96 · All interior routes 100</small></div>
+      <div class="kpi warn"><span>axe-core Violations</span><strong>14</strong><small>Across 8 routes (12 routes = 0 fails)</small></div>
+      <div class="kpi warn"><span>Agentic Tasks</span><strong>10 / 15</strong><small>Splash modal + inert Expertise cards</small></div>
+      <div class="kpi ok"><span>Responsive Overflows</span><strong>0 / 53</strong><small>Zero overflow from 360px to 1920px</small></div>
+      <div class="kpi ok"><span>Lighthouse SEO / BP</span><strong>100 / 100</strong><small>Across all 10 tested routes</small></div>
+      <div class="kpi err"><span>P0 Critical Bugs</span><strong>3</strong><small>Contact prefill · Splash · Contrast</small></div>
+    </div>
+
+    <section>
+      <h2>1. Page-Level Lighthouse 13.7.0 Benchmarks (Median of 3 Runs)</h2>
+      <p class="sub">Local production build (<code>dist/</code>) with gzip compression and clean URLs. Compare Homepage Mobile (<code>77</code>, <code>TBT 1,035ms</code>) against interior routes (<code>95–100</code>).</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Route</th><th>Mob Perf</th><th>Desk Perf</th><th>Mob A11y</th><th>SEO</th><th>Agentic</th><th>Mob FCP</th><th>Mob LCP</th><th>Mob SI</th><th>Mob TBT</th><th>CLS</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>/</code></td><td><span class="pill p-warn">77</span></td><td><span class="pill p-ok">96</span></td><td><span class="pill p-warn">96</span></td><td>100</td><td>2/2*</td><td>1,043 ms</td><td>1,774 ms</td><td>2,072 ms</td><td><span class="pill p-err">1,035 ms</span></td><td>0</td></tr>
+            <tr><td><code>/work</code></td><td><span class="pill p-ok">98</span></td><td><span class="pill p-ok">100</span></td><td><span class="pill p-ok">100</span></td><td>100</td><td>2/2*</td><td>951 ms</td><td>951 ms</td><td>951 ms</td><td>159 ms</td><td>0</td></tr>
+            <tr><td><code>/work/the-film-nepal</code></td><td><span class="pill p-ok">99</span></td><td><span class="pill p-ok">100</span></td><td><span class="pill p-ok">100</span></td><td>100</td><td>2/2*</td><td>948 ms</td><td>948 ms</td><td>948 ms</td><td>64 ms</td><td>0</td></tr>
+            <tr><td><code>/services</code></td><td><span class="pill p-ok">99</span></td><td><span class="pill p-ok">100</span></td><td><span class="pill p-ok">100</span></td><td>100</td><td>2/2*</td><td>949 ms</td><td>949 ms</td><td>949 ms</td><td>101 ms</td><td>0</td></tr>
+            <tr><td><code>/services/seo</code></td><td><span class="pill p-ok">100</span></td><td><span class="pill p-ok">100</span></td><td><span class="pill p-ok">100</span></td><td>100</td><td>2/2*</td><td>946 ms</td><td>946 ms</td><td>946 ms</td><td>41 ms</td><td>0</td></tr>
+            <tr><td><code>/about</code></td><td><span class="pill p-ok">95</span></td><td><span class="pill p-ok">100</span></td><td><span class="pill p-ok">100</span></td><td>100</td><td>2/2*</td><td>1,012 ms</td><td><span class="pill p-warn">2,297 ms</span></td><td>1,013 ms</td><td>208 ms</td><td>0</td></tr>
+            <tr><td><code>/blogs</code></td><td><span class="pill p-ok">99</span></td><td><span class="pill p-ok">100</span></td><td><span class="pill p-ok">100</span></td><td>100</td><td>2/2*</td><td>934 ms</td><td>2,212 ms</td><td>934 ms</td><td>39 ms</td><td>0</td></tr>
+            <tr><td><code>/blogs/website-migration-checklist</code></td><td><span class="pill p-ok">99</span></td><td><span class="pill p-ok">100</span></td><td><span class="pill p-warn">96</span></td><td>100</td><td>2/2*</td><td>936 ms</td><td>1,986 ms</td><td>1,009 ms</td><td>44 ms</td><td>0</td></tr>
+            <tr><td><code>/contact</code></td><td><span class="pill p-ok">98</span></td><td><span class="pill p-ok">100</span></td><td><span class="pill p-ok">100</span></td><td>100</td><td>2/2*</td><td>943 ms</td><td>943 ms</td><td>1,029 ms</td><td>173 ms</td><td>0</td></tr>
+            <tr><td><code>/book-audit</code></td><td><span class="pill p-ok">100</span></td><td><span class="pill p-ok">100</span></td><td><span class="pill p-ok">100</span></td><td>100</td><td>2/2*</td><td>945 ms</td><td>945 ms</td><td>973 ms</td><td>66 ms</td><td>0</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="sub" style="margin-top:12px;margin-bottom:0">*Note: Lighthouse reports <code>2/4</code> on <code>vite dev</code> or SPA 200-fallback hosts because missing <code>/llms.txt</code> and <code>/.well-known/ard.json</code> return HTML instead of 404. Adding <code>public/llms.txt</code> upgrades production static hosting to <code>3/3</code>.</p>
+    </section>
+
+    <section>
+      <h2>2. Confirmed Bug &amp; Issue Tracker (Prioritised)</h2>
+      <p class="sub">Every finding mapped to exact source file, evidence artifact, and recommended fix.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>ID</th><th>Severity</th><th>Category</th><th>Finding</th><th>Source Location</th><th>Recommended Fix</th></tr></thead>
+          <tbody>
+            <tr><td>BUG-01</td><td><span class="pill p-p0">P0</span></td><td>Functional</td><td><code>/contact?service=...</code> dropdown fails to prefill after SSR hydration; blocks submit</td><td><code>src/pages/ContactPage.tsx:26-29</code></td><td>Sync <code>searchParams.get('service')</code> in <code>useEffect</code></td></tr>
+            <tr><td>BUG-02</td><td><span class="pill p-p0">P0</span></td><td>Perf / Agentic</td><td><code>SplashIntro</code> modal blocks page 3.45s, 818ms long task, 34.9ms reflow, blocks AI agents</td><td><code>src/components/home/SplashIntro.tsx:88</code></td><td>Remove modal blocker; instant hero render or 500ms non-blocking reveal</td></tr>
+            <tr><td>BUG-03</td><td><span class="pill p-p0">P0</span></td><td>WCAG 2.2 AA</td><td>29 serious <code>color-contrast</code> fails (1.72:1–2.74:1) from scroll opacity (.35 / .46) + 20.7ms reflow</td><td><code>expertise.css:189</code>, <code>portfolio.css:178</code>, <code>usePortfolioTextReveal.ts:34</code></td><td>Animate <code>translate</code> only (keep <code>opacity: 1</code>); batch DOM reads before writes</td></tr>
+            <tr><td>BUG-04</td><td><span class="pill p-p1">P1</span></td><td>WCAG 2.5.3</td><td>11 <code>label-content-name-mismatch</code> violations on case &amp; blog card links</td><td><code>HomePage.tsx:57</code>, <code>InsightCard.tsx:9</code></td><td>Remove <code>aria-labelledby</code> on <code>&lt;a&gt;</code> or use stretched heading link</td></tr>
+            <tr><td>BUG-05</td><td><span class="pill p-p1">P1</span></td><td>Visual / A11y</td><td><code>.editorial-skip</code> (Skip to content) peeks out visually on scrolled pages</td><td><code>src/styles/editorial.css:113-125</code></td><td>Use <code>clip-path: inset(50%)</code> when unfocused</td></tr>
+            <tr><td>BUG-06</td><td><span class="pill p-p1">P1</span></td><td>Visual / Agentic</td><td>Expertise card text ghosting overlap + 3 desktop service cards marked <code>inert</code></td><td><code>ExpertiseShowcase.tsx:128</code>, <code>expertise.css:156</code></td><td>Opaque interactive tab panel; remove desktop <code>inert</code> trap</td></tr>
+            <tr><td>BUG-07</td><td><span class="pill p-p1">P1</span></td><td>ARIA</td><td>Duplicate <code>aria-label="Call to action"</code> landmarks on <code>/work</code> &amp; <code>/services</code></td><td><code>src/components/ui/PageCta.tsx:24</code></td><td>Use unique <code>useId()</code> + <code>aria-labelledby</code></td></tr>
+            <tr><td>BUG-08</td><td><span class="pill p-p1">P1</span></td><td>Agentic / SEO</td><td>Missing <code>public/llms.txt</code> (causes 2/4 on SPA fallbacks; missed LLM discovery)</td><td><code>public/</code></td><td>Add concise Markdown <code>public/llms.txt</code></td></tr>
+            <tr><td>BUG-09</td><td><span class="pill p-p2">P2</span></td><td>Visual</td><td>Featured blog card <code>&lt;h2&gt;</code> renders thin (400) instead of bold Sora 650</td><td><code>src/styles/portfolio.css:44</code></td><td>Include <code>.interior-page h2</code> in display rule</td></tr>
+            <tr><td>BUG-10</td><td><span class="pill p-p2">P2</span></td><td>Visual</td><td><code>TFN</code>/<code>NVI</code>/<code>TBC</code> monograms display dashed placeholder wireframe borders</td><td><code>src/styles/selected-work.css:44</code></td><td>Add solid editorial monogram styling for <code>monogramOnly</code></td></tr>
+            <tr><td>BUG-11</td><td><span class="pill p-p2">P2</span></td><td>Performance</td><td><code>ScrollToTop</code> triggers 16.5ms forced reflow on cold load + <code>/about</code> portrait 2.3s mobile LCP</td><td><code>ScrollToTop.tsx:20</code>, <code>AboutPage.tsx:38</code></td><td>Guard <code>if (window.scrollY &gt; 0)</code>; add <code>560w</code> srcset + <code>fetchPriority="high"</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Visual Screenshot Gallery (Captured from Production Build)</h2>
+      <p class="sub">Key desktop, mobile, section, and interaction captures inspected during this audit.</p>
+      <div class="gallery">
+        <figure><img src="screenshots/desktop/home-1440x900-fold.png" alt="Homepage 1440x900" loading="lazy"><figcaption><strong>Homepage Above-the-Fold (1440×900)</strong>Strong editorial hero &amp; studio portrait identity.</figcaption></figure>
+        <figure><img src="screenshots/mobile/home-390x844-fold.png" alt="Homepage Mobile 390x844" loading="lazy"><figcaption><strong>Homepage Mobile (390×844)</strong>Fits cleanly above fold; trust strip peeks at opacity 0.35.</figcaption></figure>
+        <figure><img src="screenshots/interactions/splash-intro-typing.png" alt="Splash Intro" loading="lazy"><figcaption><strong>Splash Intro Modal (Cold Load)</strong>Blocks LCP &amp; AI agents for ~3.45s; triggers 818ms long task.</figcaption></figure>
+        <figure><img src="screenshots/sections/home-expertise-stage1.png" alt="Expertise Ghosting" loading="lazy"><figcaption><strong>Expertise Deck (Card Ghosting)</strong>Notice translucent Card 03 text bleeding behind Card 02.</figcaption></figure>
+        <figure><img src="screenshots/sections/home-selected-work.png" alt="Selected Work" loading="lazy"><figcaption><strong>Selected Work Section</strong>Skip link peeks top-left; dashed borders on TFN/NVI/TBC.</figcaption></figure>
+        <figure><img src="screenshots/sections/home-ascent-stage1-audit.png" alt="Strategic Ascent" loading="lazy"><figcaption><strong>The Strategic Ascent</strong>Signature Himalayan visual; defer SVG measureRoute().</figcaption></figure>
+        <figure><img src="screenshots/sections/home-brands-marquee.png" alt="Companies Marquee" loading="lazy"><figcaption><strong>Companies I Have Worked With</strong>Crisp B&amp;W-to-color marquee; add subtle WCAG 2.2.2 pause.</figcaption></figure>
+        <figure><img src="screenshots/desktop/work-1440x900-fold.png" alt="Work Page" loading="lazy"><figcaption><strong>Work Page (1440×900)</strong>Perf 98/100; clean filter pills &amp; flagship workflow card.</figcaption></figure>
+        <figure><img src="screenshots/desktop/services-1440x900-fold.png" alt="Services Page" loading="lazy"><figcaption><strong>Services Page (1440×900)</strong>Perf 99/100; minor 2-line wrap offset on Pillar 01 H2.</figcaption></figure>
+        <figure><img src="screenshots/desktop/about-1440x900-fold.png" alt="About Page" loading="lazy"><figcaption><strong>About Page (1440×900)</strong>A11y 100; add 560w responsive portrait for faster mobile LCP.</figcaption></figure>
+        <figure><img src="screenshots/desktop/blogs-1440x900-fold.png" alt="Blogs Page" loading="lazy"><figcaption><strong>Blogs Page (1440×900)</strong>Notice light 400 weight on featured H2 vs bold Sora H1.</figcaption></figure>
+        <figure><img src="screenshots/interactions/contact-form-prepared.png" alt="Contact Bug" loading="lazy"><figcaption><strong>Contact Form Bug (BUG-01)</strong>?service= query param failed to prefill select on hydration.</figcaption></figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>4. Full Documentation &amp; Isolated Concept Previews</h2>
+      <p class="sub">All 16 audit markdown reports and 2 interactive redesign concepts saved inside <code>audit/</code>.</p>
+      <div class="two-col">
+        <div class="card-box">
+          <h3>Markdown Audit Reports</h3>
+          <div class="doc-links">
+            <a href="00-executive-summary.md">00 Executive Summary</a>
+            <a href="01-project-architecture.md">01 Architecture</a>
+            <a href="02-route-inventory.md">02 Routes</a>
+            <a href="03-design-and-ux-audit.md">03 Design &amp; UX</a>
+            <a href="04-page-by-page-audit.md">04 Page-by-Page</a>
+            <a href="05-animation-audit.md">05 Animations</a>
+            <a href="06-performance-audit.md">06 Performance</a>
+            <a href="07-agentic-browsing-audit.md">07 Agentic Browsing</a>
+            <a href="08-technical-seo-audit.md">08 Technical SEO</a>
+            <a href="09-accessibility-audit.md">09 Accessibility</a>
+            <a href="10-responsive-design-audit.md">10 Responsive</a>
+            <a href="11-bug-report.md">11 Bug Report</a>
+            <a href="12-design-research.md">12 Design Research</a>
+            <a href="13-redesign-concepts.md">13 Concepts</a>
+            <a href="14-prioritised-roadmap.md">14 Roadmap</a>
+            <a href="15-acceptance-criteria.md">15 Acceptance</a>
+          </div>
+        </div>
+        <div class="card-box">
+          <h3>Interactive Concept Previews &amp; Raw Reports</h3>
+          <div class="doc-links">
+            <a href="concepts/expertise-clean-deck.html">Concept A: Opaque Expertise Deck</a>
+            <a href="concepts/selected-work-editorial-index.html">Concept B: Crisp Monogram Cards</a>
+            <a href="reports/lighthouse/summary.json">Lighthouse Summary JSON</a>
+            <a href="reports/accessibility/axe-summary.json">axe-core WCAG JSON</a>
+            <a href="reports/browser-tests/agentic-tasks.json">Agentic Tasks JSON</a>
+            <a href="reports/browser-tests/qa-report.json">QA &amp; Responsive JSON</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

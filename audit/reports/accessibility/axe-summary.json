@@ -1,0 +1,507 @@
+{
+  "testedAt": "2026-12-06T12:48:28.904Z",
+  "totalRoutes": 20,
+  "totalViolations": 14,
+  "routes": {
+    "home": {
+      "path": "/",
+      "passesCount": 43,
+      "incompleteCount": 2,
+      "violationsCount": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "nodesCount": 26,
+          "sampleNodes": [
+            {
+              "target": [
+                "li:nth-child(1) > div > strong"
+              ],
+              "html": "<strong>Nepal &amp; international markets</strong>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.09 (foreground color: #a8acad, background color: #f6f5ef, font size: 11.0pt (14.72px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(1) > div > p"
+              ],
+              "html": "<p>Nepal, Australia, the UK, and Dubai</p>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.72 (foreground color: #b8bec0, background color: #f6f5ef, font size: 10.2pt (13.6px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(2) > div > p"
+              ],
+              "html": "<p>B2B, D2C, and e-commerce</p>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.72 (foreground color: #b8bec0, background color: #f6f5ef, font size: 10.2pt (13.6px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "li:nth-child(3) > div > strong"
+              ],
+              "html": "<strong>Strategy-led execution</strong>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.09 (foreground color: #a8acad, background color: #f6f5ef, font size: 11.0pt (14.72px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "nodesCount": 5,
+          "sampleNodes": [
+            {
+              "target": [
+                "a[data-project=\"nightvision\"]"
+              ],
+              "html": "<a class=\"selected-case\" data-project=\"nightvision\" aria-labelledby=\"case-name-nightvision\" href=\"/work/nightvision\" data-discover=\"true\">",
+              "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            },
+            {
+              "target": [
+                "a[data-project=\"the-british-college\"]"
+              ],
+              "html": "<a class=\"selected-case\" data-project=\"the-british-college\" aria-labelledby=\"case-name-the-british-college\" href=\"/work/the-british-college\" data-discover=\"true\">",
+              "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            },
+            {
+              "target": [
+                ".homepage-article:nth-child(1) > a[data-discover=\"true\"]"
+              ],
+              "html": "<a aria-labelledby=\"blog-card-website-migration-checklist\" href=\"/blogs/website-migration-checklist\" data-discover=\"true\">",
+              "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            },
+            {
+              "target": [
+                ".homepage-article:nth-child(2) > a[data-discover=\"true\"]"
+              ],
+              "html": "<a aria-labelledby=\"blog-card-organic-search-enquiries\" href=\"/blogs/organic-search-enquiries\" data-discover=\"true\">",
+              "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    "work": {
+      "path": "/work",
+      "passesCount": 41,
+      "incompleteCount": 2,
+      "violationsCount": 1,
+      "violations": [
+        {
+          "id": "landmark-unique",
+          "impact": "moderate",
+          "description": "Ensure landmarks are unique",
+          "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+          "nodesCount": 1,
+          "sampleNodes": [
+            {
+              "target": [
+                ".page-cta--dark"
+              ],
+              "html": "<section class=\"page-cta page-cta--dark\" aria-label=\"Call to action\">",
+              "failureSummary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+            }
+          ]
+        }
+      ]
+    },
+    "work-the-film-nepal": {
+      "path": "/work/the-film-nepal",
+      "passesCount": 38,
+      "incompleteCount": 2,
+      "violationsCount": 0,
+      "violations": []
+    },
+    "work-nightvision": {
+      "path": "/work/nightvision",
+      "passesCount": 38,
+      "incompleteCount": 2,
+      "violationsCount": 0,
+      "violations": []
+    },
+    "work-the-british-college": {
+      "path": "/work/the-british-college",
+      "passesCount": 35,
+      "incompleteCount": 2,
+      "violationsCount": 0,
+      "violations": []
+    },
+    "services": {
+      "path": "/services",
+      "passesCount": 41,
+      "incompleteCount": 2,
+      "violationsCount": 1,
+      "violations": [
+        {
+          "id": "landmark-unique",
+          "impact": "moderate",
+          "description": "Ensure landmarks are unique",
+          "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+          "nodesCount": 1,
+          "sampleNodes": [
+            {
+              "target": [
+                ".page-cta--dark"
+              ],
+              "html": "<section class=\"page-cta page-cta--dark\" aria-label=\"Call to action\">",
+              "failureSummary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+            }
+          ]
+        }
+      ]
+    },
+    "services-seo": {
+      "path": "/services/seo",
+      "passesCount": 36,
+      "incompleteCount": 2,
+      "violationsCount": 0,
+      "violations": []
+    },
+    "services-social": {
+      "path": "/services/social-media-marketing",
+      "passesCount": 36,
+      "incompleteCount": 2,
+      "violationsCount": 0,
+      "violations": []
+    },
+    "services-performance": {
+      "path": "/services/performance-marketing",
+      "passesCount": 36,
+      "incompleteCount": 2,
+      "violationsCount": 0,
+      "violations": []
+    },
+    "about": {
+      "path": "/about",
+      "passesCount": 39,
+      "incompleteCount": 2,
+      "violationsCount": 0,
+      "violations": []
+    },
+    "blogs": {
+      "path": "/blogs",
+      "passesCount": 34,
+      "incompleteCount": 2,
+      "violationsCount": 1,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "nodesCount": 2,
+          "sampleNodes": [
+            {
+              "target": [
+                ".homepage-article:nth-child(1) > a[data-discover=\"true\"]"
+              ],
+              "html": "<a aria-labelledby=\"blog-card-organic-search-enquiries\" href=\"/blogs/organic-search-enquiries\" data-discover=\"true\">",
+              "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            },
+            {
+              "target": [
+                ".homepage-article:nth-child(2) > a[data-discover=\"true\"]"
+              ],
+              "html": "<a aria-labelledby=\"blog-card-plan-before-buying-more-ads\" href=\"/blogs/plan-before-buying-more-ads\" data-discover=\"true\">",
+              "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    "blogs-cat-seo": {
+      "path": "/blogs/category/technical-seo",
+      "passesCount": 34,
+      "incompleteCount": 2,
+      "violationsCount": 1,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "nodesCount": 1,
+          "sampleNodes": [
+            {
+              "target": [
+                "article > a[data-discover=\"true\"]"
+              ],
+              "html": "<a aria-labelledby=\"blog-card-website-migration-checklist\" href=\"/blogs/website-migration-checklist\" data-discover=\"true\">",
+              "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    "blogs-cat-measurement": {
+      "path": "/blogs/category/measurement",
+      "passesCount": 34,
+      "incompleteCount": 2,
+      "violationsCount": 1,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "nodesCount": 1,
+          "sampleNodes": [
+            {
+              "target": [
+                "article > a[data-discover=\"true\"]"
+              ],
+              "html": "<a aria-labelledby=\"blog-card-organic-search-enquiries\" href=\"/blogs/organic-search-enquiries\" data-discover=\"true\">",
+              "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    "blogs-cat-strategy": {
+      "path": "/blogs/category/strategy",
+      "passesCount": 34,
+      "incompleteCount": 2,
+      "violationsCount": 1,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "nodesCount": 1,
+          "sampleNodes": [
+            {
+              "target": [
+                "article > a[data-discover=\"true\"]"
+              ],
+              "html": "<a aria-labelledby=\"blog-card-plan-before-buying-more-ads\" href=\"/blogs/plan-before-buying-more-ads\" data-discover=\"true\">",
+              "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    "blog-migration": {
+      "path": "/blogs/website-migration-checklist",
+      "passesCount": 36,
+      "incompleteCount": 2,
+      "violationsCount": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "nodesCount": 3,
+          "sampleNodes": [
+            {
+              "target": [
+                ".editorial-label"
+              ],
+              "html": "<p class=\"editorial-label\" data-text-reveal=\"pending\">Written by</p>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #9faab1, background color: #eaf0ed, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "h2 > a[href$=\"about\"][data-discover=\"true\"]"
+              ],
+              "html": "<a href=\"/about\" data-discover=\"true\">Madhyam Shakya</a>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.74 (foreground color: #899297, background color: #eaf0ed, font size: 14.6pt (19.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "aside > p:nth-child(3)"
+              ],
+              "html": "<p data-text-reveal=\"pending\">Digital marketing strategist with a background in computing, search, and campaign planning.</p>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #9faab1, background color: #eaf0ed, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "nodesCount": 2,
+          "sampleNodes": [
+            {
+              "target": [
+                ".homepage-article:nth-child(1) > a[data-discover=\"true\"]"
+              ],
+              "html": "<a aria-labelledby=\"blog-card-organic-search-enquiries\" href=\"/blogs/organic-search-enquiries\" data-discover=\"true\">",
+              "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            },
+            {
+              "target": [
+                ".homepage-article:nth-child(2) > a[data-discover=\"true\"]"
+              ],
+              "html": "<a aria-labelledby=\"blog-card-plan-before-buying-more-ads\" href=\"/blogs/plan-before-buying-more-ads\" data-discover=\"true\">",
+              "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    "blog-enquiries": {
+      "path": "/blogs/organic-search-enquiries",
+      "passesCount": 36,
+      "incompleteCount": 2,
+      "violationsCount": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "nodesCount": 3,
+          "sampleNodes": [
+            {
+              "target": [
+                ".editorial-label"
+              ],
+              "html": "<p class=\"editorial-label\" data-text-reveal=\"pending\">Written by</p>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #9faab1, background color: #eaf0ed, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "h2 > a[href$=\"about\"][data-discover=\"true\"]"
+              ],
+              "html": "<a href=\"/about\" data-discover=\"true\">Madhyam Shakya</a>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.74 (foreground color: #899297, background color: #eaf0ed, font size: 14.6pt (19.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "aside > p:nth-child(3)"
+              ],
+              "html": "<p data-text-reveal=\"pending\">Digital marketing strategist with a background in computing, search, and campaign planning.</p>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #9faab1, background color: #eaf0ed, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "nodesCount": 2,
+          "sampleNodes": [
+            {
+              "target": [
+                ".homepage-article:nth-child(1) > a[data-discover=\"true\"]"
+              ],
+              "html": "<a aria-labelledby=\"blog-card-website-migration-checklist\" href=\"/blogs/website-migration-checklist\" data-discover=\"true\">",
+              "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            },
+            {
+              "target": [
+                ".homepage-article:nth-child(2) > a[data-discover=\"true\"]"
+              ],
+              "html": "<a aria-labelledby=\"blog-card-plan-before-buying-more-ads\" href=\"/blogs/plan-before-buying-more-ads\" data-discover=\"true\">",
+              "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    "blog-ads": {
+      "path": "/blogs/plan-before-buying-more-ads",
+      "passesCount": 36,
+      "incompleteCount": 2,
+      "violationsCount": 2,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "nodesCount": 3,
+          "sampleNodes": [
+            {
+              "target": [
+                ".editorial-label"
+              ],
+              "html": "<p class=\"editorial-label\" data-text-reveal=\"pending\">Written by</p>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #9faab1, background color: #eaf0ed, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "h2 > a[href$=\"about\"][data-discover=\"true\"]"
+              ],
+              "html": "<a href=\"/about\" data-discover=\"true\">Madhyam Shakya</a>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.74 (foreground color: #899297, background color: #eaf0ed, font size: 14.6pt (19.52px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "aside > p:nth-child(3)"
+              ],
+              "html": "<p data-text-reveal=\"pending\">Digital marketing strategist with a background in computing, search, and campaign planning.</p>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #9faab1, background color: #eaf0ed, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "nodesCount": 2,
+          "sampleNodes": [
+            {
+              "target": [
+                ".homepage-article:nth-child(1) > a[data-discover=\"true\"]"
+              ],
+              "html": "<a aria-labelledby=\"blog-card-website-migration-checklist\" href=\"/blogs/website-migration-checklist\" data-discover=\"true\">",
+              "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            },
+            {
+              "target": [
+                ".homepage-article:nth-child(2) > a[data-discover=\"true\"]"
+              ],
+              "html": "<a aria-labelledby=\"blog-card-organic-search-enquiries\" href=\"/blogs/organic-search-enquiries\" data-discover=\"true\">",
+              "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    "contact": {
+      "path": "/contact",
+      "passesCount": 41,
+      "incompleteCount": 2,
+      "violationsCount": 0,
+      "violations": []
+    },
+    "book-audit": {
+      "path": "/book-audit",
+      "passesCount": 41,
+      "incompleteCount": 2,
+      "violationsCount": 0,
+      "violations": []
+    },
+    "not-found-404": {
+      "path": "/nonexistent-audit-route-404",
+      "passesCount": 31,
+      "incompleteCount": 2,
+      "violationsCount": 0,
+      "violations": []
+    }
+  }
+}

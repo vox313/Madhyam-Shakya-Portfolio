@@ -1,0 +1,92 @@
+[
+  {
+    "url": "/",
+    "resourceType": "Document",
+    "statusCode": 200,
+    "transferSize": 11258,
+    "resourceSize": 55206,
+    "startTime": 2,
+    "endTime": 11,
+    "priority": "VeryHigh"
+  },
+  {
+    "url": "/fonts/sora-latin.woff2",
+    "resourceType": "Font",
+    "statusCode": 200,
+    "transferSize": 25539,
+    "resourceSize": 25284,
+    "startTime": 96,
+    "endTime": 128,
+    "priority": "High"
+  },
+  {
+    "url": "/fonts/instrumentsans-latin.woff2",
+    "resourceType": "Font",
+    "statusCode": 200,
+    "transferSize": 30347,
+    "resourceSize": 30092,
+    "startTime": 97,
+    "endTime": 131,
+    "priority": "High"
+  },
+  {
+    "url": "/assets/index-Be_sOal7.js",
+    "resourceType": "Script",
+    "statusCode": 200,
+    "transferSize": 37434,
+    "resourceSize": 121693,
+    "startTime": 97,
+    "endTime": 149,
+    "priority": "High"
+  },
+  {
+    "url": "/assets/react-vendor-DxdQDRP7.js",
+    "resourceType": "Script",
+    "statusCode": 200,
+    "transferSize": 69535,
+    "resourceSize": 223062,
+    "startTime": 100,
+    "endTime": 153,
+    "priority": "High"
+  },
+  {
+    "url": "/assets/router-CccwT-1V.js",
+    "resourceType": "Script",
+    "statusCode": 200,
+    "transferSize": 14547,
+    "resourceSize": 39133,
+    "startTime": 100,
+    "endTime": 136,
+    "priority": "High"
+  },
+  {
+    "url": "/assets/index-Cx7Sz3EX.css",
+    "resourceType": "Stylesheet",
+    "statusCode": 200,
+    "transferSize": 24766,
+    "resourceSize": 112159,
+    "startTime": 100,
+    "endTime": 140,
+    "priority": "VeryHigh"
+  },
+  {
+    "url": "/assets/madhyam-projection-560-BxXN6hLU.webp",
+    "resourceType": "Image",
+    "statusCode": 200,
+    "transferSize": 51525,
+    "resourceSize": 51270,
+    "startTime": 100,
+    "endTime": 141,
+    "priority": "High"
+  },
+  {
+    "url": "/favicon.svg",
+    "resourceType": "Other",
+    "statusCode": 200,
+    "transferSize": 500,
+    "resourceSize": 347,
+    "startTime": 723,
+    "endTime": 761,
+    "priority": "High"
+  }
+]

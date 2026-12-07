@@ -1,0 +1,552 @@
+{
+  "testedAt": "2026-12-06T12:48:28.904Z",
+  "baseUrl": "http://127.0.0.1:64097",
+  "httpChecks": [
+    {
+      "path": "/",
+      "status": 200,
+      "expected": 200,
+      "location": null,
+      "pass": true
+    },
+    {
+      "path": "/work",
+      "status": 200,
+      "expected": 200,
+      "location": null,
+      "pass": true
+    },
+    {
+      "path": "/services",
+      "status": 200,
+      "expected": 200,
+      "location": null,
+      "pass": true
+    },
+    {
+      "path": "/about",
+      "status": 200,
+      "expected": 200,
+      "location": null,
+      "pass": true
+    },
+    {
+      "path": "/blogs",
+      "status": 200,
+      "expected": 200,
+      "location": null,
+      "pass": true
+    },
+    {
+      "path": "/contact",
+      "status": 200,
+      "expected": 200,
+      "location": null,
+      "pass": true
+    },
+    {
+      "path": "/cv",
+      "status": 301,
+      "expected": 301,
+      "location": "/about",
+      "pass": true
+    },
+    {
+      "path": "/nonexistent-audit-route-404",
+      "status": 404,
+      "expected": 404,
+      "location": null,
+      "pass": true
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "expected": 200,
+      "location": null,
+      "pass": true
+    }
+  ],
+  "responsiveChecks": [
+    {
+      "route": "/",
+      "viewport": "1920x1080",
+      "overflowPx": 0,
+      "scrollHeight": 8201,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/work",
+      "viewport": "1920x1080",
+      "overflowPx": 0,
+      "scrollHeight": 4733,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/services",
+      "viewport": "1920x1080",
+      "overflowPx": 0,
+      "scrollHeight": 5146,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/about",
+      "viewport": "1920x1080",
+      "overflowPx": 0,
+      "scrollHeight": 4620,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/contact",
+      "viewport": "1920x1080",
+      "overflowPx": 0,
+      "scrollHeight": 2924,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "scrollHeight": 8003,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/work",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "scrollHeight": 4622,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/work/the-film-nepal",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "scrollHeight": 2793,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/services",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "scrollHeight": 5035,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/services/seo",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "scrollHeight": 2459,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/about",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "scrollHeight": 4509,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/blogs",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "scrollHeight": 3131,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/blogs/website-migration-checklist",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "scrollHeight": 3467,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/contact",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "scrollHeight": 2813,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/book-audit",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "scrollHeight": 2813,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/nonexistent-audit-route-404",
+      "viewport": "1440x900",
+      "overflowPx": 0,
+      "scrollHeight": 1578,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/",
+      "viewport": "1280x800",
+      "overflowPx": 0,
+      "scrollHeight": 7602,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/work",
+      "viewport": "1280x800",
+      "overflowPx": 0,
+      "scrollHeight": 4497,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/services",
+      "viewport": "1280x800",
+      "overflowPx": 0,
+      "scrollHeight": 4949,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/about",
+      "viewport": "1280x800",
+      "overflowPx": 0,
+      "scrollHeight": 4367,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/contact",
+      "viewport": "1280x800",
+      "overflowPx": 0,
+      "scrollHeight": 2739,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/",
+      "viewport": "1024x768",
+      "overflowPx": 0,
+      "scrollHeight": 6993,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/work",
+      "viewport": "1024x768",
+      "overflowPx": 0,
+      "scrollHeight": 4003,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/services",
+      "viewport": "1024x768",
+      "overflowPx": 0,
+      "scrollHeight": 4734,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/about",
+      "viewport": "1024x768",
+      "overflowPx": 0,
+      "scrollHeight": 4108,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/contact",
+      "viewport": "1024x768",
+      "overflowPx": 0,
+      "scrollHeight": 2490,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/",
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "scrollHeight": 6949,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/work",
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "scrollHeight": 4017,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/work/the-film-nepal",
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "scrollHeight": 2537,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/services",
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "scrollHeight": 5550,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/services/seo",
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "scrollHeight": 2073,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/about",
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "scrollHeight": 5286,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/blogs",
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "scrollHeight": 2177,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/blogs/website-migration-checklist",
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "scrollHeight": 2648,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/contact",
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "scrollHeight": 2798,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/book-audit",
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "scrollHeight": 2798,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/nonexistent-audit-route-404",
+      "viewport": "768x1024",
+      "overflowPx": 0,
+      "scrollHeight": 1358,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "scrollHeight": 8723,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/work",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "scrollHeight": 5425,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/work/the-film-nepal",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "scrollHeight": 2916,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/services",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "scrollHeight": 7163,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/services/seo",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "scrollHeight": 2421,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/about",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "scrollHeight": 6342,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/blogs",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "scrollHeight": 2893,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/blogs/website-migration-checklist",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "scrollHeight": 3199,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/contact",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "scrollHeight": 3361,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/book-audit",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "scrollHeight": 3333,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/nonexistent-audit-route-404",
+      "viewport": "390x844",
+      "overflowPx": 0,
+      "scrollHeight": 1269,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/",
+      "viewport": "360x800",
+      "overflowPx": 0,
+      "scrollHeight": 8830,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/work",
+      "viewport": "360x800",
+      "overflowPx": 0,
+      "scrollHeight": 5645,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/services",
+      "viewport": "360x800",
+      "overflowPx": 0,
+      "scrollHeight": 7452,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/about",
+      "viewport": "360x800",
+      "overflowPx": 0,
+      "scrollHeight": 6391,
+      "clippedCount": 0,
+      "clippedSample": []
+    },
+    {
+      "route": "/contact",
+      "viewport": "360x800",
+      "overflowPx": 0,
+      "scrollHeight": 3473,
+      "clippedCount": 0,
+      "clippedSample": []
+    }
+  ],
+  "consoleErrors": [
+    {
+      "viewport": "1440x900",
+      "url": "http://127.0.0.1:64097/nonexistent-audit-route-404",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "viewport": "768x1024",
+      "url": "http://127.0.0.1:64097/nonexistent-audit-route-404",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "viewport": "390x844",
+      "url": "http://127.0.0.1:64097/nonexistent-audit-route-404",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "duplicateIds": [],
+  "functionalTests": [
+    {
+      "name": "Work page category filter",
+      "pass": true,
+      "detail": "Filtered items=1"
+    },
+    {
+      "name": "Services capability tab switch",
+      "pass": true,
+      "detail": "aria-selected=true"
+    },
+    {
+      "name": "Contact service dropdown query prefill",
+      "pass": false,
+      "detail": "value="
+    },
+    {
+      "name": "Contact form safe local brief preparation",
+      "pass": false,
+      "detail": "draftVisible=false"
+    },
+    {
+      "name": "Direct nested route refresh (/services/seo)",
+      "pass": true,
+      "detail": "h1=Search Engine Optimisation"
+    },
+    {
+      "name": "Mobile navigation menu open",
+      "pass": true,
+      "detail": "data-open=true"
+    },
+    {
+      "name": "Mobile navigation Escape close",
+      "pass": true,
+      "detail": "data-open=false"
+    }
+  ]
+}
