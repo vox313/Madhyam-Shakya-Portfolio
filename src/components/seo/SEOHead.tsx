@@ -33,7 +33,7 @@ export function SEOHead({ metadata }: { metadata: ResolvedSEOMetadata }) {
     upsertMeta('name', 'description', metadata.metaDescription);
     upsertMeta('name', 'robots', metadata.robots);
 
-    // Search engine verification tokens (only emitted when configured via env)
+    // Search engine verification tokens
     upsertMeta('name', 'google-site-verification', env.gscVerification || undefined);
     upsertMeta('name', 'msvalidate.01', env.bingVerification || undefined);
 

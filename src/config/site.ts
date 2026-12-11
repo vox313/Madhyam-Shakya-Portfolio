@@ -3,9 +3,11 @@ import { CONTACT_EMAIL, CONTACT_PHONES, LINKEDIN_URL } from '@/data/site';
 
 /**
  * Single source of truth for global website, brand, author, and SEO defaults.
- * Production URL and verification tokens are always environment-driven — never hardcoded.
+ * Deployment settings can override the public production defaults.
  */
 export const GLOBAL_SITE_CONFIG = {
+  productionUrl: 'https://madhyam-shakya.vercel.app',
+  googleSiteVerification: 'ks-1KDpGJNJXw9wU3Sfd7qwbowihi_kOL5AY4opeGOg',
   siteName: 'Madhyam Shakya',
   fullName: 'Madhyam Bimal Shakya',
   publicBrandName: 'Madhyam Shakya',
@@ -56,16 +58,21 @@ export const GLOBAL_SITE_CONFIG = {
  */
 export function getSEOEnvironment(overrides?: Partial<SEOEnvironment>): SEOEnvironment {
   const env = (typeof import.meta !== 'undefined' && import.meta.env) ? import.meta.env : ({} as Record<string, string | undefined>);
-  const rawSiteUrl = (overrides?.siteUrl ?? env.VITE_SITE_URL ?? '').trim();
+  const vercelHost = env.VITE_VERCEL_PROJECT_PRODUCTION_URL?.trim();
+  const defaultSiteUrl = vercelHost
+    ? `https://${vercelHost}`
+    : env.PROD ? GLOBAL_SITE_CONFIG.productionUrl : '';
+  const siteUrl = overrides?.siteUrl ?? (env.VITE_SITE_URL?.trim() || defaultSiteUrl);
   const rawIndexing = env.VITE_INDEXING_ENABLED?.trim().toLowerCase();
   const indexingEnabled =
     overrides?.indexingEnabled ??
-    (rawIndexing === 'false' || rawIndexing === '0' ? false : true);
+    (env.VITE_VERCEL_ENV !== 'preview' && rawIndexing !== 'false' && rawIndexing !== '0');
 
   return {
-    siteUrl: rawSiteUrl,
+    siteUrl: siteUrl.trim(),
     indexingEnabled,
-    gscVerification: (overrides?.gscVerification ?? env.VITE_GSC_VERIFICATION ?? '').trim(),
+    gscVerification: overrides?.gscVerification ??
+      (env.VITE_GSC_VERIFICATION?.trim() || GLOBAL_SITE_CONFIG.googleSiteVerification),
     bingVerification: (overrides?.bingVerification ?? env.VITE_BING_VERIFICATION ?? '').trim(),
     ga4Id: (overrides?.ga4Id ?? env.VITE_GA4_ID ?? '').trim(),
     gtmId: (overrides?.gtmId ?? env.VITE_GTM_ID ?? '').trim(),

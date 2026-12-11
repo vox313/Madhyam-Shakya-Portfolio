@@ -1,11 +1,11 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
-import { loadEnv } from 'vite';
 import {
   generateLlmsTxt,
   generateRobotsTxt,
   generateSitemapXml,
   getPageMetadata,
+  getSEOEnvironment,
   getSitemapEntries,
   normalizeProductionOrigin,
   publicPaths,
@@ -19,17 +19,11 @@ if (!template.includes('<div id="root"></div>')) {
   throw new Error('The production HTML is missing the React entry point.');
 }
 
-const fileEnv = loadEnv('production', process.cwd(), 'VITE_');
-const rawSiteUrl = (process.env.VITE_SITE_URL ?? fileEnv.VITE_SITE_URL ?? '').trim();
+const { siteUrl: rawSiteUrl, indexingEnabled, gscVerification, bingVerification } = getSEOEnvironment();
 const siteUrl = rawSiteUrl ? normalizeProductionOrigin(rawSiteUrl) : undefined;
 if (rawSiteUrl && !siteUrl) {
   throw new Error(`VITE_SITE_URL ("${rawSiteUrl}") must be a valid public HTTPS origin (not localhost or HTTP).`);
 }
-
-const rawIndexing = (process.env.VITE_INDEXING_ENABLED ?? fileEnv.VITE_INDEXING_ENABLED ?? '').trim().toLowerCase();
-const indexingEnabled = rawIndexing === 'false' || rawIndexing === '0' ? false : true;
-const gscVerification = (process.env.VITE_GSC_VERIFICATION ?? fileEnv.VITE_GSC_VERIFICATION ?? '').trim();
-const bingVerification = (process.env.VITE_BING_VERIFICATION ?? fileEnv.VITE_BING_VERIFICATION ?? '').trim();
 
 const envOverrides = {
   siteUrl: siteUrl ?? '',

@@ -34,7 +34,7 @@ npm run lint     # ESLint check across the codebase
 
 ## SEO & Production Deployment Checklist
 
-Set your production environment variables in `.env.production` (or your hosting provider dashboard — Vercel / Netlify) before building:
+Set any production overrides in `.env.production` or your hosting dashboard before building. The build uses `VITE_SITE_URL` first, then Vercel's production domain, then `https://madhyam-shakya.vercel.app`.
 
 ```env
 VITE_SITE_URL=https://your-domain.com
@@ -42,9 +42,10 @@ VITE_CONTACT_FORM_URL=https://formspree.io/f/your-id
 VITE_WHATSAPP_URL=
 ```
 
-When `VITE_SITE_URL` is configured, `npm run build` automatically outputs:
+For production, `npm run build` outputs:
 - Pre-rendered HTML for all **20 routes** + custom `404.html`
 - Unique `<title>`, `<meta name="description">`, `og:*`, and `twitter:*` tags per route
 - Absolute `<link rel="canonical">` tags (with `/cv` canonicalized to `/about` and `noindex, follow` to prevent duplicate content)
 - JSON-LD structured data (`Person`, `WebSite`, `FAQPage`, `ProfessionalService`, `Service`, `CreativeWork`, `ProfilePage`, `ContactPage`, `Blog`, `BlogPosting`, and `BreadcrumbList`)
-- `dist/sitemap.xml` (with `<lastmod>`, `<changefreq>`, and `<priority>`) and updated `dist/robots.txt` pointing to the sitemap
+- `dist/sitemap.xml` with the 19 canonical content URLs and `dist/robots.txt` pointing to it
+- The Google Search Console meta tag in the homepage HTML and the original verification file at `/google48f063d80ab0b4cf.html`

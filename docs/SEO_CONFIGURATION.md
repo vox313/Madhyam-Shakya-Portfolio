@@ -20,9 +20,9 @@
 
 | Variable | Purpose | Production Requirement |
 |---|---|---|
-| `VITE_SITE_URL` | Approved HTTPS production origin (e.g. `https://madhyamshakya.com`) | **Required before launch** for canonicals, absolute OG URLs, and `sitemap.xml` |
-| `VITE_INDEXING_ENABLED` | Set to `false` on staging/preview builds to output `noindex, nofollow` + `Disallow: /` | `true` in production, `false` in preview |
-| `VITE_GSC_VERIFICATION` | Google Search Console HTML meta tag verification token | Optional (only emitted if set) |
+| `VITE_SITE_URL` | Preferred HTTPS production origin for canonicals, social metadata, and `sitemap.xml` | Optional override of the Vercel production domain and the portfolio's configured default |
+| `VITE_INDEXING_ENABLED` | Set to `false` to disable indexing and sitemap generation on staging | Production defaults to enabled. Vercel previews always disable indexing. |
+| `VITE_GSC_VERIFICATION` | Google Search Console HTML meta tag verification token | Optional override of the portfolio's verification tag |
 | `VITE_BING_VERIFICATION` | Bing Webmaster Tools verification token (`msvalidate.01`) | Optional (only emitted if set) |
 | `VITE_GA4_ID` | Google Analytics 4 Measurement ID | Optional — enable only after privacy/consent review |
 | `VITE_GTM_ID` | Google Tag Manager container ID | Optional — enable only after privacy/consent review |
@@ -35,7 +35,7 @@
 2. **Meta Description**: `seo.metaDescription` → `contentSummary` → plain-text excerpt (≤155 chars, word-boundary trimmed) → `GLOBAL_SITE_CONFIG.defaultMetaDescription`.
 3. **Open Graph Title / Description**: Explicit `ogTitle` / `ogDescription` → resolved meta title / description (or homepage OG defaults).
 4. **Open Graph / Twitter Image**: Explicit `seo.ogImage` → `featuredImage` → `/social-preview.jpg` (resolved to absolute HTTPS URL when `VITE_SITE_URL` is configured).
-5. **Canonical URL (`generateCanonicalUrl`)**: Valid explicit HTTPS or relative canonical override → production origin + normalized route path (no trailing slash except `/`, query params and `#fragments` stripped). Returns `undefined` when `VITE_SITE_URL` is unset, HTTP-only, or localhost—never emits invalid or fabricated canonicals.
+5. **Canonical URL (`generateCanonicalUrl`)**: Valid explicit HTTPS or relative canonical override → production origin + normalized route path (no trailing slash except `/`, query params and `#fragments` stripped). Production builds resolve the origin from `VITE_SITE_URL`, then Vercel's production domain, then the portfolio's configured default.
 6. **Indexability & Robots**:
    - `VITE_INDEXING_ENABLED=false` → always `noindex, nofollow` and `includeInSitemap=false`.
    - Explicit `seo.indexable === false` or `robotsOverride` containing `noindex` → preserved intentionally, never overridden by defaults.

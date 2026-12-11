@@ -4,7 +4,7 @@ import { StaticRouter } from 'react-router-dom';
 import { SiteRoutes } from '@/router';
 
 export { getPageMetadata, getSitemapEntries, publicPaths, sitemapPaths } from '@/data/seo';
-export { GLOBAL_SITE_CONFIG } from '@/config/site';
+export { GLOBAL_SITE_CONFIG, getSEOEnvironment } from '@/config/site';
 export { generateCanonicalUrl, normalizeProductionOrigin } from '@/lib/seo/generateCanonical';
 export { generateLlmsTxt } from '@/lib/seo/generateLlmsTxt';
 export { generateRobotsTxt, generateSitemapXml } from '@/lib/seo/generateSitemap';

@@ -8,6 +8,7 @@ import {
   generateRobotsTxt,
   generateSitemapXml,
   getPageMetadata,
+  getSEOEnvironment,
   getSitemapEntries,
   HOME_FAQS,
   publicPaths,
@@ -148,6 +149,24 @@ if (existsSync(distLlmsPath)) {
 const validRouteSet = new Set(publicPaths);
 const seenHtmlTitles = new Map();
 const seenHtmlDescs = new Map();
+const buildEnv = getSEOEnvironment();
+const expectedSitemap = generateSitemapXml(getSitemapEntries(buildEnv.siteUrl, buildEnv), buildEnv.siteUrl);
+const distSitemap = resolve(distDir, 'sitemap.xml');
+assert(
+  expectedSitemap
+    ? existsSync(distSitemap) && await readFile(distSitemap, 'utf8') === expectedSitemap
+    : !existsSync(distSitemap),
+  'Build: sitemap matches the canonical, indexable routes',
+);
+const distRobots = await readFile(resolve(distDir, 'robots.txt'), 'utf8');
+assert(distRobots === generateRobotsTxt(buildEnv), 'Build: robots.txt matches indexing and sitemap settings');
+const verificationFile = 'google48f063d80ab0b4cf.html';
+const builtVerificationFile = resolve(distDir, verificationFile);
+assert(
+  existsSync(builtVerificationFile) &&
+    (await readFile(builtVerificationFile)).equals(await readFile(resolve('public', verificationFile))),
+  'Build: Google verification file is copied unchanged to the root',
+);
 
 for (const route of [...publicPaths, '/404']) {
   const filePath = resolve(distDir, route === '/404' ? '404.html' : `.${route}/index.html`);
@@ -170,7 +189,19 @@ for (const route of [...publicPaths, '/404']) {
   assert(titles.length === 1 && titles[0][1].trim().length > 0, `HTML <title> singleton on ${route}`);
   assert(descs.length === 1 && descs[0][1].trim().length > 0, `HTML description singleton on ${route}`);
   assert(robotsMatches.length === 1, `HTML robots singleton on ${route}`);
-  assert(canonicals.length <= 1, `HTML canonical singleton (<=1) on ${route}`);
+  const expectedMetadata = getPageMetadata(route, buildEnv);
+  assert(
+    canonicals.length === (expectedMetadata.canonicalUrl ? 1 : 0) &&
+      (!expectedMetadata.canonicalUrl || canonicals[0]?.[1] === expectedMetadata.canonicalUrl),
+    `HTML canonical matches route on ${route}`,
+  );
+  if (route === '/') {
+    const verification = [...head.matchAll(/<meta\s+name="google-site-verification"\s+content="([^"]*)"/gi)];
+    assert(
+      verification.length === 1 && decodeHtmlEntities(verification[0][1]) === buildEnv.gscVerification,
+      'Build: homepage HTML includes the Google verification tag',
+    );
+  }
   assert(ogImages.length === 1 && ogImageAlts.length === 1, `HTML Open Graph image & alt present on ${route}`);
   assert(twitterCards.length === 1, `HTML Twitter card present on ${route}`);
   assert(!/\b(undefined|null|\[object Object\])\b/.test(head), `HTML <head> free of corrupt tokens on ${route}`);
@@ -178,9 +209,11 @@ for (const route of [...publicPaths, '/404']) {
   // Uniqueness for indexable routes
   const robotsVal = robotsMatches[0]?.[1] ?? '';
   const isIndexable = robotsVal.includes('index') && !robotsVal.includes('noindex');
-  if (route === '/404' || route === '/cv') {
+  if (!buildEnv.indexingEnabled || route === '/404' || route === '/cv') {
     assert(robotsVal.includes('noindex'), `Non-indexable route ${route} has noindex`);
-  } else if (isIndexable) {
+  } else {
+    assert(isIndexable, `Public route allows indexing: ${route}`);
+    if (!titles[0] || !descs[0]) continue;
     const tKey = titles[0][1].trim().toLowerCase();
     const dKey = descs[0][1].trim().toLowerCase();
     assert(!seenHtmlTitles.has(tKey), `Unique HTML title on ${route}`, `duplicate of ${seenHtmlTitles.get(tKey)}`);
