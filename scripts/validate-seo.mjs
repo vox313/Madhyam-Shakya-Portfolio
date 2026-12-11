@@ -150,7 +150,9 @@ const validRouteSet = new Set(publicPaths);
 const seenHtmlTitles = new Map();
 const seenHtmlDescs = new Map();
 const buildEnv = getSEOEnvironment();
-const expectedSitemap = generateSitemapXml(getSitemapEntries(buildEnv.siteUrl, buildEnv), buildEnv.siteUrl);
+const expectedSitemap = buildEnv.indexingEnabled
+  ? generateSitemapXml(getSitemapEntries(buildEnv.siteUrl, buildEnv), buildEnv.siteUrl)
+  : undefined;
 const distSitemap = resolve(distDir, 'sitemap.xml');
 assert(
   expectedSitemap

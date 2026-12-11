@@ -112,5 +112,7 @@ console.log(
   `Prerendered ${publicPaths.length} public routes and a 404 page` +
     (siteUrl && indexingEnabled
       ? ` + sitemap.xml (${sitemapCount} URLs) for ${siteUrl}.`
-      : ' (sitemap.xml skipped until HTTPS VITE_SITE_URL is configured).'),
+      : indexingEnabled
+        ? ' (sitemap.xml skipped because there is no production origin).'
+        : ' (sitemap.xml skipped because indexing is disabled).'),
 );
