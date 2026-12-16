@@ -90,12 +90,12 @@ export function AboutPage() {
         <PageHero
           label="About Madhyam"
           title={<>Computing roots. <em>Strategic marketing.</em></>}
-          description="I’m Madhyam Bimal Shakya—a digital marketing strategist based in Lalitpur, Nepal, helping organisations turn search visibility and coordinated campaigns into consistent enquiries."
+          description="I’m Madhyam Bimal Shakya, based in Lalitpur, Nepal. My background in computing informs how I plan SEO, content, and campaigns."
         />
 
         <section className="about-profile-grid" aria-label="Introduction and profile">
           <figure className="about-portrait-card">
-            <img src={madhyamPortrait} width={960} height={1104} alt="Portrait of Madhyam Shakya, Digital Marketing Strategist based in Lalitpur, Nepal" loading="eager" decoding="async" />
+            <img src={madhyamPortrait} width={960} height={1200} alt="Portrait of Madhyam Shakya" loading="eager" decoding="async" />
             <figcaption className="about-portrait-caption">
               <strong>{SITE_CONFIG.fullName}</strong>
               <span><MapPin size={13} aria-hidden style={{ display: 'inline', verticalAlign: '-2px', marginRight: 4 }} />{SITE_CONFIG.location}</span>
@@ -106,7 +106,7 @@ export function AboutPage() {
             <p className="editorial-label">Background</p>
             <h2>Bridging technical depth with <em>commercial growth.</em></h2>
             <p>
-              I started in software development and computing before moving into search engine optimisation, content strategy, and cross-market campaign management. That technical foundation lets me look past surface-level marketing advice and fix the underlying structure—how websites are indexed, how offers are positioned, and how conversions are measured.
+              I began in software development, then moved into SEO, content strategy, and cross-market campaigns. I use that computing background to understand how search engines index a site, how customers find the right offer, and which actions lead to qualified enquiries.
             </p>
             <p>
               Over the past 3+ years, I’ve worked across Nepal, Australia, the UK, and Dubai with higher education institutions, B2B product companies, IT firms, digital media, and social-impact organisations.

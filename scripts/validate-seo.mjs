@@ -115,9 +115,14 @@ const sitemapEntries = getSitemapEntries(prodEnv.siteUrl, prodEnv);
 const sampleSitemap = generateSitemapXml(sitemapEntries, prodEnv.siteUrl);
 assert(Boolean(sampleSitemap), 'Sitemap: generates XML when production HTTPS origin is configured');
 assert(!sampleSitemap.includes('/cv<'), 'Sitemap: excludes non-canonical /cv alias');
+assert(!sampleSitemap.includes('/blogs/category/'), 'Sitemap: excludes single-article category filters');
 assert(!sampleSitemap.includes('/404'), 'Sitemap: excludes 404 route');
 assert(!sampleSitemap.includes('<priority>') && !sampleSitemap.includes('<changefreq>'), 'Sitemap: omits obsolete <priority> and <changefreq> tags');
 assert(sampleSitemap.includes('<loc>https://madhyamshakya.com/</loc>'), 'Sitemap: contains canonical homepage loc');
+const offsiteSitemap = generateSitemapXml([
+  { path: '/offsite', canonicalUrl: 'https://madhyamshakya.com.example.org/offsite', indexable: true, includeInSitemap: true },
+], prodEnv.siteUrl);
+assert(!offsiteSitemap.includes('<loc>'), 'Sitemap: excludes a different hostname with the same prefix');
 
 // llms.txt compliance tests
 const llmsProd = generateLlmsTxt({ siteUrl: prodEnv.siteUrl });
@@ -211,7 +216,7 @@ for (const route of [...publicPaths, '/404']) {
   // Uniqueness for indexable routes
   const robotsVal = robotsMatches[0]?.[1] ?? '';
   const isIndexable = robotsVal.includes('index') && !robotsVal.includes('noindex');
-  if (!buildEnv.indexingEnabled || route === '/404' || route === '/cv') {
+  if (!buildEnv.indexingEnabled || route === '/404' || route === '/cv' || route.startsWith('/blogs/category/')) {
     assert(robotsVal.includes('noindex'), `Non-indexable route ${route} has noindex`);
   } else {
     assert(isIndexable, `Public route allows indexing: ${route}`);
@@ -259,6 +264,25 @@ for (const route of [...publicPaths, '/404']) {
         const graph = parsed['@graph'] ?? [];
         const types = graph.map((n) => n['@type']);
         assert(types.includes('Person') && types.includes('WebSite'), `JSON-LD has Person & WebSite on ${route}`);
+        const article = graph.find((node) => node['@type'] === 'BlogPosting');
+        if (article) {
+          const coverPath = html.match(/<img class="blog-post-cover" src="([^"]+)"/)?.[1];
+          const socialImage = ogImages[0]?.[1];
+          const author = graph.find((node) => node['@id'] === article.author?.['@id']);
+          assert(
+            Boolean(coverPath) && existsSync(resolve(distDir, `.${coverPath}`)) &&
+              article.image === socialImage && socialImage?.endsWith(coverPath),
+            `Article cover, social image, and JSON-LD image match a built asset on ${route}`,
+          );
+          assert(
+            author?.['@type'] === 'Person' &&
+              (!buildEnv.siteUrl || (
+                author.url === generateCanonicalUrl('/about', buildEnv.siteUrl) &&
+                head.includes(`property="article:author" content="${author.url}"`)
+              )),
+            `Article author resolves to the profile on ${route}`,
+          );
+        }
 
         if (route === '/' || route === '/services') {
           const faqNode = graph.find((n) => n['@type'] === 'FAQPage');

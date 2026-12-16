@@ -50,6 +50,7 @@ export interface FaqItem {
 export interface ArticleMetaContext {
   section?: string | null;
   authorName?: string | null;
+  authorUrl?: string | null;
   publishedTime?: string | null;
   modifiedTime?: string | null;
   wordCount?: number | null;
@@ -110,6 +111,7 @@ export interface ResolvedSEOMetadata {
   article?: {
     section?: string;
     author?: string;
+    authorUrl?: string;
     publishedTime?: string;
     modifiedTime?: string;
   };

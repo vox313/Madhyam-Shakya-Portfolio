@@ -49,8 +49,8 @@ export function WorkPage() {
       <div className="editorial-container">
         <PageHero
           label="Selected work"
-          title={<>Strategy turned into <em>measurable momentum.</em></>}
-          description="Real projects across organic search, cross-market campaigns, and education admissions—focused on clear positioning, technical foundations, and inbound enquiries."
+          title={<>Digital marketing <em>case studies.</em></>}
+          description="See the decisions behind projects in organic search, campaigns across Nepal and Australia, and higher education admissions."
         />
 
         <div className="work-filter-bar" role="group" aria-label="Filter case studies by discipline">
@@ -219,7 +219,7 @@ export function WorkDetailPage() {
               <p>{project.context}</p>
             </section>
             <section className="case-detail-block">
-              <h2>What I worked on</h2>
+              <h2>Strategy and execution</h2>
               <ul>
                 {project.decisions.map((decision) => (
                   <li key={decision}>
@@ -272,7 +272,7 @@ export function WorkDetailPage() {
           title={<>Have a similar challenge <em>in your business?</em></>}
           description="Share your website and objectives, and let’s map out a clear strategy built around real enquiries."
           primary={{ label: 'Discuss a project', to: '/contact' }}
-          secondary={{ label: 'Explore all services', to: '/services' }}
+          secondary={{ label: project.relatedService.label, to: project.relatedService.path }}
         />
       </div>
     </div>

@@ -12,8 +12,8 @@ export function EditorialHero() {
             <span>Strategy</span>{' '}<em>before spend.</em>
           </h1>
           <p className="editorial-lead">
-            I’m Madhyam Shakya. I help established businesses decide where to focus,
-            build the right digital foundations, and turn visibility into enquiries.
+            I’m Madhyam Shakya. I help businesses decide where to invest in SEO,
+            content, and paid campaigns to generate qualified enquiries.
           </p>
           <div className="editorial-actions">
             <a className="editorial-button" href="#work">See selected work <ArrowDown aria-hidden size={17} /></a>

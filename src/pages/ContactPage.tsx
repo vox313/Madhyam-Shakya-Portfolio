@@ -103,11 +103,11 @@ export function ContactPage({ audit = false }: { audit?: boolean }) {
       <div className="editorial-container">
         <PageHero
           label={audit ? 'Free Marketing Audit' : 'Contact'}
-          title={audit ? <>Request a focused <em>marketing audit.</em></> : <>Let’s build your <em>next growth chapter.</em></>}
+          title={audit ? <>Request a free <em>marketing audit.</em></> : <>Let’s discuss <em>your marketing project.</em></>}
           description={
             audit
-              ? 'Share your company details, website, and the marketing bottleneck you want me to review first. You’ll receive clear, prioritised feedback.'
-              : 'Tell me about your company, the service you’re interested in, and what you want your marketing to achieve. I typically reply within 24 hours.'
+              ? 'Share your website and the issue you want reviewed. I’ll suggest what to prioritise across search visibility, tracking, and enquiries.'
+              : 'Share your goals for SEO, social media, or paid campaigns. I typically reply within 24 business hours.'
           }
         />
 

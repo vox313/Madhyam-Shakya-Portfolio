@@ -38,13 +38,13 @@ Remove-Item Env:VITE_SITE_URL
    - Sitemap XML → excludes `/cv` and `/404`, omits `<priority>` / `<changefreq>`, emits valid escaped `<loc>` entries.
 2. **Prerendered HTML Audit (all 21 files in `dist/`)**:
    - Singleton `<title>`, `<meta name="description">`, `<meta name="robots">`, `og:image`, `og:image:alt`, `twitter:card`, and `<= 1` canonical tag.
-   - Unique titles and unique descriptions across all 19 indexable routes.
+   - Unique titles and descriptions across all 16 indexable routes.
    - Exactly one `<h1>` per page and zero skipped heading levels (`h1` → `h3`).
    - Semantic `<header>`, `<main>`, and `<footer>` landmarks on every route.
    - Every `<img>` has an `alt` attribute.
    - Valid JSON-LD `@graph` with `Person` + `WebSite`, zero duplicate `@id` values, zero disallowed schema types (`LocalBusiness`, `ProfessionalService`, `Offer`, `AggregateRating`).
    - `FAQPage` JSON-LD questions and answers match the visible homepage DOM 1:1.
-   - `BreadcrumbList` JSON-LD matches visible `<nav aria-label="Breadcrumb">` on every interior route.
+   - `BreadcrumbList` JSON-LD uses sequential positions. Article metadata and structured data reference the built cover and the About profile.
    - Every internal `<a href="/...">` link resolves to an existing valid route (zero broken links).
 
 ## External Validation Tools (Run Post-Deployment)

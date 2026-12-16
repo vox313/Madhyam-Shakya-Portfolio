@@ -51,7 +51,7 @@ export function SEOHead({ metadata }: { metadata: ResolvedSEOMetadata }) {
 
     // Article-specific Open Graph properties (cleaned up when navigating away from articles)
     upsertMeta('property', 'article:section', metadata.article?.section);
-    upsertMeta('property', 'article:author', metadata.article?.author);
+    upsertMeta('property', 'article:author', metadata.article?.authorUrl);
     upsertMeta('property', 'article:published_time', metadata.article?.publishedTime);
     upsertMeta('property', 'article:modified_time', metadata.article?.modifiedTime);
 

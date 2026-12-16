@@ -25,7 +25,7 @@ export function generateSitemapXml(entries: readonly SitemapEntry[], siteUrl?: s
   for (const entry of entries) {
     if (!entry.indexable || !entry.includeInSitemap) continue;
     const loc: string | undefined = entry.canonicalUrl ?? generateCanonicalUrl(entry.path, origin);
-    if (!loc || !loc.startsWith(origin) || seen.has(loc)) continue;
+    if (!loc || !loc.startsWith(`${origin}/`) || seen.has(loc)) continue;
     seen.add(loc);
 
     const lines = ['  <url>', `    <loc>${escapeXml(loc)}</loc>`];

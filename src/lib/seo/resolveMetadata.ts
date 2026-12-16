@@ -137,6 +137,7 @@ export function resolveMetadata(
     ? {
         section: cleanString(input.article.section),
         author: cleanString(input.article.authorName) ?? GLOBAL_SITE_CONFIG.fullName,
+        authorUrl: cleanString(input.article.authorUrl),
         publishedTime: cleanString(input.article.publishedTime ?? seo.publishedAt),
         modifiedTime: cleanString(input.article.modifiedTime ?? seo.lastModified),
       }

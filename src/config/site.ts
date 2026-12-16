@@ -30,10 +30,10 @@ export const GLOBAL_SITE_CONFIG = {
   titleTemplate: '%s | Madhyam Shakya',
   defaultMetaTitle: 'Madhyam Shakya | Digital Marketing Strategist in Nepal',
   defaultMetaDescription:
-    'Madhyam Shakya is a Digital Marketing Strategist in Nepal, combining SEO, technology, brand strategy and business expertise to build stronger digital foundations.',
+    'Madhyam Shakya is a Digital Marketing Strategist in Nepal. He helps businesses prioritise SEO, content, and paid campaigns to generate qualified enquiries.',
   defaultOgTitle: 'Madhyam Shakya — Digital Marketing Strategist',
   defaultOgDescription:
-    'Explore my work in digital strategy, SEO, brand positioning, technology and business growth.',
+    'I help businesses decide where to focus SEO, content, and paid campaigns. Explore my services and case studies.',
   linkedInUrl: LINKEDIN_URL,
   verifiedSameAs: [LINKEDIN_URL] as readonly string[],
   publicEmail: CONTACT_EMAIL,

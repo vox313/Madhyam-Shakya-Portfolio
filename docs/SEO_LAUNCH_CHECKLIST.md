@@ -10,7 +10,7 @@ Complete every item below when connecting your approved production domain and ho
 
 ## 2. Verify Live Build Artifacts
 - [ ] Run `npm run build` and `npm run validate:seo` with `VITE_SITE_URL` set.
-- [ ] Confirm `https://yourdomain.com/sitemap.xml` returns HTTP `200`, `Content-Type: application/xml`, and lists all 19 canonical HTTPS URLs (excluding `/cv` and `/404`).
+- [ ] Confirm `https://yourdomain.com/sitemap.xml` returns HTTP `200`, `Content-Type: application/xml`, and lists the 16 canonical HTTPS URLs. Check that the CV alias, category filters, and 404 are excluded.
 - [ ] Confirm `https://yourdomain.com/robots.txt` returns HTTP `200`, allows `/`, disallows `/admin/` and `/api/`, and references `Sitemap: https://yourdomain.com/sitemap.xml`.
 - [ ] Verify view-source (before JS execution) on `/`, `/work`, `/services`, `/about`, `/blogs`, `/contact`, and detail pages shows `<link rel="canonical">`, full Open Graph tags, and valid JSON-LD.
 
@@ -27,6 +27,6 @@ Complete every item below when connecting your approved production domain and ho
 
 ## 5. Live Rich Results, Social Previews & Content Verification
 - [ ] Test `/`, `/about`, `/work/the-film-nepal`, `/services/seo`, and `/blogs/website-migration-checklist` in **Schema Markup Validator** (`validator.schema.org`) and **Google Rich Results Test**.
-- [ ] Test homepage and article URLs in **LinkedIn Post Inspector** and **Facebook Sharing Debugger** to confirm the `1200 × 630` branded `social-preview.jpg` renders properly.
+- [ ] Test homepage and article URLs in **LinkedIn Post Inspector** and **Facebook Sharing Debugger**. Confirm the branded homepage image and each article’s own cover render properly.
 - [ ] Confirm authentic employment dates, case study details, and publication dates for blog posts before adding `datePublished`/`dateModified` in Stage 2 CMS.
 - [ ] Run mobile and desktop **Lighthouse** audits on the live HTTPS deployment and monitor Core Web Vitals (LCP ≤ 2.5s, INP ≤ 200ms, CLS ≤ 0.1) in Search Console once field data accumulates.

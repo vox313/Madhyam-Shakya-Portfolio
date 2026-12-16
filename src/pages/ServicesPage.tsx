@@ -5,6 +5,7 @@ import { BrandLogo } from '@/components/ui/BrandLogo';
 import { PageCta } from '@/components/ui/PageCta';
 import { PageHero } from '@/components/ui/PageHero';
 import { expertise } from '@/data/expertise';
+import { insights } from '@/data/insights';
 import { capabilities, SERVICES_FAQS, work } from '@/data/portfolio';
 import { filterValidFaqs } from '@/lib/seo/generateStructuredData';
 
@@ -110,7 +111,7 @@ export function ServicesPage() {
         <PageHero
           label="Services & expertise"
           title={<>Growth systems built for <em>clarity and scale.</em></>}
-          description="Practical digital marketing across search, social media, and paid campaigns—structured to move the right audience from discovery to qualified enquiry."
+          description="Digital marketing consulting across SEO, social media, and paid campaigns. Choose what to improve and how to measure progress."
         />
 
         <section aria-label="Core service pillars">
@@ -156,7 +157,7 @@ export function ServicesPage() {
           variant="dark"
           eyebrow="Free Diagnostic"
           title={<>Not sure which channel to <em>prioritise first?</em></>}
-          description="Share your website and current marketing setup. I’ll identify where opportunities are leaking and where a focused sprint will have the highest return."
+          description="Share your website and current marketing setup. I’ll help identify what to fix first and what a focused sprint could cover."
           primary={{ label: 'Book a free audit', to: '/book-audit' }}
           secondary={{ label: 'View selected work', to: '/work' }}
         />
@@ -302,6 +303,7 @@ export function ServiceDetailPage() {
   }
 
   const related = work.filter((project) => service.cases.some((entry) => entry === project.slug));
+  const guide = insights.find((article) => article.relatedService.path === `/services/${service.slug}`);
   const prefill = encodeURIComponent(serviceToDropdown[service.slug]);
 
   return (
@@ -332,8 +334,8 @@ export function ServiceDetailPage() {
               </ul>
             </section>
             <section className="case-detail-block">
-              <h2>Focus areas included</h2>
-              <p>Every engagement is tailored around your current site, market competition, and commercial targets—covering {service.topics.join(', ')} with clear reporting throughout.</p>
+              <h2>What the work covers</h2>
+              <p>We’ll agree which of these focus areas fits your goals, who owns each step, and what signals to review as the work progresses.</p>
             </section>
           </div>
 
@@ -360,7 +362,9 @@ export function ServiceDetailPage() {
           title={<>Want to discuss <em>{service.title}?</em></>}
           description="Tell me your goals and current setup—I’ll pre-fill this service in your project brief so we can get straight to specifics."
           primary={{ label: `Discuss ${service.label}`, to: `/contact?service=${prefill}` }}
-          secondary={{ label: 'Explore all services', to: '/services' }}
+          secondary={guide
+            ? { label: guide.linkLabel, to: `/blogs/${guide.slug}` }
+            : { label: 'Explore all services', to: '/services' }}
         />
       </div>
     </div>

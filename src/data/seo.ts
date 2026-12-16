@@ -1,4 +1,4 @@
-import { GLOBAL_SITE_CONFIG } from '@/config/site';
+import { GLOBAL_SITE_CONFIG, getSEOEnvironment } from '@/config/site';
 import { blogCategories, insights } from '@/data/insights';
 import { HOME_FAQS, SERVICES_FAQS, work } from '@/data/portfolio';
 import { expertise } from '@/data/expertise';
@@ -28,9 +28,9 @@ const STATIC_PAGES: Record<string, StaticPageSEO> = {
     },
   },
   '/work': {
-    title: 'Selected Work & Case Studies',
+    title: 'Digital Marketing Case Studies',
     description:
-      'Explore digital marketing case studies across technical SEO, cross-market campaigns, and education admissions delivered by Madhyam Shakya.',
+      'See how Madhyam Shakya approached organic search for a film company, campaigns across Nepal and Australia, and higher education admissions.',
     pageType: 'CollectionPage',
     breadcrumbs: [
       { name: 'Home', path: '/' },
@@ -38,9 +38,9 @@ const STATIC_PAGES: Record<string, StaticPageSEO> = {
     ],
   },
   '/services': {
-    title: 'Digital Marketing Strategy & Services',
+    title: 'Digital Marketing Consulting & Services',
     description:
-      'Search engine optimisation, social media marketing, paid acquisition, and conversion measurement designed to turn digital visibility into qualified enquiries.',
+      'Plan your next steps in SEO, social media, or paid acquisition with digital marketing consulting and services from Madhyam Shakya in Lalitpur, Nepal.',
     pageType: 'CollectionPage',
     breadcrumbs: [
       { name: 'Home', path: '/' },
@@ -48,9 +48,9 @@ const STATIC_PAGES: Record<string, StaticPageSEO> = {
     ],
   },
   '/about': {
-    title: 'About Madhyam Shakya — Digital Marketing Strategist',
+    title: 'About Madhyam Shakya | Experience & Credentials',
     description:
-      'Meet Madhyam Bimal Shakya: digital marketing strategist in Nepal combining computing roots, technical SEO, brand positioning, and cross-market campaign strategy.',
+      'Meet Madhyam Bimal Shakya and explore his computing background, Digital Marketing Specialist role, and experience in SEO, content, and campaign planning.',
     pageType: 'ProfilePage',
     breadcrumbs: [
       { name: 'Home', path: '/' },
@@ -77,7 +77,7 @@ const STATIC_PAGES: Record<string, StaticPageSEO> = {
     },
   },
   '/blogs': {
-    title: 'Digital Marketing & SEO Blogs',
+    title: 'Digital Marketing Guides & SEO Blog',
     description:
       'Practical guides by Madhyam Shakya on technical SEO, website migrations, GA4 measurement, and deciding what to improve before scaling ad spend.',
     pageType: 'CollectionPage',
@@ -87,9 +87,9 @@ const STATIC_PAGES: Record<string, StaticPageSEO> = {
     ],
   },
   '/contact': {
-    title: 'Contact Madhyam Shakya — Discuss a Project',
+    title: 'Contact Madhyam Shakya | Project Enquiries',
     description:
-      'Send a project brief or reach Madhyam Shakya in Nepal to discuss SEO, social media strategy, paid campaigns, or full-funnel digital marketing.',
+      'Contact Madhyam Shakya in Lalitpur, Nepal to discuss an SEO, social media, or paid marketing project. Share your website and what you want to improve.',
     pageType: 'ContactPage',
     breadcrumbs: [
       { name: 'Home', path: '/' },
@@ -99,7 +99,7 @@ const STATIC_PAGES: Record<string, StaticPageSEO> = {
   '/book-audit': {
     title: 'Book a Free Digital Marketing Audit',
     description:
-      'Request a focused diagnostic review of your website, search visibility, and acquisition funnel to uncover your highest-impact growth priorities.',
+      'Request a free digital marketing audit. Share your website and biggest marketing bottleneck for feedback on search visibility, tracking, and enquiries.',
     pageType: 'ContactPage',
     breadcrumbs: [
       { name: 'Home', path: '/' },
@@ -122,6 +122,7 @@ export function getPageMetadata(
 ): ResolvedSEOMetadata {
   const envOverrides: Partial<SEOEnvironment> | undefined =
     typeof siteUrlOrEnv === 'string' ? { siteUrl: siteUrlOrEnv } : siteUrlOrEnv;
+  const siteUrl = getSEOEnvironment(envOverrides).siteUrl;
   const path = normalizeRoutePath(pathname);
 
   const staticPage = STATIC_PAGES[path];
@@ -143,7 +144,7 @@ export function getPageMetadata(
       path: staticPage.seo?.canonicalUrl ?? path,
       pageName: resolvedBase.metaTitle,
       pageDescription: resolvedBase.metaDescription,
-      siteUrl: envOverrides?.siteUrl ?? import.meta.env.VITE_SITE_URL,
+      siteUrl,
       canonicalUrl: resolvedBase.canonicalUrl,
       imageUrl: resolvedBase.ogImage,
       pageType: staticPage.pageType,
@@ -179,9 +180,10 @@ export function getPageMetadata(
       {
         path,
         found: true,
-        contentTitle: `${project.name} Case Study — ${project.field}`,
+        contentTitle: project.searchTitle,
         contentSummary: project.summary,
         contentPlainText: `${project.context} ${project.outcome}`,
+        seo: { metaDescription: project.searchDescription },
         breadcrumbs,
       },
       envOverrides,
@@ -190,7 +192,7 @@ export function getPageMetadata(
       path,
       pageName: resolvedBase.metaTitle,
       pageDescription: resolvedBase.metaDescription,
-      siteUrl: envOverrides?.siteUrl ?? import.meta.env.VITE_SITE_URL,
+      siteUrl,
       canonicalUrl: resolvedBase.canonicalUrl,
       imageUrl: resolvedBase.ogImage,
       pageType: 'WebPage',
@@ -216,9 +218,10 @@ export function getPageMetadata(
       {
         path,
         found: true,
-        contentTitle: `${service.title} Services`,
+        contentTitle: service.searchTitle,
         contentSummary: service.description,
         contentPlainText: service.approach.join(' '),
+        seo: { metaDescription: service.searchDescription },
         breadcrumbs,
       },
       envOverrides,
@@ -227,7 +230,7 @@ export function getPageMetadata(
       path,
       pageName: resolvedBase.metaTitle,
       pageDescription: resolvedBase.metaDescription,
-      siteUrl: envOverrides?.siteUrl ?? import.meta.env.VITE_SITE_URL,
+      siteUrl,
       canonicalUrl: resolvedBase.canonicalUrl,
       imageUrl: resolvedBase.ogImage,
       pageType: 'WebPage',
@@ -242,7 +245,7 @@ export function getPageMetadata(
     return { ...resolvedBase, schema };
   }
 
-  // Dynamic Blog Category (/blogs/category/:category)
+  // Category pages serve as filters while each category has a single article.
   const category = blogCategories.find(({ slug }) => path === `/blogs/category/${slug}`);
   if (category) {
     const breadcrumbs: readonly BreadcrumbItem[] = [
@@ -256,6 +259,7 @@ export function getPageMetadata(
         found: true,
         contentTitle: `${category.title} Articles`,
         contentSummary: category.description,
+        seo: { indexable: false },
         breadcrumbs,
       },
       envOverrides,
@@ -264,7 +268,7 @@ export function getPageMetadata(
       path,
       pageName: resolvedBase.metaTitle,
       pageDescription: resolvedBase.metaDescription,
-      siteUrl: envOverrides?.siteUrl ?? import.meta.env.VITE_SITE_URL,
+      siteUrl,
       canonicalUrl: resolvedBase.canonicalUrl,
       imageUrl: resolvedBase.ogImage,
       pageType: 'CollectionPage',
@@ -289,17 +293,23 @@ export function getPageMetadata(
       {
         path,
         found: true,
-        contentTitle: article.title,
+        contentTitle: article.searchTitle,
         contentSummary: article.description,
         contentPlainText: plainText,
+        featuredImage: article.cover,
         featuredImageAlt: article.coverAlt,
+        featuredImageWidth: 800,
+        featuredImageHeight: 500,
         article: {
           section: article.category.title,
           authorName: GLOBAL_SITE_CONFIG.fullName,
+          authorUrl: generateCanonicalUrl('/about', siteUrl),
           wordCount,
         },
         seo: {
           ogType: 'article',
+          ogTitle: article.title,
+          metaDescription: article.searchDescription,
         },
         breadcrumbs,
       },
@@ -310,7 +320,7 @@ export function getPageMetadata(
       path,
       pageName: resolvedBase.metaTitle,
       pageDescription: resolvedBase.metaDescription,
-      siteUrl: envOverrides?.siteUrl ?? import.meta.env.VITE_SITE_URL,
+      siteUrl,
       canonicalUrl: resolvedBase.canonicalUrl,
       imageUrl: resolvedBase.ogImage,
       pageType: 'WebPage',
@@ -346,7 +356,7 @@ export function getPageMetadata(
  * Generates the CMS-ready sitemap entry inventory directly from all resolved public routes.
  */
 export function getSitemapEntries(siteUrl?: string | null, envOverrides?: Partial<SEOEnvironment>): SitemapEntry[] {
-  const effectiveSiteUrl = siteUrl ?? envOverrides?.siteUrl ?? import.meta.env.VITE_SITE_URL;
+  const effectiveSiteUrl = getSEOEnvironment({ ...envOverrides, siteUrl: siteUrl ?? envOverrides?.siteUrl }).siteUrl;
   return publicPaths.map((path) => {
     const resolved = getPageMetadata(path, { ...envOverrides, siteUrl: effectiveSiteUrl });
     return {
@@ -359,4 +369,6 @@ export function getSitemapEntries(siteUrl?: string | null, envOverrides?: Partia
   });
 }
 
-export const sitemapPaths: readonly string[] = publicPaths.filter((path) => path !== '/cv');
+export const sitemapPaths: readonly string[] = publicPaths.filter(
+  (path) => getPageMetadata(path, { indexingEnabled: true }).includeInSitemap,
+);

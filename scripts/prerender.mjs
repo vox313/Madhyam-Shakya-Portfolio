@@ -59,7 +59,7 @@ for (const route of [...publicPaths, '/404']) {
     metaTag('property', 'og:image:width', metadata.ogImageWidth),
     metaTag('property', 'og:image:height', metadata.ogImageHeight),
     metaTag('property', 'article:section', metadata.article?.section),
-    metaTag('property', 'article:author', metadata.article?.author),
+    metaTag('property', 'article:author', metadata.article?.authorUrl),
     metaTag('property', 'article:published_time', metadata.article?.publishedTime),
     metaTag('property', 'article:modified_time', metadata.article?.modifiedTime),
     metaTag('name', 'twitter:card', metadata.twitterCard),

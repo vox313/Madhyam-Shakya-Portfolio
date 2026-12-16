@@ -29,7 +29,7 @@ export interface CvStat {
 
 export const CV_STATS: CvStat[] = [
   { value: '3+', label: 'years experience' },
-  { value: '#1', label: 'rankings delivered' },
+  { value: '4', label: 'markets supported' },
   { value: '6+', label: 'industries served' },
 ];
 
@@ -52,8 +52,8 @@ export const EXPERIENCE: ExperienceItem[] = [
     summary:
       'Developed search-led content and campaign copy for education and service brands, including work on admissions campaigns.',
     highlights: [
-      '🎓 Drove The British College admissions via organic + paid',
-      '📈 Grew monthly organic traffic',
+      '🎓 Supported The British College admissions campaigns',
+      '📈 Developed search-led content and paid campaign copy',
     ],
   },
   {
@@ -72,7 +72,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     summary:
       'Progressed from SEO training to content strategy, contributing to research, on-page improvements, and internal linking for media and software companies.',
     highlights: [
-      '🎬 Grew The Film Nepal traffic',
+      '🎬 Supported organic enquiries for The Film Nepal',
       '⚙️ SEO foundations & internal linking',
     ],
   },

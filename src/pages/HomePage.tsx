@@ -26,7 +26,7 @@ export function HomePage() {
         <header className="portfolio-section-intro selected-work-heading">
           <p className="editorial-label">Selected work</p>
           <h2 id="work-heading">Strategy in <em>practice.</em></h2>
-          <p>Real engagements turning technical search, content, and paid campaigns into inbound enquiries.</p>
+          <p>Case studies in SEO, cross-market campaigns, and higher education admissions.</p>
         </header>
         <article className="selected-feature">
           <div className="selected-feature-copy">
@@ -34,7 +34,7 @@ export function HomePage() {
             <h3>{flagship.name}</h3>
             <p>{flagship.highlight}</p>
             <Link className="selected-work-link" to={`/work/${flagship.slug}`}>
-              Read the case study <span className="selected-work-arrow"><ArrowUpRight size={17} aria-hidden /></span>
+              Read the SEO case study <span className="selected-work-arrow"><ArrowUpRight size={17} aria-hidden /></span>
             </Link>
           </div>
           <div className="selected-feature-visual">
@@ -61,7 +61,7 @@ export function HomePage() {
         </ul>
         <div className="selected-work-handoff">
           <Link className="selected-work-link" to="/work">
-            View all work <span className="selected-work-arrow"><ArrowUpRight size={18} aria-hidden /></span>
+            All case studies <span className="selected-work-arrow"><ArrowUpRight size={18} aria-hidden /></span>
           </Link>
           <a className="selected-work-link" href="#everest">
             See how I work <span className="selected-work-arrow"><ArrowDown size={18} aria-hidden /></span>

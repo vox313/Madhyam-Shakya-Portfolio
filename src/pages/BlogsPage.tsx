@@ -21,7 +21,7 @@ export function BlogsPage() {
         <PageHero
           label="Blogs"
           title={category?.title ?? <>Digital marketing <em>blogs.</em></>}
-          description={category?.description ?? 'Practical guides to technical SEO, marketing measurement, and deciding what to do before you spend more.'}
+          description={category?.description ?? 'Practical guides to website migrations, tracking organic enquiries, and improving campaigns before increasing ad spend.'}
         />
         <nav className="blog-categories" aria-label="Blog categories">
           <Link to="/blogs" aria-current={!category ? 'page' : undefined}>All blogs</Link>
@@ -38,7 +38,7 @@ export function BlogsPage() {
                 <p className="editorial-label">Featured guide</p>
                 <h3>{featured.title}</h3>
                 <p>{featured.description}</p>
-                <Link className="editorial-text-link" to={`/blogs/${featured.slug}`}>Read the guide <ArrowUpRight aria-hidden size={17} /></Link>
+                <Link className="editorial-text-link" to={`/blogs/${featured.slug}`}>{featured.linkLabel} <ArrowUpRight aria-hidden size={17} /></Link>
               </div>
             </article>
           </section>
@@ -55,7 +55,7 @@ export function BlogsPage() {
           variant="light"
           eyebrow="Put ideas into action"
           title={<>Want help applying this to <em>your business?</em></>}
-          description="Share your website and marketing goals—let’s turn strategy into steady inbound enquiries."
+          description="Share your website and marketing goals so we can decide what to improve first."
           primary={{ label: 'Discuss a project', to: '/contact' }}
           secondary={{ label: 'Book a free audit', to: '/book-audit' }}
         />
@@ -107,7 +107,7 @@ export function BlogPostPage() {
       <section className="editorial-container blog-related" aria-labelledby="blog-related-heading">
         <div className="homepage-blog-heading">
           <h2 id="blog-related-heading">Keep reading.</h2>
-          <Link className="editorial-text-link" to="/blogs">All blogs <ArrowUpRight size={16} aria-hidden /></Link>
+          <Link className="editorial-text-link" to={article.relatedService.path}>{article.relatedService.label} <ArrowUpRight size={16} aria-hidden /></Link>
         </div>
         <div className="homepage-blog-grid blog-index-grid">
           {related.map((item) => <InsightCard key={item.slug} article={item} />)}

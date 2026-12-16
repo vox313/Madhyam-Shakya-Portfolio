@@ -76,10 +76,8 @@ export function filterValidFaqs(faqs: readonly FaqItem[] | undefined): FaqItem[]
 export function generateStructuredData(options: StructuredDataOptions): Record<string, unknown> {
   const origin = normalizeProductionOrigin(options.siteUrl);
   const pageUrl = options.canonicalUrl ?? generateCanonicalUrl(options.path, origin);
-  const defaultImage = resolveAbsoluteAssetUrl(
-    options.imageUrl ?? GLOBAL_SITE_CONFIG.defaultSocialImage.path,
-    origin,
-  );
+  const defaultImage = resolveAbsoluteAssetUrl(GLOBAL_SITE_CONFIG.defaultSocialImage.path, origin);
+  const pageImage = resolveAbsoluteAssetUrl(options.imageUrl ?? defaultImage, origin);
 
   const personId = entityId(origin, 'person');
   const websiteId = entityId(origin, 'website');
@@ -107,7 +105,7 @@ export function generateStructuredData(options: StructuredDataOptions): Record<s
       },
     },
   };
-  if (origin) person.url = `${origin}/`;
+  if (origin) person.url = generateCanonicalUrl('/about', origin);
 
   // WebSite entity
   const website: Record<string, unknown> = {
@@ -126,8 +124,8 @@ export function generateStructuredData(options: StructuredDataOptions): Record<s
   const primaryImage: Record<string, unknown> = {
     '@type': 'ImageObject',
     '@id': primaryImageId,
-    url: defaultImage,
-    contentUrl: defaultImage,
+    url: pageImage,
+    contentUrl: pageImage,
   };
 
   // WebPage (or specialized subtype: ProfilePage, CollectionPage, ContactPage)
@@ -148,7 +146,7 @@ export function generateStructuredData(options: StructuredDataOptions): Record<s
 
   const graph: Record<string, unknown>[] = [person, website, primaryImage, pageNode];
 
-  // BreadcrumbList (only on non-homepage routes with visible matching breadcrumb trails)
+  // BreadcrumbList reflects the route hierarchy and its parent pages.
   if (options.breadcrumbs && options.breadcrumbs.length > 1) {
     const breadcrumbId = entityId(origin, 'breadcrumb', options.path);
     pageNode.breadcrumb = { '@id': breadcrumbId };
@@ -187,7 +185,7 @@ export function generateStructuredData(options: StructuredDataOptions): Record<s
 
   // BlogPosting (for genuine published articles only)
   if (options.article) {
-    const articleImage = resolveAbsoluteAssetUrl(options.article.imageUrl ?? defaultImage, origin);
+    const articleImage = resolveAbsoluteAssetUrl(options.article.imageUrl ?? pageImage, origin);
     const blogPosting: Record<string, unknown> = {
       '@type': 'BlogPosting',
       '@id': entityId(origin, 'article', options.path),

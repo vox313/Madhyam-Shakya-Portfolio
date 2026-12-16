@@ -20,8 +20,7 @@ src/
 │   ├── seo/
 │   │   ├── SEOHead.tsx                 # Singleton client-side head & JSON-LD synchronizer on route transitions
 │   │   └── JsonLd.tsx                  # Reusable safe JSON-LD script renderer
-│   ├── layout/RouteMetadata.tsx        # Connects React Router pathname to getPageMetadata() + <SEOHead />
-│   └── ui/Breadcrumbs.tsx              # Accessible visible breadcrumb trail synchronized 1:1 with BreadcrumbList JSON-LD
+│   └── layout/RouteMetadata.tsx        # Connects React Router pathname to getPageMetadata() + <SEOHead />
 ├── data/seo.ts                         # Route registry mapping static & dynamic content to resolveMetadata()
 └── entry-prerender.tsx                 # SSR entry point exporting renderPage() and SEO utilities
 
@@ -33,11 +32,11 @@ scripts/
 ## Rendering Strategy & JavaScript SEO
 
 1. **Build-Time Static HTML Prerendering**: `npm run build` compiles the client bundle, compiles `src/entry-prerender.tsx` in SSR mode, and runs `scripts/prerender.mjs` to render every public route plus `404.html` into `dist/`.
-2. **Initial HTML Payload**: Crawlers receive complete `<title>`, `<meta name="description">`, `<meta name="robots">`, Open Graph, Twitter Card, `<link rel="canonical">` (when `VITE_SITE_URL` is configured), JSON-LD `<script type="application/ld+json">`, primary `<h1>`, visible copy, visible FAQ accordions, visible breadcrumbs, and all `<a href>` internal links before any JavaScript executes.
+2. **Initial HTML Payload**: Crawlers receive route titles, descriptions, robots directives, canonical links, social previews, structured data, headings, copy, FAQ accordions, and internal links before JavaScript executes. The production build uses the configured public origin for absolute URLs.
 3. **Browser-Safe Hydration**: All browser-dependent effects (`GSAP`, `ScrollTrigger`, `IntersectionObserver`, `ResizeObserver`, `matchMedia`) execute strictly inside `useEffect` hooks so SSR builds cleanly with zero hydration mismatches.
 4. **Client-Side Route Transitions**: Navigating via React Router triggers `RouteMetadata` → `SEOHead`, which updates singleton head tags and removes stale route-specific tags (such as `article:*` properties when leaving a blog post).
 
 ## Hosting & HTTP Status Handling
 
-- **Vercel** (`vercel.json`): `cleanUrls: true`, `trailingSlash: false`, permanent redirect `/cv → /about`, XML content-type header on `/sitemap.xml`, and security headers. Non-existent routes serve `dist/404.html` with HTTP `404`.
+- **Vercel** (`vercel.json`) sets `cleanUrls: false` and `trailingSlash: false`. The configuration includes permanent redirects for explicit `index.html` paths and `/cv`, plus response headers. The build includes `dist/404.html` for the host’s missing-page response. [Vercel routing configuration](https://vercel.com/docs/project-configuration/vercel-json)
 - **Netlify** (`public/_redirects`): `/cv /about 301` and `/* /404.html 404` for genuine 404 status codes.
