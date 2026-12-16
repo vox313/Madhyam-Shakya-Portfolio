@@ -85,20 +85,25 @@ export function ContactPage({ audit = false }: { audit?: boolean }) {
     }
 
     setSending(true);
+    const controller = new AbortController();
+    const timeout = window.setTimeout(() => controller.abort(), 15000);
     try {
       let submission: BodyInit = data;
-      const headers = new Headers({ Accept: 'application/json' });
       if (useFormSubmit) {
         data.set('_subject', `Portfolio: ${requestType}`);
         data.set('_url', new URL(audit ? '/book-audit' : '/contact', window.location.origin).href);
-        headers.set('Content-Type', 'application/json');
-        submission = JSON.stringify(Object.fromEntries(data));
+        const fields = new URLSearchParams();
+        for (const [name, value] of data) {
+          if (typeof value === 'string') fields.append(name, value);
+        }
+        submission = fields;
       }
 
       const response = await fetch(formUrl, {
         method: 'POST',
         body: submission,
-        headers,
+        headers: { Accept: 'application/json' },
+        signal: controller.signal,
       });
       if (!response.ok) throw new Error('Submission failed');
       if (useFormSubmit) {
@@ -113,6 +118,7 @@ export function ContactPage({ audit = false }: { audit?: boolean }) {
       setDraft(formattedBrief);
       setStatus(`Could not send automatically. Use "Send via Email" to mail ${CONTACT_EMAIL} directly.`);
     } finally {
+      window.clearTimeout(timeout);
       setSending(false);
     }
   }
