@@ -1,4 +1,4 @@
-import { ArrowLeft } from 'lucide-react';
+import { ArrowDown, ArrowLeft, ArrowUpRight } from 'lucide-react';
 import { type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 
@@ -7,10 +7,11 @@ interface PageHeroProps {
   title: ReactNode;
   description: string;
   backLink?: { label: string; to: string };
+  action?: { label: string; to: string };
   children?: ReactNode;
 }
 
-export function PageHero({ label, title, description, backLink, children }: PageHeroProps) {
+export function PageHero({ label, title, description, backLink, action, children }: PageHeroProps) {
   return (
     <header className="unified-page-hero">
       {backLink && (
@@ -22,6 +23,15 @@ export function PageHero({ label, title, description, backLink, children }: Page
       <h1>{title}</h1>
       <span className="unified-page-rule" aria-hidden="true" />
       <p className="unified-page-subtext">{description}</p>
+      {action && (action.to.startsWith('#') ? (
+        <a className="editorial-button" href={action.to}>
+          {action.label} <ArrowDown size={17} aria-hidden />
+        </a>
+      ) : (
+        <Link className="editorial-button" to={action.to}>
+          {action.label} <ArrowUpRight size={17} aria-hidden />
+        </Link>
+      ))}
       {children}
     </header>
   );

@@ -1,16 +1,10 @@
 import { ArrowUpRight, Check, Clock, Copy, Mail, MapPin, Phone, Send } from 'lucide-react';
-import { type FormEvent, useState } from 'react';
+import { type FormEvent, useEffect, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { PageCta } from '@/components/ui/PageCta';
 import { PageHero } from '@/components/ui/PageHero';
-import { CONTACT_EMAIL, CONTACT_PHONES, contactWhatsApp, INTERESTED_SERVICES, LINKEDIN_URL } from '@/data/site';
-
-const configuredFormUrl = import.meta.env.VITE_CONTACT_FORM_URL?.trim();
-const defaultFormUrl = import.meta.env.PROD && import.meta.env.VITE_VERCEL_ENV !== 'preview'
-  ? `https://formsubmit.co/ajax/${CONTACT_EMAIL}`
-  : undefined;
-const formUrl = configuredFormUrl || defaultFormUrl;
-const useFormSubmit = formUrl === defaultFormUrl && Boolean(defaultFormUrl);
+import { CONTACT_LIMITS, CONTACT_SERVICES, getContactService } from '@/data/contact';
+import { CONTACT_EMAIL, CONTACT_PHONES, contactWhatsApp, LINKEDIN_URL } from '@/data/site';
 
 const nextSteps = [
   {
@@ -29,20 +23,27 @@ const nextSteps = [
 
 export function ContactPage({ audit = false }: { audit?: boolean }) {
   const [searchParams] = useSearchParams();
-  const initialService = searchParams.get('service') || (audit ? 'Marketing & Technical Audit' : '');
+  const requestedService = searchParams.get('service');
+  const initialService = audit ? 'audit' : getContactService(requestedService)?.id ?? '';
 
-  const [service, setService] = useState(initialService);
-  const [draft, setDraft] = useState('');
-  const [mailtoHref, setMailtoHref] = useState('');
-  const [status, setStatus] = useState('');
+  return <ContactForm key={`${audit}:${initialService}`} audit={audit} initialService={initialService} />;
+}
+
+function ContactForm({ audit, initialService }: { audit: boolean; initialService: string }) {
+  const [service, setService] = useState('');
+  const [status, setStatus] = useState<{ kind: 'success' | 'error'; message: string } | null>(null);
   const [sending, setSending] = useState(false);
   const [copiedEmail, setCopiedEmail] = useState(false);
-  const [copiedDraft, setCopiedDraft] = useState(false);
 
-  async function copyText(text: string, onDone: () => void) {
+  useEffect(() => {
+    setService(initialService);
+  }, [initialService]);
+
+  async function copyEmail() {
     try {
-      await navigator.clipboard.writeText(text);
-      onDone();
+      await navigator.clipboard.writeText(CONTACT_EMAIL);
+      setCopiedEmail(true);
+      window.setTimeout(() => setCopiedEmail(false), 2000);
     } catch {
       // Clipboard API unavailable in non-secure contexts
     }
@@ -50,73 +51,34 @@ export function ContactPage({ audit = false }: { audit?: boolean }) {
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (sending) return;
     const form = event.currentTarget;
     const data = new FormData(form);
-    const name = String(data.get('name') ?? '').trim();
-    const email = String(data.get('email') ?? '').trim();
-    const company = String(data.get('company') ?? '').trim();
-    const phone = String(data.get('phone') ?? '').trim();
-    const selectedService = String(data.get('service') ?? '').trim();
-    const website = String(data.get('website') ?? '').trim();
-    const message = String(data.get('message') ?? '').trim();
-
-    const formattedBrief = [
-      `Name: ${name}`,
-      `Email: ${email}`,
-      `Company: ${company}`,
-      `Phone: ${phone}`,
-      `Interested Service: ${selectedService}`,
-      website ? `Website: ${website}` : null,
-      '',
-      'Project Details:',
-      message,
-    ].filter((line) => line !== null).join('\n');
-
-    setStatus('');
-    const requestType = audit ? 'Free Audit Request' : 'Project Inquiry';
-    const subject = encodeURIComponent(`${requestType}: ${selectedService || 'Digital Marketing'} — ${company || name}`);
-    const body = encodeURIComponent(formattedBrief);
-    setMailtoHref(`mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`);
-
-    if (!formUrl) {
-      setDraft(formattedBrief);
-      setStatus('Your project brief is ready! Click "Send via Email" below or copy it directly.');
-      return;
-    }
-
+    data.set('kind', audit ? 'audit' : 'enquiry');
+    setStatus(null);
     setSending(true);
     const controller = new AbortController();
-    const timeout = window.setTimeout(() => controller.abort(), 15000);
+    const timeout = window.setTimeout(() => controller.abort(), 25000);
     try {
-      let submission: BodyInit = data;
-      if (useFormSubmit) {
-        data.set('_subject', `Portfolio: ${requestType}`);
-        data.set('_url', new URL(audit ? '/book-audit' : '/contact', window.location.origin).href);
-        const fields = new URLSearchParams();
-        for (const [name, value] of data) {
-          if (typeof value === 'string') fields.append(name, value);
-        }
-        submission = fields;
-      }
-
-      const response = await fetch(formUrl, {
+      const response = await fetch('/api/contact', {
         method: 'POST',
-        body: submission,
-        headers: { Accept: 'application/json' },
+        body: JSON.stringify(Object.fromEntries(data)),
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         signal: controller.signal,
       });
-      if (!response.ok) throw new Error('Submission failed');
-      if (useFormSubmit) {
-        const result = await response.json();
-        if (result.success !== true && result.success !== 'true') throw new Error('Submission was not accepted');
+      const result = await response.json();
+      if (!response.ok || result.ok !== true) {
+        setStatus({ kind: 'error', message: result.message || 'Your message could not be sent. Please try again.' });
+        return;
       }
       form.reset();
-      setService(audit ? 'Marketing & Technical Audit' : '');
-      setDraft('');
-      setStatus('Thank you! Your project brief has been sent. I’ll reply within 24 hours.');
+      setService(initialService);
+      setStatus({
+        kind: 'success',
+        message: audit ? 'Your audit request was sent. I’ll reply by email.' : 'Your message was sent. I’ll reply by email.',
+      });
     } catch {
-      setDraft(formattedBrief);
-      setStatus(`Could not send automatically. Use "Send via Email" to mail ${CONTACT_EMAIL} directly.`);
+      setStatus({ kind: 'error', message: 'We couldn’t confirm delivery. Your details are still here. Please try again shortly.' });
     } finally {
       window.clearTimeout(timeout);
       setSending(false);
@@ -134,108 +96,97 @@ export function ContactPage({ audit = false }: { audit?: boolean }) {
               ? 'Share your website and the issue you want reviewed. I’ll suggest what to prioritise across search visibility, tracking, and enquiries.'
               : 'Share your goals for SEO, social media, or paid campaigns. I typically reply within 24 business hours.'
           }
+          action={{ label: audit ? 'Start my audit request' : 'Start my project brief', to: '#project-brief' }}
         />
 
         <div className="contact-layout">
-          <section className="contact-form-card" aria-labelledby="contact-form-heading">
+          <section className="contact-form-card" id="project-brief" tabIndex={-1} aria-labelledby="contact-form-heading">
             <div className="contact-form-header">
               <p className="editorial-label">Project brief</p>
               <h2 id="contact-form-heading">{audit ? 'Audit details' : 'Tell me about your project'}</h2>
-              <p>Fill in the details below so I can come prepared with practical recommendations.</p>
+              <p>Fields marked with <span className="contact-required">*</span> are required.</p>
             </div>
 
-            <form className="contact-form" onSubmit={handleSubmit}>
+            <form className="contact-form" action="/api/contact" method="post" onSubmit={handleSubmit}>
               <div className="contact-form-row">
                 <div className="contact-field">
-                  <label htmlFor="contact-name">Your Name <span>*</span></label>
-                  <input id="contact-name" name="name" type="text" autoComplete="name" placeholder="e.g. Aarav Shrestha" required />
+                  <label htmlFor="contact-name">Your name <span className="contact-required" aria-hidden="true">*</span></label>
+                  <input id="contact-name" name="name" type="text" autoComplete="name" maxLength={CONTACT_LIMITS.name} required />
                 </div>
                 <div className="contact-field">
-                  <label htmlFor="contact-email">Email Address <span>*</span></label>
-                  <input id="contact-email" name="email" type="email" autoComplete="email" placeholder="you@company.com" required />
+                  <label htmlFor="contact-email">Email address <span className="contact-required" aria-hidden="true">*</span></label>
+                  <input id="contact-email" name="email" type="email" autoComplete="email" placeholder="you@example.com" maxLength={CONTACT_LIMITS.email} required />
                 </div>
               </div>
 
-              <div className="contact-form-row">
+              {audit ? (
                 <div className="contact-field">
-                  <label htmlFor="contact-company">Your Company Name <span>*</span></label>
-                  <input id="contact-company" name="company" type="text" autoComplete="organization" placeholder="e.g. Acme Digital Pvt. Ltd." required />
+                  <label htmlFor="contact-website">Website <span className="contact-optional">(optional)</span></label>
+                  <input id="contact-website" name="website" type="url" autoComplete="url" placeholder="https://example.com" maxLength={CONTACT_LIMITS.website} />
                 </div>
-                <div className="contact-field">
-                  <label htmlFor="contact-phone">Phone Number <span>*</span></label>
-                  <input id="contact-phone" name="phone" type="tel" autoComplete="tel" placeholder="e.g. +977 98XXXXXXXX" required />
-                </div>
-              </div>
-
-              <div className="contact-form-row">
-                <div className="contact-field">
-                  <label htmlFor="contact-service">Interested Service <span>*</span></label>
-                  <select
-                    id="contact-service"
-                    name="service"
-                    value={service}
-                    onChange={(event) => setService(event.target.value)}
-                    required
-                  >
-                    <option value="" disabled>Select a service…</option>
-                    {INTERESTED_SERVICES.map((option) => (
-                      <option key={option} value={option}>{option}</option>
+              ) : (
+                <fieldset className="contact-service-picker">
+                  <legend>What do you need help with? <span className="contact-required" aria-hidden="true">*</span></legend>
+                  <div className="contact-service-options">
+                    {CONTACT_SERVICES.map(({ id, label }) => (
+                      <label className="contact-service-option" key={id}>
+                        <input type="radio" name="service" value={id} checked={id === service} onChange={() => setService(id)} required />
+                        {label}
+                      </label>
                     ))}
-                  </select>
-                </div>
-                <div className="contact-field">
-                  <label htmlFor="contact-website">Website URL (Optional)</label>
-                  <input id="contact-website" name="website" type="url" placeholder="https://yourcompany.com" />
-                </div>
-              </div>
+                  </div>
+                </fieldset>
+              )}
 
               <div className="contact-field">
-                <label htmlFor="contact-message">What would you like to improve? <span>*</span></label>
+                <label htmlFor="contact-message">What would you like to improve? <span className="contact-required" aria-hidden="true">*</span></label>
                 <textarea
                   id="contact-message"
                   name="message"
-                  rows={5}
-                  placeholder="Share your current goals, what you’ve already tried, and your target timeline…"
+                  rows={4}
+                  placeholder={audit ? 'What would you like me to review first?' : 'Tell me what you’re working on and what you’d like to achieve.'}
+                  maxLength={CONTACT_LIMITS.message}
                   required
                 />
+              </div>
+
+              <details className="contact-extra" onInvalid={(event) => { event.currentTarget.open = true; }}>
+                <summary>{audit ? 'Add a company or phone number' : 'Add company, website or phone details'} <span className="contact-optional">(optional)</span></summary>
+                <div className="contact-form-row">
+                  <div className="contact-field">
+                    <label htmlFor="contact-company">Company</label>
+                    <input id="contact-company" name="company" autoComplete="organization" maxLength={CONTACT_LIMITS.company} />
+                  </div>
+                  <div className="contact-field">
+                    <label htmlFor="contact-phone">Phone number</label>
+                    <input id="contact-phone" name="phone" type="tel" autoComplete="tel" maxLength={CONTACT_LIMITS.phone} />
+                  </div>
+                  {!audit && (
+                    <div className="contact-field">
+                      <label htmlFor="contact-website">Website</label>
+                      <input id="contact-website" name="website" type="url" autoComplete="url" placeholder="https://example.com" maxLength={CONTACT_LIMITS.website} />
+                    </div>
+                  )}
+                </div>
+              </details>
+              <div hidden>
+                <label htmlFor="contact-nickname">Leave this field empty</label>
+                <input id="contact-nickname" name="nickname" tabIndex={-1} autoComplete="off" />
               </div>
 
               <div className="contact-submit-row">
                 <button className="contact-submit-btn" type="submit" disabled={sending}>
                   <Send size={16} aria-hidden />
-                  <span>{sending ? 'Sending brief…' : formUrl ? 'Send project brief' : 'Prepare & send brief'}</span>
+                  <span>{sending ? 'Sending…' : audit ? 'Send audit request' : 'Send message'}</span>
                 </button>
                 <span className="contact-note">No obligation · Direct response from Madhyam</span>
               </div>
             </form>
 
-            {status && <p className="contact-status" role="status" style={{ marginTop: 18 }}>{status}</p>}
-
-            {draft && (
-              <div className="contact-draft-box">
-                <p className="editorial-label">Formatted brief ready to send</p>
-                <textarea value={draft} rows={7} readOnly onFocus={(event) => event.currentTarget.select()} aria-label="Prepared project brief" />
-                <div className="contact-draft-actions">
-                  {mailtoHref && (
-                    <a className="editorial-button" href={mailtoHref}>
-                      <Mail size={16} aria-hidden /> Send via Email
-                    </a>
-                  )}
-                  <button
-                    type="button"
-                    className="work-filter-pill"
-                    onClick={() => copyText(draft, () => {
-                      setCopiedDraft(true);
-                      window.setTimeout(() => setCopiedDraft(false), 2200);
-                    })}
-                  >
-                    {copiedDraft ? <><Check size={15} aria-hidden style={{ marginRight: 6 }} /> Copied!</> : <><Copy size={15} aria-hidden style={{ marginRight: 6 }} /> Copy brief</>}
-                  </button>
-                  <a className="work-filter-pill" href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
-                    LinkedIn <ArrowUpRight size={15} aria-hidden style={{ marginLeft: 4 }} />
-                  </a>
-                </div>
-              </div>
+            {status && (
+              <p className="contact-status" data-kind={status.kind} role={status.kind === 'error' ? 'alert' : 'status'}>
+                {status.message}
+              </p>
             )}
           </section>
 
@@ -253,10 +204,7 @@ export function ContactPage({ audit = false }: { audit?: boolean }) {
                   <button
                     type="button"
                     className="contact-copy-btn"
-                    onClick={() => copyText(CONTACT_EMAIL, () => {
-                      setCopiedEmail(true);
-                      window.setTimeout(() => setCopiedEmail(false), 2000);
-                    })}
+                    onClick={copyEmail}
                   >
                     {copiedEmail ? <><Check size={13} aria-hidden /> Copied</> : <><Copy size={13} aria-hidden /> Copy</>}
                   </button>

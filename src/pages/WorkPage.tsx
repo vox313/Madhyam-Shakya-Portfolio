@@ -201,6 +201,7 @@ export function WorkDetailPage() {
 
   const nextProject = work[(currentIndex + 1) % work.length];
   const prevProject = work[(currentIndex - 1 + work.length) % work.length];
+  const inquiry = { label: 'Discuss a similar project', to: '/contact' };
 
   return (
     <div className="interior-page">
@@ -210,6 +211,7 @@ export function WorkDetailPage() {
           title={project.title}
           description={project.summary}
           backLink={{ label: 'All selected work', to: '/work' }}
+          action={inquiry}
         />
 
         <article className="case-detail-layout">
@@ -271,7 +273,7 @@ export function WorkDetailPage() {
           eyebrow="Work together"
           title={<>Have a similar challenge <em>in your business?</em></>}
           description="Share your website and objectives, and let’s map out a clear strategy built around real enquiries."
-          primary={{ label: 'Discuss a project', to: '/contact' }}
+          primary={inquiry}
           secondary={{ label: project.relatedService.label, to: project.relatedService.path }}
         />
       </div>

@@ -1,3 +1,5 @@
+import { CONTACT_EMAIL } from './contact';
+
 export interface NavItem {
   label: string;
   to: string;
@@ -9,7 +11,7 @@ export interface SocialLink {
 }
 
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/madhyamshakya/';
-export const CONTACT_EMAIL = 'madhyam.growth@gmail.com';
+export { CONTACT_EMAIL };
 export const CONTACT_PHONES = [
   { display: '9815353396', href: 'tel:+9779815353396' },
   { display: '9847214863', href: 'tel:+9779847214863' },
@@ -59,20 +61,9 @@ export const SOCIAL_LINKS: SocialLink[] = [
 
 export const CONTACT_DETAILS = [
   { icon: '✉️', label: 'Email', value: CONTACT_EMAIL, href: `mailto:${CONTACT_EMAIL}` },
-  { icon: '📞', label: 'Phone', value: '9815353396 / 9847214863', href: 'tel:+9779815353396' },
+  ...CONTACT_PHONES.map(({ display, href }) => ({ icon: '📞', label: 'Phone', value: display, href })),
   { icon: '📍', label: 'Location', value: SITE_CONFIG.location },
   { icon: '⏱️', label: 'Typical reply', value: 'Within 24 hours' },
-] as const;
-
-export const INTERESTED_SERVICES = [
-  'Search Engine Optimisation (SEO)',
-  'Social Media Marketing',
-  'Performance Marketing (Meta & Google Ads)',
-  'Full-Funnel Growth Strategy',
-  'Marketing & Technical Audit',
-  'Content Strategy & Consulting',
-  'Analytics & Conversion Tracking',
-  'Other / Not Sure Yet',
 ] as const;
 
 export const AUDIT_INDUSTRIES = [

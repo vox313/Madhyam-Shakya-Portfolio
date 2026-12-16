@@ -16,12 +16,6 @@ export interface EducationItem {
   detail: string;
 }
 
-export interface SkillItem {
-  name: string;
-  level: string;
-  percent: number;
-}
-
 export interface CvStat {
   value: string;
   label: string;
@@ -100,12 +94,12 @@ export const EDUCATION: EducationItem[] = [
   },
 ];
 
-export const CORE_SKILLS: SkillItem[] = [
-  { name: 'SEO & Content', level: 'Expert', percent: 92 },
-  { name: 'Social Media Marketing', level: 'Advanced', percent: 86 },
-  { name: 'Paid Ads (Meta/Google)', level: 'Advanced', percent: 82 },
-  { name: 'Analytics & Reporting', level: 'Advanced', percent: 80 },
-];
+export const CORE_SKILLS = [
+  { name: 'SEO & content strategy', detail: 'Technical audits, keyword research, and content planning.' },
+  { name: 'Social media marketing', detail: 'Audience research, messaging, and editorial calendars.' },
+  { name: 'Paid campaigns', detail: 'Meta and Google Ads, creative testing, and conversion tracking.' },
+  { name: 'Analytics & reporting', detail: 'GA4, search performance, and enquiry measurement.' },
+] as const;
 
 export const TOOLS = [
   'GA4',

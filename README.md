@@ -41,9 +41,9 @@ VITE_SITE_URL=https://your-domain.com
 VITE_WHATSAPP_URL=
 ```
 
-The production Contact and Free Audit forms send to `madhyam.growth@gmail.com` through FormSubmit. Approve FormSubmit's first activation email for the public site, then submit a sample from each route and confirm both messages arrive. Set `VITE_CONTACT_FORM_URL` to use a custom endpoint. [FormSubmit activation help](https://formsubmit.co/help)
+The Contact and Free Audit forms post to the Vercel function at `/api/contact`. It sends directly from and to `madhyam.growth@gmail.com` through Gmail SMTP and uses the visitor's email as Reply-To.
 
-Local development and Vercel previews prepare an email draft unless a custom endpoint is configured. The draft is also available when an online submission fails.
+Add Google's app password as `GMAIL_APP_PASSWORD` in the Vercel project's **Production** environment, then deploy and submit a test enquiry. Use `vercel dev` to run the form and API together locally. The plain Vite dev and preview servers serve the frontend only. [Google app password setup](https://support.google.com/accounts/answer/185833) · [Vercel environment variables](https://vercel.com/docs/environment-variables)
 
 For production, `npm run build` outputs:
 - Pre-rendered HTML for all **20 routes** + custom `404.html`

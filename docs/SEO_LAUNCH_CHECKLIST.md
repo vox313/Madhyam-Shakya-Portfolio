@@ -6,7 +6,7 @@ Complete every item below when connecting your approved production domain and ho
 - [ ] Confirm primary canonical hostname (`https://yourdomain.com` vs `https://www.yourdomain.com`) and configure a 301 redirect from the non-preferred hostname to the primary HTTPS hostname in DNS/hosting.
 - [ ] Set `VITE_SITE_URL=https://yourdomain.com` in production environment variables.
 - [ ] Set `VITE_INDEXING_ENABLED=true` for production and `VITE_INDEXING_ENABLED=false` for preview/staging branches.
-- [ ] Activate FormSubmit delivery and confirm receipt from Contact and Free Audit. Set `VITE_CONTACT_FORM_URL` if using a custom endpoint.
+- [ ] Set the Google app password as `GMAIL_APP_PASSWORD` in Vercel Production and confirm receipt from Contact and Free Audit.
 
 ## 2. Verify Live Build Artifacts
 - [ ] Run `npm run build` and `npm run validate:seo` with `VITE_SITE_URL` set.

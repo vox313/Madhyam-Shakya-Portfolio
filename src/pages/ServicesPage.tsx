@@ -112,6 +112,7 @@ export function ServicesPage() {
           label="Services & expertise"
           title={<>Growth systems built for <em>clarity and scale.</em></>}
           description="Digital marketing consulting across SEO, social media, and paid campaigns. Choose what to improve and how to measure progress."
+          action={{ label: 'Book a free audit', to: '/book-audit' }}
         />
 
         <section aria-label="Core service pillars">
@@ -305,6 +306,7 @@ export function ServiceDetailPage() {
   const related = work.filter((project) => service.cases.some((entry) => entry === project.slug));
   const guide = insights.find((article) => article.relatedService.path === `/services/${service.slug}`);
   const prefill = encodeURIComponent(serviceToDropdown[service.slug]);
+  const inquiry = { label: `Discuss ${service.label}`, to: `/contact?service=${prefill}` };
 
   return (
     <div className="interior-page">
@@ -314,6 +316,7 @@ export function ServiceDetailPage() {
           title={service.title}
           description={service.description}
           backLink={{ label: 'All services', to: '/services' }}
+          action={inquiry}
         >
           <ul className="service-topic-list" aria-label="Key topics">
             {service.topics.map((topic) => <li key={topic}>{topic}</li>)}
@@ -361,7 +364,7 @@ export function ServiceDetailPage() {
           eyebrow={`Start with ${service.label}`}
           title={<>Want to discuss <em>{service.title}?</em></>}
           description="Tell me your goals and current setup—I’ll pre-fill this service in your project brief so we can get straight to specifics."
-          primary={{ label: `Discuss ${service.label}`, to: `/contact?service=${prefill}` }}
+          primary={inquiry}
           secondary={guide
             ? { label: guide.linkLabel, to: `/blogs/${guide.slug}` }
             : { label: 'Explore all services', to: '/services' }}

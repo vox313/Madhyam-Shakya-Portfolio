@@ -125,9 +125,12 @@ export function AboutPage() {
               <a href={`mailto:${CONTACT_EMAIL}`}>
                 <Mail size={15} aria-hidden /> {CONTACT_EMAIL}
               </a>
-              <a href={CONTACT_PHONES[0].href}>
-                <Phone size={15} aria-hidden /> {CONTACT_PHONES[0].display} / {CONTACT_PHONES[1].display}
-              </a>
+              <div className="about-phone-links" role="group" aria-label="Phone numbers">
+                <Phone size={15} aria-hidden />
+                {CONTACT_PHONES.map(({ display, href }) => (
+                  <a key={href} href={href}>{display}</a>
+                ))}
+              </div>
               <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
                 LinkedIn <ArrowUpRight size={15} aria-hidden />
               </a>
@@ -167,20 +170,15 @@ export function AboutPage() {
 
             <aside className="about-side-stack">
               <div className="about-panel">
-                <h3>Core proficiency</h3>
-                <div className="skill-bar-list">
-                  {CORE_SKILLS.map((skill) => (
-                    <div key={skill.name} className="skill-bar-item">
-                      <div className="skill-bar-meta">
-                        <span>{skill.name}</span>
-                        <span>{skill.level} · {skill.percent}%</span>
-                      </div>
-                      <div className="skill-bar-track" role="progressbar" aria-valuenow={skill.percent} aria-valuemin={0} aria-valuemax={100} aria-label={skill.name}>
-                        <div className="skill-bar-fill" style={{ width: `${skill.percent}%` }} />
-                      </div>
-                    </div>
+                <h3>Core skills</h3>
+                <ul className="about-skill-list">
+                  {CORE_SKILLS.map(({ name, detail }) => (
+                    <li key={name}>
+                      <strong>{name}</strong>
+                      <span>{detail}</span>
+                    </li>
                   ))}
-                </div>
+                </ul>
               </div>
 
               <div className="about-panel">
