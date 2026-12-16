@@ -5,7 +5,12 @@ import { PageCta } from '@/components/ui/PageCta';
 import { PageHero } from '@/components/ui/PageHero';
 import { CONTACT_EMAIL, CONTACT_PHONES, contactWhatsApp, INTERESTED_SERVICES, LINKEDIN_URL } from '@/data/site';
 
-const formUrl = import.meta.env.VITE_CONTACT_FORM_URL?.trim();
+const configuredFormUrl = import.meta.env.VITE_CONTACT_FORM_URL?.trim();
+const defaultFormUrl = import.meta.env.PROD && import.meta.env.VITE_VERCEL_ENV !== 'preview'
+  ? `https://formsubmit.co/ajax/${CONTACT_EMAIL}`
+  : undefined;
+const formUrl = configuredFormUrl || defaultFormUrl;
+const useFormSubmit = formUrl === defaultFormUrl && Boolean(defaultFormUrl);
 
 const nextSteps = [
   {
@@ -68,7 +73,8 @@ export function ContactPage({ audit = false }: { audit?: boolean }) {
     ].filter((line) => line !== null).join('\n');
 
     setStatus('');
-    const subject = encodeURIComponent(`${audit ? 'Free Audit Request' : 'Project Inquiry'}: ${selectedService || 'Digital Marketing'} — ${company || name}`);
+    const requestType = audit ? 'Free Audit Request' : 'Project Inquiry';
+    const subject = encodeURIComponent(`${requestType}: ${selectedService || 'Digital Marketing'} — ${company || name}`);
     const body = encodeURIComponent(formattedBrief);
     setMailtoHref(`mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`);
 
@@ -80,12 +86,25 @@ export function ContactPage({ audit = false }: { audit?: boolean }) {
 
     setSending(true);
     try {
+      let submission: BodyInit = data;
+      const headers = new Headers({ Accept: 'application/json' });
+      if (useFormSubmit) {
+        data.set('_subject', `Portfolio: ${requestType}`);
+        data.set('_url', new URL(audit ? '/book-audit' : '/contact', window.location.origin).href);
+        headers.set('Content-Type', 'application/json');
+        submission = JSON.stringify(Object.fromEntries(data));
+      }
+
       const response = await fetch(formUrl, {
         method: 'POST',
-        body: data,
-        headers: { Accept: 'application/json' },
+        body: submission,
+        headers,
       });
       if (!response.ok) throw new Error('Submission failed');
+      if (useFormSubmit) {
+        const result = await response.json();
+        if (result.success !== true && result.success !== 'true') throw new Error('Submission was not accepted');
+      }
       form.reset();
       setService(audit ? 'Marketing & Technical Audit' : '');
       setDraft('');

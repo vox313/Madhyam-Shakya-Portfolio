@@ -38,9 +38,12 @@ Set any production overrides in `.env.production` or your hosting dashboard befo
 
 ```env
 VITE_SITE_URL=https://your-domain.com
-VITE_CONTACT_FORM_URL=https://formspree.io/f/your-id
 VITE_WHATSAPP_URL=
 ```
+
+The production Contact and Free Audit forms send to `madhyam.growth@gmail.com` through FormSubmit. Approve FormSubmit's first activation email for the public site, then submit a sample from each route and confirm both messages arrive. Set `VITE_CONTACT_FORM_URL` to use a custom endpoint. [FormSubmit activation help](https://formsubmit.co/help)
+
+Local development and Vercel previews prepare an email draft unless a custom endpoint is configured. The draft is also available when an online submission fails.
 
 For production, `npm run build` outputs:
 - Pre-rendered HTML for all **20 routes** + custom `404.html`

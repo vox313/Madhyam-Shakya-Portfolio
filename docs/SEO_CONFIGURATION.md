@@ -26,7 +26,7 @@
 | `VITE_BING_VERIFICATION` | Bing Webmaster Tools verification token (`msvalidate.01`) | Optional (only emitted if set) |
 | `VITE_GA4_ID` | Google Analytics 4 Measurement ID | Optional — enable only after privacy/consent review |
 | `VITE_GTM_ID` | Google Tag Manager container ID | Optional — enable only after privacy/consent review |
-| `VITE_CONTACT_FORM_URL` | External form submission endpoint (e.g. Formspree) | Optional (falls back to formatted mailto/copy brief) |
+| `VITE_CONTACT_FORM_URL` | Override the submission endpoint (e.g. Formspree) | Optional. Production defaults to FormSubmit for the portfolio contact email. Development and Vercel previews default to an email draft. |
 | `VITE_WHATSAPP_URL` | Optional WhatsApp chat URL | Optional |
 
 ## Deterministic Fallback Hierarchy (`src/lib/seo/resolveMetadata.ts`)
