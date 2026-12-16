@@ -3,7 +3,7 @@ import { type FormEvent, useEffect, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { PageCta } from '@/components/ui/PageCta';
 import { PageHero } from '@/components/ui/PageHero';
-import { CONTACT_LIMITS, CONTACT_SERVICES, getContactService } from '@/data/contact';
+import { CONTACT_LIMITS, CONTACT_SERVICES, getContactService } from '@/data/contact.js';
 import { CONTACT_EMAIL, CONTACT_PHONES, contactWhatsApp, LINKEDIN_URL } from '@/data/site';
 
 const nextSteps = [

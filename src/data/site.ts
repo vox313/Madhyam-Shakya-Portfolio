@@ -1,4 +1,4 @@
-import { CONTACT_EMAIL } from './contact';
+import { CONTACT_EMAIL } from './contact.js';
 
 export interface NavItem {
   label: string;

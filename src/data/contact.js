@@ -6,7 +6,7 @@ export const CONTACT_SERVICES = [
   { id: 'paid', label: 'Paid ads', previous: ['Performance Marketing (Meta & Google Ads)'] },
   { id: 'audit', label: 'Audit & strategy', previous: ['Full-Funnel Growth Strategy', 'Marketing & Technical Audit', 'Analytics & Conversion Tracking'] },
   { id: 'unsure', label: 'Not sure yet', previous: ['Other / Not Sure Yet'] },
-] as const;
+];
 
 export const CONTACT_LIMITS = {
   name: 100,
@@ -15,9 +15,10 @@ export const CONTACT_LIMITS = {
   phone: 32,
   website: 400,
   message: 3000,
-} as const;
+};
 
-export function getContactService(value: string | null) {
+/** @param {unknown} value */
+export function getContactService(value) {
   return CONTACT_SERVICES.find(({ id, label, previous }) =>
     id === value || label === value || previous.some((entry) => entry === value),
   );
